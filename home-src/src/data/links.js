@@ -29,6 +29,52 @@ export const SERVICE_LINKS = {
   },
 }
 
+// Servicios nuevos (pendientes de aprobacion final de precios por Luis).
+export const NEW_SERVICE_LINKS = {
+  pt: [
+    { name: "Upgrade SSD e RAM", href: "/upgrade-ssd-ram-porto/" },
+    { name: "Remoção de vírus e malware", href: "/remocao-virus-malware-porto/" },
+    { name: "Recuperação de dados", href: "/recuperacao-dados-porto/" },
+    { name: "Migração para PC novo", href: "/migracao-pc-novo-porto/" },
+    { name: "Email, backups e nuvem", href: "/email-backups-nuvem-porto/" },
+    { name: "Impressoras e scanners", href: "/impressoras-scanners-porto/" },
+    { name: "Suporte remoto", href: "/suporte-remoto-porto/" },
+    { name: "Câmaras Wi-Fi para casa", href: "/cameras-wifi-casa-porto/" },
+    { name: "Ponto de venda POS/TPV", href: "/ponto-venda-pos-porto/" },
+    { name: "Google Workspace / Microsoft 365", href: "/google-workspace-microsoft-365-porto/" },
+    { name: "Presença local para negócios", href: "/presenca-local-negocios-porto/" },
+    { name: "Automações para negócios", href: "/automacoes-negocios-porto/" },
+  ],
+  en: [
+    { name: "SSD & RAM upgrade", href: "/en/ssd-ram-upgrade-porto/" },
+    { name: "Virus & malware removal", href: "/en/virus-malware-removal-porto/" },
+    { name: "Data recovery", href: "/en/data-recovery-porto/" },
+    { name: "New PC migration", href: "/en/new-pc-migration-porto/" },
+    { name: "Email, backup & cloud", href: "/en/email-backup-cloud-porto/" },
+    { name: "Printers & scanners", href: "/en/printer-scanner-support-porto/" },
+    { name: "Remote support", href: "/en/remote-support-porto/" },
+    { name: "Home Wi-Fi cameras", href: "/en/home-wifi-cameras-porto/" },
+    { name: "POS system setup", href: "/en/pos-system-setup-porto/" },
+    { name: "Google Workspace / Microsoft 365", href: "/en/google-workspace-microsoft-365-porto/" },
+    { name: "Local business presence", href: "/en/local-business-presence-porto/" },
+    { name: "Business automations", href: "/en/business-automations-porto/" },
+  ],
+  es: [
+    { name: "Actualización SSD y RAM", href: "/es/actualizacion-ssd-ram-oporto/" },
+    { name: "Eliminación de virus y malware", href: "/es/eliminacion-virus-malware-oporto/" },
+    { name: "Recuperación de datos", href: "/es/recuperacion-datos-oporto/" },
+    { name: "Migración a PC nuevo", href: "/es/migracion-pc-nuevo-oporto/" },
+    { name: "Correo, copias y nube", href: "/es/correo-copias-seguridad-nube-oporto/" },
+    { name: "Impresoras y escáneres", href: "/es/impresoras-escaneres-oporto/" },
+    { name: "Soporte remoto", href: "/es/soporte-remoto-oporto/" },
+    { name: "Cámaras Wi-Fi para casa", href: "/es/camaras-wifi-casa-oporto/" },
+    { name: "Punto de venta / TPV", href: "/es/punto-venta-tpv-oporto/" },
+    { name: "Google Workspace / Microsoft 365", href: "/es/google-workspace-microsoft-365-oporto/" },
+    { name: "Presencia local para negocios", href: "/es/presencia-local-negocios-oporto/" },
+    { name: "Automatizaciones para negocios", href: "/es/automatizaciones-negocios-oporto/" },
+  ],
+}
+
 export const ZONES = {
   pt: [
     { name: 'Porto', href: '/reparacao-computadores-porto/' },

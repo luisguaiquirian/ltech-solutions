@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import content from './data/content.json'
 import {
   SERVICE_LINKS,
+  NEW_SERVICE_LINKS,
   ZONES,
   ARTICLES,
   EXTRA,
@@ -454,7 +455,7 @@ export default function App() {
 
       {/* Footer */}
       <footer className="border-t border-white/10 bg-ink">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-5">
+        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2">
             <img src="/img/logo_horizontal_con_slogan.webp" alt="LTech Solutions" className="h-12 w-auto" />
             <p className="mt-4 font-tech text-sm tracking-widest text-brandlight">TECNOLOGIA EM BOAS MÃOS</p>
@@ -464,13 +465,16 @@ export default function App() {
               <a href="https://www.facebook.com/profile.php?id=61592726469149" target="_blank" rel="noreferrer" className="rounded-full border border-white/20 px-4 py-2 text-sm font-bold text-white transition hover:border-brandlight">Facebook</a>
             </div>
           </div>
-          <nav>
+          <nav className="lg:col-span-2">
             <h3 className="font-display font-bold text-white">{x.footerServices}</h3>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <ul className="mt-4 grid gap-x-6 gap-y-2.5 text-sm sm:grid-cols-2">
               {['reparacao', 'redes', 'web', 'automatizacao'].map((key) => (
                 <li key={key}><a href={SERVICE_LINKS[lang][key]} className="text-gray-400 transition hover:text-brandlight">{services[key].title}</a></li>
               ))}
               <li><a href="#precos" className="text-gray-400 transition hover:text-brandlight">{services.empresas.title}</a></li>
+              {NEW_SERVICE_LINKS[lang].map((service) => (
+                <li key={service.href}><a href={service.href} className="text-gray-400 transition hover:text-brandlight">{service.name}</a></li>
+              ))}
             </ul>
           </nav>
           <nav>
