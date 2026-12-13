@@ -127,5 +127,125 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/reparacao-computadores-gaia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-gaia/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/en/computer-repair-gaia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-gaia/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/es/reparacion-computadores-gaia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-gaia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-gaia/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/reparacao-computadores-matosinhos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-matosinhos/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/en/computer-repair-matosinhos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-matosinhos/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/es/reparacion-computadores-matosinhos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-matosinhos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-matosinhos/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/reparacao-computadores-maia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-maia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-maia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-maia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-maia/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/en/computer-repair-maia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-maia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-maia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-maia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-maia/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/es/reparacion-computadores-maia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-maia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-maia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-maia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-maia/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/reparacao-computadores-gondomar/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-gondomar/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/en/computer-repair-gondomar/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-gondomar/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/es/reparacion-computadores-gondomar/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/reparacao-computadores-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/computer-repair-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/reparacion-computadores-gondomar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/reparacao-computadores-gondomar/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Reglas: sin URLs con fragmentos; lastmod = fecha real del despliegue en cada cambio. -->
 </urlset>
