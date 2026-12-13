@@ -1,0 +1,68 @@
+name: SEO P1 - generar imagenes WebP
+
+# Genera las versiones WebP (y el apple-touch-icon reducido) a partir de los
+# originales ya presentes en el repo. Solo se ejecuta en la rama seo-p1.
+on:
+  push:
+    branches: [seo-p1]
+    paths:
+      - ".github/workflows/seo-p1-images.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  webp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Pillow
+        run: pip install --quiet pillow
+      - name: Convertir imagenes
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          import os
+
+          # (origen, destino, ancho, calidad, conservar alfa)
+          jobs = [
+              ("img/logo_horizontal.png", "img/logo_horizontal.webp", 480, 88, True),
+              ("img/logo_horizontal_con_slogan.png", "img/logo_horizontal_con_slogan.webp", 480, 88, True),
+              ("img/logo_shield.png", "img/logo_shield.webp", 384, 88, True),
+              ("img/services/01_reparacion_mantenimiento.png", "img/services/01_reparacion_mantenimiento.webp", 720, 82, False),
+              ("img/services/02_formateo.png", "img/services/02_formateo.webp", 720, 82, False),
+              ("img/services/03_limpieza.png", "img/services/03_limpieza.webp", 720, 82, False),
+              ("img/services/04_redes.png", "img/services/04_redes.webp", 720, 82, False),
+              ("img/services/05_websites.png", "img/services/05_websites.webp", 720, 82, False),
+              ("img/services/06_automatizaciones.png", "img/services/06_automatizaciones.webp", 720, 82, False),
+              ("img/services/07_empresas.png", "img/services/07_empresas.webp", 720, 82, False),
+              ("img/recursos_manual_cover.jpg", "img/recursos_manual_cover.webp", 600, 82, False),
+              ("img/hero-poster.jpg", "img/hero-poster.webp", 1280, 80, False),
+          ]
+          for src, dst, width, quality, alpha in jobs:
+              im = Image.open(src).convert("RGBA" if alpha else "RGB")
+              height = round(im.height * width / im.width)
+              im.resize((width, height), Image.LANCZOS).save(
+                  dst, "WEBP", quality=quality, method=6)
+              print(dst, width, "x", height, os.path.getsize(dst), "bytes")
+
+          # apple-touch-icon reducido en PNG (iOS no acepta WebP aqui)
+          shield = Image.open("img/logo_shield.png").convert("RGBA")
+          shield.resize((180, 180), Image.LANCZOS).save(
+              "img/logo_shield-180.png", "PNG", optimize=True)
+          print("img/logo_shield-180.png", os.path.getsize("img/logo_shield-180.png"), "bytes")
+          PY
+      - name: Commit de las imagenes generadas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img/logo_horizontal.webp img/logo_horizontal_con_slogan.webp \
+                  img/logo_shield.webp img/logo_shield-180.png \
+                  img/services/*.webp img/recursos_manual_cover.webp img/hero-poster.webp
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "SEO P1 Fase 1: imagenes WebP optimizadas (generadas por Actions)"
+            git push
+          fi
