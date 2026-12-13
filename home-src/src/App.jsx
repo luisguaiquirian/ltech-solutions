@@ -2,7 +2,6 @@ import { useEffect, useMemo, useState } from 'react'
 import content from './data/content.json'
 import {
   SERVICE_LINKS,
-  NEW_SERVICE_LINKS,
   ZONES,
   ARTICLES,
   EXTRA,
@@ -16,7 +15,11 @@ import {
 import CoverageMap from './components/CoverageMap.jsx'
 
 const LANGS = ['pt', 'en', 'es']
-const SERVICE_KEYS = ['reparacao', 'formatacao', 'limpeza', 'redes', 'web', 'automatizacao', 'empresas']
+const SERVICE_KEYS = [
+  'reparacao', 'formatacao', 'limpeza', 'redes', 'web', 'automatizacao', 'empresas',
+  'ssdram', 'virus', 'dados', 'migracao', 'emailnuvem', 'impressoras', 'remoto',
+  'cameras', 'pos', 'workspace', 'presenca', 'automacoesneg',
+]
 
 function initialLang() {
   try {
@@ -472,9 +475,6 @@ export default function App() {
                 <li key={key}><a href={SERVICE_LINKS[lang][key]} className="text-gray-400 transition hover:text-brandlight">{services[key].title}</a></li>
               ))}
               <li><a href="#precos" className="text-gray-400 transition hover:text-brandlight">{services.empresas.title}</a></li>
-              {NEW_SERVICE_LINKS[lang].map((service) => (
-                <li key={service.href}><a href={service.href} className="text-gray-400 transition hover:text-brandlight">{service.name}</a></li>
-              ))}
             </ul>
           </nav>
           <nav>

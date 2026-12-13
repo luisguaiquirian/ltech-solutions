@@ -98,6 +98,174 @@
      "Gestão Microsoft 365",
      "Relatórios mensais"
     ]
+   },
+   "ssdram": {
+    "title": "Upgrade SSD e RAM",
+    "alt": "Upgrade SSD e RAM no Porto e em Gaia",
+    "desc": "O teu PC está lento a arrancar? SSD e mais RAM dão-lhe uma segunda vida, com clonagem dos teus dados.",
+    "price": "desde 40 € + peças",
+    "badge": "POPULAR",
+    "img": "/img/services/08_ssd_ram.svg",
+    "list": [
+     "Clonagem do disco atual",
+     "Instalação SSD e RAM",
+     "Teste de arranque e velocidade",
+     "Dados e programas mantidos"
+    ]
+   },
+   "virus": {
+    "title": "Remoção de Vírus e Malware",
+    "alt": "Remoção de vírus e malware no Porto e em Gaia",
+    "desc": "Pop-ups, lentidão ou comportamento estranho? Remoção completa de vírus e malware e revisão de segurança.",
+    "price": "desde 35 €",
+    "badge": "SEGURANÇA",
+    "img": "/img/services/09_virus_malware.svg",
+    "list": [
+     "Análise completa do sistema",
+     "Remoção de vírus e malware",
+     "Revisão do navegador",
+     "Proteção configurada"
+    ]
+   },
+   "dados": {
+    "title": "Recuperação de Dados",
+    "alt": "Recuperação de dados no Porto e em Gaia",
+    "desc": "Ficheiros apagados ou disco que não abre? Recuperação básica de dados com diagnóstico claro antes de avançar.",
+    "price": "desde 45 €",
+    "badge": "URGENTE",
+    "img": "/img/services/10_recuperacao_dados.svg",
+    "list": [
+     "Diagnóstico do disco",
+     "Recuperação lógica de ficheiros",
+     "Cópia para disco ou nuvem",
+     "Dano físico: laboratório especializado"
+    ]
+   },
+   "migracao": {
+    "title": "Migração para PC Novo",
+    "alt": "Migração para PC novo no Porto e em Gaia",
+    "desc": "Compraste um computador novo? Passamos ficheiros, email e programas do antigo, pronto a usar.",
+    "price": "desde 40 €",
+    "badge": "PRÁTICO",
+    "img": "/img/services/11_migracao_pc.svg",
+    "list": [
+     "Transferência de ficheiros",
+     "Email e contas configurados",
+     "Programas essenciais instalados",
+     "PC antigo limpo em segurança"
+    ]
+   },
+   "emailnuvem": {
+    "title": "Email, Backups e Nuvem",
+    "alt": "Email, backups e nuvem no Porto e em Gaia",
+    "desc": "Email profissional, cópias de segurança automáticas e nuvem configurada para não perderes nada.",
+    "price": "desde 35 €",
+    "badge": "ESSENCIAL",
+    "img": "/img/services/12_email_nuvem.svg",
+    "list": [
+     "Email com o teu domínio",
+     "Backups automáticos",
+     "Google Drive ou OneDrive",
+     "Sincronização no telemóvel"
+    ]
+   },
+   "impressoras": {
+    "title": "Impressoras e Scanners",
+    "alt": "Instalação de impressoras e scanners no Porto e em Gaia",
+    "desc": "Impressora que não imprime ou não liga ao Wi-Fi? Instalação, configuração e resolução de problemas.",
+    "price": "desde 30 €",
+    "badge": "RÁPIDO",
+    "img": "/img/services/13_impressoras.svg",
+    "list": [
+     "Instalação e drivers",
+     "Ligação Wi-Fi ou rede",
+     "Scanner configurado",
+     "Teste de impressão"
+    ]
+   },
+   "remoto": {
+    "title": "Suporte Remoto",
+    "alt": "Suporte informático remoto no Porto e em Gaia",
+    "desc": "Problema simples? Resolvemos à distância, sem deslocação, com ligação segura ao teu computador.",
+    "price": "desde 25 €",
+    "badge": "1ª HORA",
+    "img": "/img/services/14_suporte_remoto.svg",
+    "list": [
+     "Ligação segura e guiada",
+     "Diagnóstico à distância",
+     "Resolução no momento",
+     "Sem deslocação"
+    ]
+   },
+   "cameras": {
+    "title": "Câmaras Wi-Fi para Casa",
+    "alt": "Câmaras Wi-Fi para casa no Porto e em Gaia",
+    "desc": "Vê a tua casa no telemóvel: instalação e configuração de câmaras Wi-Fi domésticas e da app.",
+    "price": "desde 150 € + equipamento",
+    "badge": "CASA",
+    "img": "/img/services/15_cameras_wifi.svg",
+    "list": [
+     "Câmaras Wi-Fi domésticas",
+     "App no telemóvel configurada",
+     "Alertas de movimento",
+     "Gravação local ou nuvem"
+    ]
+   },
+   "pos": {
+    "title": "Ponto de Venda POS/TPV",
+    "alt": "Ponto de venda POS/TPV no Porto e em Gaia",
+    "desc": "Montagem da caixa da tua loja: computador, impressora de talões, rede e formação básica.",
+    "price": "desde 120 €",
+    "badge": "NEGÓCIOS",
+    "img": "/img/services/16_ponto_venda.svg",
+    "list": [
+     "Caixa e periféricos montados",
+     "Impressora de talões configurada",
+     "Rede da loja estável",
+     "Formação básica incluída"
+    ]
+   },
+   "workspace": {
+    "title": "Google Workspace / Microsoft 365",
+    "alt": "Google Workspace e Microsoft 365 no Porto e em Gaia",
+    "desc": "Email profissional e ferramentas de equipa configuradas para a tua empresa, licenças à parte.",
+    "price": "desde 49 €",
+    "badge": "EMPRESAS",
+    "img": "/img/services/17_workspace_m365.svg",
+    "list": [
+     "Domínio e email configurados",
+     "Contas da equipa criadas",
+     "Drive ou OneDrive partilhado",
+     "Migração do email atual"
+    ]
+   },
+   "presenca": {
+    "title": "Presença Local para Negócios",
+    "alt": "Presença local para negócios no Porto e em Gaia",
+    "desc": "Google Business, website e WhatsApp Business alinhados para os clientes da zona te encontrarem.",
+    "price": "desde 450 €",
+    "badge": "CRESCIMENTO",
+    "img": "/img/services/18_presenca_local.svg",
+    "list": [
+     "Perfil Google Business otimizado",
+     "Website profissional",
+     "WhatsApp Business configurado",
+     "Dados iguais em todo o lado"
+    ]
+   },
+   "automacoesneg": {
+    "title": "Automações para Negócios",
+    "alt": "Automações para negócios no Porto e em Gaia",
+    "desc": "Respostas automáticas no WhatsApp, lembretes de marcações e tarefas repetitivas tratadas sozinhas.",
+    "price": "desde 90 €",
+    "badge": "NOVO",
+    "img": "/img/services/19_automacoes_negocios.svg",
+    "list": [
+     "Respostas automáticas WhatsApp",
+     "Lembretes de marcações",
+     "Triagem de pedidos",
+     "Mensagens da API à parte"
+    ]
    }
   },
   "en": {
@@ -198,6 +366,174 @@
      "Microsoft 365 management",
      "Monthly reports"
     ]
+   },
+   "ssdram": {
+    "title": "SSD & RAM Upgrade",
+    "alt": "SSD and RAM upgrade in Porto",
+    "desc": "Slow boot times? An SSD and more RAM give your PC a second life, with your data cloned over.",
+    "price": "from €40 + parts",
+    "badge": "POPULAR",
+    "img": "/img/services/08_ssd_ram.svg",
+    "list": [
+     "Current drive cloning",
+     "SSD and RAM installation",
+     "Boot and speed test",
+     "Data and programs kept"
+    ]
+   },
+   "virus": {
+    "title": "Virus & Malware Removal",
+    "alt": "Virus and malware removal in Porto",
+    "desc": "Pop-ups, slowness or strange behaviour? Full virus and malware removal with a security check.",
+    "price": "from €35",
+    "badge": "SECURITY",
+    "img": "/img/services/09_virus_malware.svg",
+    "list": [
+     "Full system scan",
+     "Virus and malware removal",
+     "Browser clean-up",
+     "Protection set up"
+    ]
+   },
+   "dados": {
+    "title": "Data Recovery",
+    "alt": "Data recovery in Porto",
+    "desc": "Deleted files or a drive that won't open? Basic data recovery with a clear diagnosis before we start.",
+    "price": "from €45",
+    "badge": "URGENT",
+    "img": "/img/services/10_recuperacao_dados.svg",
+    "list": [
+     "Drive diagnosis",
+     "Logical file recovery",
+     "Copy to drive or cloud",
+     "Physical damage: specialist lab"
+    ]
+   },
+   "migracao": {
+    "title": "New PC Migration",
+    "alt": "New PC migration in Porto",
+    "desc": "Bought a new computer? We move your files, email and programs from the old one, ready to use.",
+    "price": "from €40",
+    "badge": "PRACTICAL",
+    "img": "/img/services/11_migracao_pc.svg",
+    "list": [
+     "File transfer",
+     "Email and accounts set up",
+     "Essential programs installed",
+     "Old PC wiped safely"
+    ]
+   },
+   "emailnuvem": {
+    "title": "Email, Backup & Cloud",
+    "alt": "Email, backup and cloud setup in Porto",
+    "desc": "Professional email, automatic backups and cloud set up so you never lose anything.",
+    "price": "from €35",
+    "badge": "ESSENTIAL",
+    "img": "/img/services/12_email_nuvem.svg",
+    "list": [
+     "Email on your domain",
+     "Automatic backups",
+     "Google Drive or OneDrive",
+     "Phone sync set up"
+    ]
+   },
+   "impressoras": {
+    "title": "Printers & Scanners",
+    "alt": "Printer and scanner setup in Porto",
+    "desc": "Printer won't print or join the Wi-Fi? Installation, setup and troubleshooting.",
+    "price": "from €30",
+    "badge": "FAST",
+    "img": "/img/services/13_impressoras.svg",
+    "list": [
+     "Installation and drivers",
+     "Wi-Fi or network connection",
+     "Scanner set up",
+     "Print test"
+    ]
+   },
+   "remoto": {
+    "title": "Remote Support",
+    "alt": "Remote IT support in Porto",
+    "desc": "Simple problem? We fix it remotely over a secure connection to your computer, no visit needed.",
+    "price": "from €25",
+    "badge": "FIRST HOUR",
+    "img": "/img/services/14_suporte_remoto.svg",
+    "list": [
+     "Secure guided connection",
+     "Remote diagnosis",
+     "Fixed on the spot",
+     "No travel needed"
+    ]
+   },
+   "cameras": {
+    "title": "Home Wi-Fi Cameras",
+    "alt": "Home Wi-Fi cameras in Porto",
+    "desc": "Watch your home from your phone: home Wi-Fi camera installation and app setup.",
+    "price": "from €150 + equipment",
+    "badge": "HOME",
+    "img": "/img/services/15_cameras_wifi.svg",
+    "list": [
+     "Home Wi-Fi cameras",
+     "Phone app set up",
+     "Motion alerts",
+     "Local or cloud recording"
+    ]
+   },
+   "pos": {
+    "title": "POS System Setup",
+    "alt": "POS system setup in Porto",
+    "desc": "Your shop checkout set up: computer, receipt printer, network and basic training.",
+    "price": "from €120",
+    "badge": "BUSINESS",
+    "img": "/img/services/16_ponto_venda.svg",
+    "list": [
+     "Checkout and peripherals set up",
+     "Receipt printer configured",
+     "Stable shop network",
+     "Basic training included"
+    ]
+   },
+   "workspace": {
+    "title": "Google Workspace / Microsoft 365",
+    "alt": "Google Workspace and Microsoft 365 in Porto",
+    "desc": "Professional email and team tools set up for your business, licences billed separately.",
+    "price": "from €49",
+    "badge": "BUSINESS",
+    "img": "/img/services/17_workspace_m365.svg",
+    "list": [
+     "Domain and email configured",
+     "Team accounts created",
+     "Shared Drive or OneDrive",
+     "Current email migrated"
+    ]
+   },
+   "presenca": {
+    "title": "Local Business Presence",
+    "alt": "Local business presence in Porto",
+    "desc": "Google Business, website and WhatsApp Business aligned so local customers find you.",
+    "price": "from €450",
+    "badge": "GROWTH",
+    "img": "/img/services/18_presenca_local.svg",
+    "list": [
+     "Optimised Google Business profile",
+     "Professional website",
+     "WhatsApp Business set up",
+     "Consistent details everywhere"
+    ]
+   },
+   "automacoesneg": {
+    "title": "Business Automations",
+    "alt": "Business automations in Porto",
+    "desc": "Automatic WhatsApp replies, appointment reminders and repetitive tasks handled on their own.",
+    "price": "from €90",
+    "badge": "NEW",
+    "img": "/img/services/19_automacoes_negocios.svg",
+    "list": [
+     "Automatic WhatsApp replies",
+     "Appointment reminders",
+     "Request triage",
+     "API messages billed separately"
+    ]
    }
   },
   "es": {
@@ -297,6 +633,174 @@
      "Monitorización 24/7",
      "Gestión Microsoft 365",
      "Informes mensuales"
+    ]
+   },
+   "ssdram": {
+    "title": "Actualización SSD y RAM",
+    "alt": "Actualización SSD y RAM en Oporto",
+    "desc": "¿Tu PC tarda en arrancar? Un SSD y más RAM le dan una segunda vida, clonando tus datos.",
+    "price": "desde 40 € + piezas",
+    "badge": "POPULAR",
+    "img": "/img/services/08_ssd_ram.svg",
+    "list": [
+     "Clonado del disco actual",
+     "Instalación de SSD y RAM",
+     "Prueba de arranque y velocidad",
+     "Datos y programas conservados"
+    ]
+   },
+   "virus": {
+    "title": "Eliminación de Virus y Malware",
+    "alt": "Eliminación de virus y malware en Oporto",
+    "desc": "¿Ventanas emergentes, lentitud o comportamiento extraño? Eliminación completa de virus y malware y revisión de seguridad.",
+    "price": "desde 35 €",
+    "badge": "SEGURIDAD",
+    "img": "/img/services/09_virus_malware.svg",
+    "list": [
+     "Análisis completo del sistema",
+     "Eliminación de virus y malware",
+     "Revisión del navegador",
+     "Protección configurada"
+    ]
+   },
+   "dados": {
+    "title": "Recuperación de Datos",
+    "alt": "Recuperación de datos en Oporto",
+    "desc": "¿Archivos borrados o un disco que no abre? Recuperación básica de datos con diagnóstico claro antes de avanzar.",
+    "price": "desde 45 €",
+    "badge": "URGENTE",
+    "img": "/img/services/10_recuperacao_dados.svg",
+    "list": [
+     "Diagnóstico del disco",
+     "Recuperación lógica de archivos",
+     "Copia a disco o nube",
+     "Daño físico: laboratorio especializado"
+    ]
+   },
+   "migracao": {
+    "title": "Migración a PC Nuevo",
+    "alt": "Migración a PC nuevo en Oporto",
+    "desc": "¿Compraste un computador nuevo? Pasamos archivos, correo y programas del antiguo, listo para usar.",
+    "price": "desde 40 €",
+    "badge": "PRÁCTICO",
+    "img": "/img/services/11_migracao_pc.svg",
+    "list": [
+     "Transferencia de archivos",
+     "Correo y cuentas configurados",
+     "Programas esenciales instalados",
+     "PC antiguo limpio con seguridad"
+    ]
+   },
+   "emailnuvem": {
+    "title": "Correo, Copias y Nube",
+    "alt": "Correo, copias de seguridad y nube en Oporto",
+    "desc": "Correo profesional, copias de seguridad automáticas y nube configurada para no perder nada.",
+    "price": "desde 35 €",
+    "badge": "ESENCIAL",
+    "img": "/img/services/12_email_nuvem.svg",
+    "list": [
+     "Correo con tu dominio",
+     "Copias automáticas",
+     "Google Drive o OneDrive",
+     "Sincronización en el celular"
+    ]
+   },
+   "impressoras": {
+    "title": "Impresoras y Escáneres",
+    "alt": "Instalación de impresoras y escáneres en Oporto",
+    "desc": "¿La impresora no imprime o no se conecta al Wi-Fi? Instalación, configuración y resolución de problemas.",
+    "price": "desde 30 €",
+    "badge": "RÁPIDO",
+    "img": "/img/services/13_impressoras.svg",
+    "list": [
+     "Instalación y drivers",
+     "Conexión Wi-Fi o red",
+     "Escáner configurado",
+     "Prueba de impresión"
+    ]
+   },
+   "remoto": {
+    "title": "Soporte Remoto",
+    "alt": "Soporte informático remoto en Oporto",
+    "desc": "¿Un problema simple? Lo resolvemos a distancia, sin desplazamiento, con conexión segura a tu computador.",
+    "price": "desde 25 €",
+    "badge": "1ª HORA",
+    "img": "/img/services/14_suporte_remoto.svg",
+    "list": [
+     "Conexión segura y guiada",
+     "Diagnóstico a distancia",
+     "Resolución al momento",
+     "Sin desplazamiento"
+    ]
+   },
+   "cameras": {
+    "title": "Cámaras Wi-Fi para Casa",
+    "alt": "Cámaras Wi-Fi para casa en Oporto",
+    "desc": "Ve tu casa desde el celular: instalación y configuración de cámaras Wi-Fi domésticas y de la app.",
+    "price": "desde 150 € + equipo",
+    "badge": "CASA",
+    "img": "/img/services/15_cameras_wifi.svg",
+    "list": [
+     "Cámaras Wi-Fi domésticas",
+     "App en el celular configurada",
+     "Alertas de movimiento",
+     "Grabación local o nube"
+    ]
+   },
+   "pos": {
+    "title": "Punto de Venta / TPV",
+    "alt": "Punto de venta TPV en Oporto",
+    "desc": "Montaje de la caja de tu tienda: computador, impresora de tickets, red y formación básica.",
+    "price": "desde 120 €",
+    "badge": "NEGOCIOS",
+    "img": "/img/services/16_ponto_venda.svg",
+    "list": [
+     "Caja y periféricos montados",
+     "Impresora de tickets configurada",
+     "Red de la tienda estable",
+     "Formación básica incluida"
+    ]
+   },
+   "workspace": {
+    "title": "Google Workspace / Microsoft 365",
+    "alt": "Google Workspace y Microsoft 365 en Oporto",
+    "desc": "Correo profesional y herramientas de equipo configuradas para tu empresa, licencias aparte.",
+    "price": "desde 49 €",
+    "badge": "EMPRESAS",
+    "img": "/img/services/17_workspace_m365.svg",
+    "list": [
+     "Dominio y correo configurados",
+     "Cuentas del equipo creadas",
+     "Drive o OneDrive compartido",
+     "Migración del correo actual"
+    ]
+   },
+   "presenca": {
+    "title": "Presencia Local para Negocios",
+    "alt": "Presencia local para negocios en Oporto",
+    "desc": "Google Business, web y WhatsApp Business alineados para que los clientes de la zona te encuentren.",
+    "price": "desde 450 €",
+    "badge": "CRECIMIENTO",
+    "img": "/img/services/18_presenca_local.svg",
+    "list": [
+     "Perfil Google Business optimizado",
+     "Web profesional",
+     "WhatsApp Business configurado",
+     "Datos iguales en todas partes"
+    ]
+   },
+   "automacoesneg": {
+    "title": "Automatizaciones para Negocios",
+    "alt": "Automatizaciones para negocios en Oporto",
+    "desc": "Respuestas automáticas en WhatsApp, recordatorios de citas y tareas repetitivas resueltas solas.",
+    "price": "desde 90 €",
+    "badge": "NUEVO",
+    "img": "/img/services/19_automacoes_negocios.svg",
+    "list": [
+     "Respuestas automáticas WhatsApp",
+     "Recordatorios de citas",
+     "Clasificación de pedidos",
+     "Mensajes de la API aparte"
     ]
    }
   }

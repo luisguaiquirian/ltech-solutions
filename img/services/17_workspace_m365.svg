@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0A0A0A"/><stop offset="0.55" stop-color="#0D1526"/><stop offset="1" stop-color="#0A1E4A"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+<stop offset="0" stop-color="#0C43EF" stop-opacity="0.45"/><stop offset="1" stop-color="#0C43EF" stop-opacity="0"/>
+</radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#5F8AFF" stroke-opacity="0.12"/>
+</pattern>
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<rect width="800" height="600" fill="url(#grid)"/>
+<rect width="800" height="600" fill="url(#glow)"/>
+<g fill="none" stroke="#5F8AFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M255 370a80 80 0 0 1 10-159 110 110 0 0 1 210-25 78 78 0 0 1 40 184z" fill="#0D1526"/>
+<rect x="335" y="255" width="55" height="55" rx="10" stroke="#E8EEFF"/>
+<rect x="410" y="255" width="55" height="55" rx="10"/>
+<rect x="335" y="330" width="55" height="55" rx="10"/>
+<rect x="410" y="330" width="55" height="55" rx="10" stroke="#E8EEFF"/>
+</g>
+<text x="400" y="545" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" letter-spacing="6" fill="#E8EEFF">LTECH <tspan fill="#5F8AFF">SOLUTIONS</tspan></text>
+</svg>
