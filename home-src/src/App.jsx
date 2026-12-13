@@ -180,12 +180,12 @@ export default function App() {
       </header>
 
       {/* Hero */}
-      <section id="top" className="relative flex min-h-[92vh] items-center overflow-hidden pt-16">
+      <section id="top" className="relative flex items-center overflow-hidden pt-16">
         <video autoPlay muted loop playsInline preload="auto" poster="/img/hero-poster.webp" className="absolute inset-0 h-full w-full object-cover opacity-50">
           <source src="/img/video/LTech-Solutions-Hero-Realista.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/40 to-ink" />
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-24 sm:px-6">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:py-16">
           <span className="inline-block rounded-full border border-brand/60 bg-brand/15 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-brandlight">
             {t.hero.badge}
           </span>
