@@ -248,4 +248,124 @@
     <priority>0.8</priority>
   </url>
   <!-- Reglas: sin URLs con fragmentos; lastmod = fecha real del despliegue en cada cambio. -->
+  <url>
+    <loc>https://www.ltech-solutions.pt/recursos/pc-nao-liga-o-que-fazer/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/pc-nao-liga-o-que-fazer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/computer-wont-turn-on/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/computador-no-enciende/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/pc-nao-liga-o-que-fazer/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/en/resources/computer-wont-turn-on/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/pc-nao-liga-o-que-fazer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/computer-wont-turn-on/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/computador-no-enciende/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/pc-nao-liga-o-que-fazer/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/es/recursos/computador-no-enciende/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/pc-nao-liga-o-que-fazer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/computer-wont-turn-on/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/computador-no-enciende/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/pc-nao-liga-o-que-fazer/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/recursos/portatil-barulho-aviao/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/portatil-barulho-aviao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/laptop-fan-noise/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/portatil-hace-ruido/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/portatil-barulho-aviao/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/en/resources/laptop-fan-noise/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/portatil-barulho-aviao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/laptop-fan-noise/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/portatil-hace-ruido/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/portatil-barulho-aviao/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/es/recursos/portatil-hace-ruido/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/portatil-barulho-aviao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/laptop-fan-noise/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/portatil-hace-ruido/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/portatil-barulho-aviao/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/recursos/wifi-nao-chega-mesh-ou-repetidor/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/wifi-nao-chega-mesh-ou-repetidor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/wifi-not-reaching-room-mesh-vs-repeater/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/wifi-no-llega-mesh-o-repetidor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/wifi-nao-chega-mesh-ou-repetidor/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/en/resources/wifi-not-reaching-room-mesh-vs-repeater/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/wifi-nao-chega-mesh-ou-repetidor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/wifi-not-reaching-room-mesh-vs-repeater/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/wifi-no-llega-mesh-o-repetidor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/wifi-nao-chega-mesh-ou-repetidor/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/es/recursos/wifi-no-llega-mesh-o-repetidor/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/wifi-nao-chega-mesh-ou-repetidor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/wifi-not-reaching-room-mesh-vs-repeater/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/wifi-no-llega-mesh-o-repetidor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/wifi-nao-chega-mesh-ou-repetidor/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/recursos/quanto-custa-arranjar-pc-porto/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/quanto-custa-arranjar-pc-porto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/computer-repair-cost-porto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/cuanto-cuesta-reparar-computador-oporto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/quanto-custa-arranjar-pc-porto/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/en/resources/computer-repair-cost-porto/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/quanto-custa-arranjar-pc-porto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/computer-repair-cost-porto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/cuanto-cuesta-reparar-computador-oporto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/quanto-custa-arranjar-pc-porto/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ltech-solutions.pt/es/recursos/cuanto-cuesta-reparar-computador-oporto/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.ltech-solutions.pt/recursos/quanto-custa-arranjar-pc-porto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltech-solutions.pt/en/resources/computer-repair-cost-porto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ltech-solutions.pt/es/recursos/cuanto-cuesta-reparar-computador-oporto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ltech-solutions.pt/recursos/quanto-custa-arranjar-pc-porto/"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
