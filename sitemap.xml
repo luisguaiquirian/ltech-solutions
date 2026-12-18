@@ -728,4 +728,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://www.ltech-solutions.pt/politica-cookies/</loc></url>
+  <url><loc>https://www.ltech-solutions.pt/en/cookie-policy/</loc></url>
+  <url><loc>https://www.ltech-solutions.pt/es/politica-cookies/</loc></url>
 </urlset>
