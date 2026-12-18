@@ -177,8 +177,8 @@ export default function App() {
                 </button>
               ))}
             </div>
-            <a href={WHATSAPP} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="hidden rounded-full bg-brand px-4 py-2 text-sm font-bold text-white transition hover:bg-brandlight sm:block">
-              <WhatsAppIcon size={16} style={{ verticalAlign: '-3px', marginRight: '6px' }} />{t.nav.cta}
+            <a href={WHATSAPP} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="hidden items-center gap-2 rounded-full bg-brand px-4 py-2 text-sm font-bold text-white transition hover:bg-brandlight sm:inline-flex">
+              <WhatsAppIcon size={16} />{t.nav.cta}
             </a>
             <button onClick={() => setMenuOpen(!menuOpen)} className="text-2xl text-white lg:hidden" aria-label="Menu">☰</button>
           </div>
