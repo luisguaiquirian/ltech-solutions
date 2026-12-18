@@ -46,10 +46,6 @@ export default function App() {
   const [formService, setFormService] = useState('')
   const [toast, setToast] = useState({ show: false, name: '' })
   const [menuOpen, setMenuOpen] = useState(false)
-  const [cookieChoice, setCookieChoice] = useState(() => {
-    try { return localStorage.getItem('ltech-cookie') } catch (e) { return null }
-  })
-  const [policyOpen, setPolicyOpen] = useState(false)
   const [faqOpen, setFaqOpen] = useState(0)
   const [formState, setFormState] = useState('idle')
 
@@ -58,17 +54,9 @@ export default function App() {
   const services = content.services[lang]
   const detail = services[selected]
 
+  // reCAPTCHA só é carregado ao enviar o formulário (ver handleSubmit):
+  // nenhum recurso de terceiros é pedido ao abrir a página.
   useEffect(() => {
-    if (!document.querySelector('script[src*="recaptcha/api.js"]')) {
-      const script = document.createElement('script')
-      script.src = `https://www.google.com/recaptcha/api.js?render=${RECAPTCHA_KEY}`
-      script.async = true
-      document.head.appendChild(script)
-    }
-  }, [])
-
-  useEffect(() => {
-    try { localStorage.setItem('ltech-lang', lang) } catch (e) { /* noop */ }
     document.documentElement.lang = lang
     document.title = content.meta[lang].title
     const meta = document.querySelector('meta[name="description"]')
@@ -117,6 +105,16 @@ export default function App() {
     const form = e.currentTarget
     const data = new FormData(form)
     try {
+      if (!window.grecaptcha) {
+        await new Promise((resolve) => {
+          const script = document.createElement('script')
+          script.src = `https://www.google.com/recaptcha/api.js?render=${RECAPTCHA_KEY}`
+          script.async = true
+          script.onload = resolve
+          script.onerror = resolve
+          document.head.appendChild(script)
+        })
+      }
       if (window.grecaptcha) {
         const token = await new Promise((resolve) => {
           window.grecaptcha.ready(() =>
@@ -142,12 +140,6 @@ export default function App() {
     }
   }
 
-  function chooseCookie(value) {
-    try { localStorage.setItem('ltech-cookie', value) } catch (e) { /* noop */ }
-    setCookieChoice(value)
-    setPolicyOpen(false)
-  }
-
   const inputCls = 'w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-gray-500 focus:border-brand focus:outline-none'
 
   return (
@@ -170,7 +162,7 @@ export default function App() {
               {LANGS.map((l) => (
                 <button
                   key={l}
-                  onClick={() => setLang(l)}
+                  onClick={() => { setLang(l); try { localStorage.setItem('ltech-lang', l) } catch (e) { /* noop */ } }}
                   className={`px-2.5 py-1.5 uppercase ${lang === l ? 'bg-brand text-white' : 'text-gray-400 hover:text-white'}`}
                 >
                   {l}
@@ -284,7 +276,7 @@ export default function App() {
           <p className="mt-3 max-w-3xl text-gray-400">{t.coberturaDesc}</p>
           <div className="mt-10 grid gap-8 lg:grid-cols-5">
             <div className="lg:col-span-3">
-              <CoverageMap activeLabel={t.coberturaActive} radiusLabel={t.coberturaRadius} />
+              <CoverageMap activeLabel={t.coberturaActive} radiusLabel={t.coberturaRadius} lang={lang} />
             </div>
             <div id="zonas" className="scroll-mt-24 lg:col-span-2">
               <h3 className="font-display text-xl font-bold text-white">{x.zonasTitle}</h3>
@@ -511,6 +503,11 @@ export default function App() {
             </ul>
           </nav>
         </div>
+        <div className="border-t border-white/10 py-4 text-center text-xs text-gray-400">
+          <a href={lang === 'en' ? '/en/cookie-policy/' : lang === 'es' ? '/es/politica-cookies/' : '/politica-cookies/'} className="underline hover:text-brandlight">{t.cookie.bannerLink}</a>
+          {' · '}
+          <button type="button" data-cookie-settings className="underline hover:text-brandlight">{lang === 'en' ? 'Cookie settings' : lang === 'es' ? 'Configuración de cookies' : 'Definições de cookies'}</button>
+        </div>
         <div className="border-t border-white/10 py-5 text-center text-xs text-gray-500">
           © {new Date().getFullYear()} LTech Solutions • NIF 324102569 • Porto / Gaia
         </div>
@@ -527,40 +524,7 @@ export default function App() {
         </div>
       )}
 
-      {/* Cookies */}
-      {!cookieChoice && (
-        <div className="fixed bottom-5 left-5 right-5 z-[60] mx-auto max-w-2xl rounded-2xl border border-white/15 bg-panel p-5 shadow-2xl sm:right-auto">
-          <p className="text-sm text-gray-300">
-            {t.cookie.bannerPrefix}
-            <button onClick={() => setPolicyOpen(true)} className="font-bold text-brandlight underline">{t.cookie.bannerLink}</button>
-            {t.cookie.bannerSuffix}
-          </p>
-          <div className="mt-4 flex gap-3">
-            <button onClick={() => chooseCookie('accepted')} className="rounded-full bg-brand px-5 py-2.5 text-sm font-bold text-white transition hover:bg-brandlight">{t.cookie.accept}</button>
-            <button onClick={() => chooseCookie('rejected')} className="rounded-full border border-white/25 px-5 py-2.5 text-sm font-bold text-white transition hover:border-brandlight">{t.cookie.reject}</button>
-          </div>
-        </div>
-      )}
-
-      {policyOpen && (
-        <div className="fixed inset-0 z-[70] flex items-center justify-center bg-black/80 p-4">
-          <div className="max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-white/15 bg-panel p-7">
-            <div className="flex items-start justify-between gap-4">
-              <h2 className="font-display text-xl font-extrabold text-white">{t.cookie.ck_title}</h2>
-              <button onClick={() => setPolicyOpen(false)} className="text-2xl leading-none text-gray-400 hover:text-white" aria-label={t.cookie.ck_close}>×</button>
-            </div>
-            <div className="mt-5 space-y-5">
-              {content.cookiePolicy[lang].map((item) => (
-                <div key={item.h}>
-                  <h3 className="font-display font-bold text-white">{item.h}</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-gray-400">{item.p}</p>
-                </div>
-              ))}
-            </div>
-            <button onClick={() => chooseCookie('accepted')} className="mt-7 rounded-full bg-brand px-6 py-3 font-bold text-white transition hover:bg-brandlight">{t.cookie.ck_acceptAll}</button>
-          </div>
-        </div>
-      )}
+      {/* Banner/preferências de cookies: assets/cookie-consent.js */}
     </div>
   )
 }

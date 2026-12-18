@@ -1,1421 +1,1361 @@
 {
- "services": {
-  "pt": {
-   "reparacao": {
-    "title": "Reparação de Computadores",
-    "alt": "Reparação de computadores no Porto — LTech Solutions",
-    "desc": "Diagnóstico rigoroso e reparação rápida de portáteis e desktops no Porto e em Vila Nova de Gaia. Substituímos componentes com peças de qualidade, com levantamento ao domicílio.",
-    "price": "desde 45 €",
-    "badge": "POPULAR",
-    "img": "/img/services/01_reparacion_mantenimiento.webp",
-    "list": [
-     "Diagnóstico em 24h",
-     "Troca de ecrã, teclado, bateria",
-     "Recuperação de dados",
-     "Garantia 90 dias"
-    ]
-   },
-   "formatacao": {
-    "title": "Formatação e Otimização",
-    "alt": "Formatação e otimização de computadores no Porto",
-    "desc": "Deixamos o teu PC como novo. Formatação limpa e manutenção preventiva no Porto e em Gaia: instalação de sistema, drivers e otimização de arranque.",
-    "price": "desde 35 €",
-    "badge": "RÁPIDO",
-    "img": "/img/services/02_formateo.webp",
-    "list": [
-     "Backup seguro",
-     "Windows / macOS / Linux",
-     "Antivírus e drivers",
-     "PC 3x mais rápido"
-    ]
-   },
-   "limpeza": {
-    "title": "Limpeza Interna",
-    "alt": "Limpeza interna de computador no Porto e em Gaia",
-    "desc": "O teu PC está a sobreaquecer? Limpeza interna profunda no Porto e em Gaia, troca de massa térmica e melhoria de performance térmica.",
-    "price": "desde 30 €",
-    "badge": "ESSENCIAL",
-    "img": "/img/services/03_limpieza.webp",
-    "list": [
-     "Limpeza total + ar comprimido",
-     "Massa térmica premium",
-     "Redução de ruído",
-     "Teste de stress"
-    ]
-   },
-   "redes": {
-    "title": "Redes e Wi-Fi",
-    "alt": "Instalação de Wi-Fi Mesh em Vila Nova de Gaia",
-    "desc": "Instalação e otimização de redes domésticas e empresariais no Porto e em Vila Nova de Gaia. Wi-Fi Mesh forte em toda a casa ou escritório.",
-    "price": "desde 60 €",
-    "badge": "PRO",
-    "img": "/img/services/04_redes.webp",
-    "list": [
-     "Mesh Wi-Fi",
-     "Configuração router",
-     "Segurança de rede",
-     "Suporte NAS e impressoras"
-    ]
-   },
-   "web": {
-    "title": "Websites e Lojas Online",
-    "alt": "Criação de websites e lojas online no Porto",
-    "desc": "Criação de websites e lojas online no Porto: sites modernos, rápidos e que vendem. Design responsivo, SEO e integração com pagamentos.",
-    "price": "desde 350 €",
-    "badge": "CRESCIMENTO",
-    "img": "/img/services/05_websites.webp",
-    "list": [
-     "Design UI/UX",
-     "WordPress / Next.js",
-     "SEO e Analytics",
-     "Suporte mensal"
-    ]
-   },
-   "automatizacao": {
-    "title": "Automatizações / n8n",
-    "alt": "Automações n8n para empresas no Porto",
-    "desc": "Automatizamos tarefas repetitivas para empresas no Porto e em Gaia: WhatsApp, emails, planilhas, CRMs com n8n, Make e scripts. Ganha horas por semana.",
-    "price": "desde 90 €",
-    "badge": "NOVO",
-    "img": "/img/services/06_automatizaciones.webp",
-    "list": [
-     "WhatsApp + Google Sheets",
-     "Bots n8n / Make",
-     "Relatórios automáticos",
-     "CRM e email marketing"
-    ]
-   },
-   "empresas": {
-    "title": "Suporte para Empresas",
-    "alt": "Suporte informático para empresas no Porto",
-    "desc": "Contrato mensal de suporte IT para empresas no Porto e em Gaia. Manutenção preventiva, helpdesk e gestão completa do teu parque informático.",
-    "price": "desde 120 €/mês",
-    "badge": "MAIS POPULAR",
-    "img": "/img/services/07_empresas.webp",
-    "list": [
-     "Helpdesk ilimitado",
-     "Monitorização 24/7",
-     "Gestão Microsoft 365",
-     "Relatórios mensais"
-    ]
-   },
-   "ssdram": {
-    "title": "Upgrade SSD e RAM",
-    "alt": "Upgrade SSD e RAM no Porto e em Gaia",
-    "desc": "O teu PC está lento a arrancar? SSD e mais RAM dão-lhe uma segunda vida, com clonagem dos teus dados.",
-    "price": "desde 40 € + peças",
-    "badge": "POPULAR",
-    "img": "/img/services/08_ssd_ram.webp",
-    "list": [
-     "Clonagem do disco atual",
-     "Instalação SSD e RAM",
-     "Teste de arranque e velocidade",
-     "Dados e programas mantidos"
-    ]
-   },
-   "virus": {
-    "title": "Remoção de Vírus e Malware",
-    "alt": "Remoção de vírus e malware no Porto e em Gaia",
-    "desc": "Pop-ups, lentidão ou comportamento estranho? Remoção completa de vírus e malware e revisão de segurança.",
-    "price": "desde 35 €",
-    "badge": "SEGURANÇA",
-    "img": "/img/services/09_virus_malware.webp",
-    "list": [
-     "Análise completa do sistema",
-     "Remoção de vírus e malware",
-     "Revisão do navegador",
-     "Proteção configurada"
-    ]
-   },
-   "dados": {
-    "title": "Recuperação de Dados",
-    "alt": "Recuperação de dados no Porto e em Gaia",
-    "desc": "Ficheiros apagados ou disco que não abre? Recuperação básica de dados com diagnóstico claro antes de avançar.",
-    "price": "desde 45 €",
-    "badge": "URGENTE",
-    "img": "/img/services/10_recuperacao_dados.webp",
-    "list": [
-     "Diagnóstico do disco",
-     "Recuperação lógica de ficheiros",
-     "Cópia para disco ou nuvem",
-     "Dano físico: laboratório especializado"
-    ]
-   },
-   "migracao": {
-    "title": "Migração para PC Novo",
-    "alt": "Migração para PC novo no Porto e em Gaia",
-    "desc": "Compraste um computador novo? Passamos ficheiros, email e programas do antigo, pronto a usar.",
-    "price": "desde 40 €",
-    "badge": "PRÁTICO",
-    "img": "/img/services/11_migracao_pc.webp",
-    "list": [
-     "Transferência de ficheiros",
-     "Email e contas configurados",
-     "Programas essenciais instalados",
-     "PC antigo limpo em segurança"
-    ]
-   },
-   "emailnuvem": {
-    "title": "Email, Backups e Nuvem",
-    "alt": "Email, backups e nuvem no Porto e em Gaia",
-    "desc": "Email profissional, cópias de segurança automáticas e nuvem configurada para não perderes nada.",
-    "price": "desde 35 €",
-    "badge": "ESSENCIAL",
-    "img": "/img/services/12_email_backups_nuvem.webp",
-    "list": [
-     "Email com o teu domínio",
-     "Backups automáticos",
-     "Google Drive ou OneDrive",
-     "Sincronização no telemóvel"
-    ]
-   },
-   "impressoras": {
-    "title": "Impressoras e Scanners",
-    "alt": "Instalação de impressoras e scanners no Porto e em Gaia",
-    "desc": "Impressora que não imprime ou não liga ao Wi-Fi? Instalação, configuração e resolução de problemas.",
-    "price": "desde 30 €",
-    "badge": "RÁPIDO",
-    "img": "/img/services/13_impressoras_scanners.webp",
-    "list": [
-     "Instalação e drivers",
-     "Ligação Wi-Fi ou rede",
-     "Scanner configurado",
-     "Teste de impressão"
-    ]
-   },
-   "remoto": {
-    "title": "Suporte Remoto",
-    "alt": "Suporte informático remoto no Porto e em Gaia",
-    "desc": "Problema simples? Resolvemos à distância, sem deslocação, com ligação segura ao teu computador.",
-    "price": "desde 25 €",
-    "badge": "1ª HORA",
-    "img": "/img/services/14_suporte_remoto.webp",
-    "list": [
-     "Ligação segura e guiada",
-     "Diagnóstico à distância",
-     "Resolução no momento",
-     "Sem deslocação"
-    ]
-   },
-   "cameras": {
-    "title": "Câmaras Wi-Fi para Casa",
-    "alt": "Câmaras Wi-Fi para casa no Porto e em Gaia",
-    "desc": "Vê a tua casa no telemóvel: instalação e configuração de câmaras Wi-Fi domésticas e da app.",
-    "price": "desde 150 € + equipamento",
-    "badge": "CASA",
-    "img": "/img/services/15_cameras_wifi_casa.webp",
-    "list": [
-     "Câmaras Wi-Fi domésticas",
-     "App no telemóvel configurada",
-     "Alertas de movimento",
-     "Gravação local ou nuvem"
-    ]
-   },
-   "pos": {
-    "title": "Ponto de Venda POS/TPV",
-    "alt": "Ponto de venda POS/TPV no Porto e em Gaia",
-    "desc": "Montagem da caixa da tua loja: computador, impressora de talões, rede e formação básica.",
-    "price": "desde 120 €",
-    "badge": "NEGÓCIOS",
-    "img": "/img/services/16_ponto_venda_pos.webp",
-    "list": [
-     "Caixa e periféricos montados",
-     "Impressora de talões configurada",
-     "Rede da loja estável",
-     "Formação básica incluída"
-    ]
-   },
-   "workspace": {
-    "title": "Google Workspace / Microsoft 365",
-    "alt": "Google Workspace e Microsoft 365 no Porto e em Gaia",
-    "desc": "Email profissional e ferramentas de equipa configuradas para a tua empresa, licenças à parte.",
-    "price": "desde 49 €",
-    "badge": "EMPRESAS",
-    "img": "/img/services/17_google_workspace_m365.webp",
-    "list": [
-     "Domínio e email configurados",
-     "Contas da equipa criadas",
-     "Drive ou OneDrive partilhado",
-     "Migração do email atual"
-    ]
-   },
-   "presenca": {
-    "title": "Presença Local para Negócios",
-    "alt": "Presença local para negócios no Porto e em Gaia",
-    "desc": "Google Business, website e WhatsApp Business alinhados para os clientes da zona te encontrarem.",
-    "price": "desde 450 €",
-    "badge": "CRESCIMENTO",
-    "img": "/img/services/18_presenca_local_negocios.webp",
-    "list": [
-     "Perfil Google Business otimizado",
-     "Website profissional",
-     "WhatsApp Business configurado",
-     "Dados iguais em todo o lado"
-    ]
-   },
-   "automacoesneg": {
-    "title": "Automações para Negócios",
-    "alt": "Automações para negócios no Porto e em Gaia",
-    "desc": "Respostas automáticas no WhatsApp, lembretes de marcações e tarefas repetitivas tratadas sozinhas.",
-    "price": "desde 90 €",
-    "badge": "NOVO",
-    "img": "/img/services/19_automacoes_negocios.webp",
-    "list": [
-     "Respostas automáticas WhatsApp",
-     "Lembretes de marcações",
-     "Triagem de pedidos",
-     "Mensagens da API à parte"
-    ]
-   }
+  "services": {
+    "pt": {
+      "reparacao": {
+        "title": "Reparação de Computadores",
+        "alt": "Reparação de computadores no Porto — LTech Solutions",
+        "desc": "Diagnóstico rigoroso e reparação rápida de portáteis e desktops no Porto e em Vila Nova de Gaia. Substituímos componentes com peças de qualidade, com levantamento ao domicílio.",
+        "price": "desde 45 €",
+        "badge": "POPULAR",
+        "img": "/img/services/01_reparacion_mantenimiento.webp",
+        "list": [
+          "Diagnóstico em 24h",
+          "Troca de ecrã, teclado, bateria",
+          "Recuperação de dados",
+          "Garantia 90 dias"
+        ]
+      },
+      "formatacao": {
+        "title": "Formatação e Otimização",
+        "alt": "Formatação e otimização de computadores no Porto",
+        "desc": "Deixamos o teu PC como novo. Formatação limpa e manutenção preventiva no Porto e em Gaia: instalação de sistema, drivers e otimização de arranque.",
+        "price": "desde 35 €",
+        "badge": "RÁPIDO",
+        "img": "/img/services/02_formateo.webp",
+        "list": [
+          "Backup seguro",
+          "Windows / macOS / Linux",
+          "Antivírus e drivers",
+          "PC 3x mais rápido"
+        ]
+      },
+      "limpeza": {
+        "title": "Limpeza Interna",
+        "alt": "Limpeza interna de computador no Porto e em Gaia",
+        "desc": "O teu PC está a sobreaquecer? Limpeza interna profunda no Porto e em Gaia, troca de massa térmica e melhoria de performance térmica.",
+        "price": "desde 30 €",
+        "badge": "ESSENCIAL",
+        "img": "/img/services/03_limpieza.webp",
+        "list": [
+          "Limpeza total + ar comprimido",
+          "Massa térmica premium",
+          "Redução de ruído",
+          "Teste de stress"
+        ]
+      },
+      "redes": {
+        "title": "Redes e Wi-Fi",
+        "alt": "Instalação de Wi-Fi Mesh em Vila Nova de Gaia",
+        "desc": "Instalação e otimização de redes domésticas e empresariais no Porto e em Vila Nova de Gaia. Wi-Fi Mesh forte em toda a casa ou escritório.",
+        "price": "desde 60 €",
+        "badge": "PRO",
+        "img": "/img/services/04_redes.webp",
+        "list": [
+          "Mesh Wi-Fi",
+          "Configuração router",
+          "Segurança de rede",
+          "Suporte NAS e impressoras"
+        ]
+      },
+      "web": {
+        "title": "Websites e Lojas Online",
+        "alt": "Criação de websites e lojas online no Porto",
+        "desc": "Criação de websites e lojas online no Porto: sites modernos, rápidos e que vendem. Design responsivo, SEO e integração com pagamentos.",
+        "price": "desde 350 €",
+        "badge": "CRESCIMENTO",
+        "img": "/img/services/05_websites.webp",
+        "list": [
+          "Design UI/UX",
+          "WordPress / Next.js",
+          "SEO e Analytics",
+          "Suporte mensal"
+        ]
+      },
+      "automatizacao": {
+        "title": "Automatizações / n8n",
+        "alt": "Automações n8n para empresas no Porto",
+        "desc": "Automatizamos tarefas repetitivas para empresas no Porto e em Gaia: WhatsApp, emails, planilhas, CRMs com n8n, Make e scripts. Ganha horas por semana.",
+        "price": "desde 90 €",
+        "badge": "NOVO",
+        "img": "/img/services/06_automatizaciones.webp",
+        "list": [
+          "WhatsApp + Google Sheets",
+          "Bots n8n / Make",
+          "Relatórios automáticos",
+          "CRM e email marketing"
+        ]
+      },
+      "empresas": {
+        "title": "Suporte para Empresas",
+        "alt": "Suporte informático para empresas no Porto",
+        "desc": "Contrato mensal de suporte IT para empresas no Porto e em Gaia. Manutenção preventiva, helpdesk e gestão completa do teu parque informático.",
+        "price": "desde 120 €/mês",
+        "badge": "MAIS POPULAR",
+        "img": "/img/services/07_empresas.webp",
+        "list": [
+          "Helpdesk ilimitado",
+          "Monitorização 24/7",
+          "Gestão Microsoft 365",
+          "Relatórios mensais"
+        ]
+      },
+      "ssdram": {
+        "title": "Upgrade SSD e RAM",
+        "alt": "Upgrade SSD e RAM no Porto e em Gaia",
+        "desc": "O teu PC está lento a arrancar? SSD e mais RAM dão-lhe uma segunda vida, com clonagem dos teus dados.",
+        "price": "desde 40 € + peças",
+        "badge": "POPULAR",
+        "img": "/img/services/08_ssd_ram.webp",
+        "list": [
+          "Clonagem do disco atual",
+          "Instalação SSD e RAM",
+          "Teste de arranque e velocidade",
+          "Dados e programas mantidos"
+        ]
+      },
+      "virus": {
+        "title": "Remoção de Vírus e Malware",
+        "alt": "Remoção de vírus e malware no Porto e em Gaia",
+        "desc": "Pop-ups, lentidão ou comportamento estranho? Remoção completa de vírus e malware e revisão de segurança.",
+        "price": "desde 35 €",
+        "badge": "SEGURANÇA",
+        "img": "/img/services/09_virus_malware.webp",
+        "list": [
+          "Análise completa do sistema",
+          "Remoção de vírus e malware",
+          "Revisão do navegador",
+          "Proteção configurada"
+        ]
+      },
+      "dados": {
+        "title": "Recuperação de Dados",
+        "alt": "Recuperação de dados no Porto e em Gaia",
+        "desc": "Ficheiros apagados ou disco que não abre? Recuperação básica de dados com diagnóstico claro antes de avançar.",
+        "price": "desde 45 €",
+        "badge": "URGENTE",
+        "img": "/img/services/10_recuperacao_dados.webp",
+        "list": [
+          "Diagnóstico do disco",
+          "Recuperação lógica de ficheiros",
+          "Cópia para disco ou nuvem",
+          "Dano físico: laboratório especializado"
+        ]
+      },
+      "migracao": {
+        "title": "Migração para PC Novo",
+        "alt": "Migração para PC novo no Porto e em Gaia",
+        "desc": "Compraste um computador novo? Passamos ficheiros, email e programas do antigo, pronto a usar.",
+        "price": "desde 40 €",
+        "badge": "PRÁTICO",
+        "img": "/img/services/11_migracao_pc.webp",
+        "list": [
+          "Transferência de ficheiros",
+          "Email e contas configurados",
+          "Programas essenciais instalados",
+          "PC antigo limpo em segurança"
+        ]
+      },
+      "emailnuvem": {
+        "title": "Email, Backups e Nuvem",
+        "alt": "Email, backups e nuvem no Porto e em Gaia",
+        "desc": "Email profissional, cópias de segurança automáticas e nuvem configurada para não perderes nada.",
+        "price": "desde 35 €",
+        "badge": "ESSENCIAL",
+        "img": "/img/services/12_email_backups_nuvem.webp",
+        "list": [
+          "Email com o teu domínio",
+          "Backups automáticos",
+          "Google Drive ou OneDrive",
+          "Sincronização no telemóvel"
+        ]
+      },
+      "impressoras": {
+        "title": "Impressoras e Scanners",
+        "alt": "Instalação de impressoras e scanners no Porto e em Gaia",
+        "desc": "Impressora que não imprime ou não liga ao Wi-Fi? Instalação, configuração e resolução de problemas.",
+        "price": "desde 30 €",
+        "badge": "RÁPIDO",
+        "img": "/img/services/13_impressoras_scanners.webp",
+        "list": [
+          "Instalação e drivers",
+          "Ligação Wi-Fi ou rede",
+          "Scanner configurado",
+          "Teste de impressão"
+        ]
+      },
+      "remoto": {
+        "title": "Suporte Remoto",
+        "alt": "Suporte informático remoto no Porto e em Gaia",
+        "desc": "Problema simples? Resolvemos à distância, sem deslocação, com ligação segura ao teu computador.",
+        "price": "desde 25 €",
+        "badge": "1ª HORA",
+        "img": "/img/services/14_suporte_remoto.webp",
+        "list": [
+          "Ligação segura e guiada",
+          "Diagnóstico à distância",
+          "Resolução no momento",
+          "Sem deslocação"
+        ]
+      },
+      "cameras": {
+        "title": "Câmaras Wi-Fi para Casa",
+        "alt": "Câmaras Wi-Fi para casa no Porto e em Gaia",
+        "desc": "Vê a tua casa no telemóvel: instalação e configuração de câmaras Wi-Fi domésticas e da app.",
+        "price": "desde 150 € + equipamento",
+        "badge": "CASA",
+        "img": "/img/services/15_cameras_wifi_casa.webp",
+        "list": [
+          "Câmaras Wi-Fi domésticas",
+          "App no telemóvel configurada",
+          "Alertas de movimento",
+          "Gravação local ou nuvem"
+        ]
+      },
+      "pos": {
+        "title": "Ponto de Venda POS/TPV",
+        "alt": "Ponto de venda POS/TPV no Porto e em Gaia",
+        "desc": "Montagem da caixa da tua loja: computador, impressora de talões, rede e formação básica.",
+        "price": "desde 120 €",
+        "badge": "NEGÓCIOS",
+        "img": "/img/services/16_ponto_venda_pos.webp",
+        "list": [
+          "Caixa e periféricos montados",
+          "Impressora de talões configurada",
+          "Rede da loja estável",
+          "Formação básica incluída"
+        ]
+      },
+      "workspace": {
+        "title": "Google Workspace / Microsoft 365",
+        "alt": "Google Workspace e Microsoft 365 no Porto e em Gaia",
+        "desc": "Email profissional e ferramentas de equipa configuradas para a tua empresa, licenças à parte.",
+        "price": "desde 49 €",
+        "badge": "EMPRESAS",
+        "img": "/img/services/17_google_workspace_m365.webp",
+        "list": [
+          "Domínio e email configurados",
+          "Contas da equipa criadas",
+          "Drive ou OneDrive partilhado",
+          "Migração do email atual"
+        ]
+      },
+      "presenca": {
+        "title": "Presença Local para Negócios",
+        "alt": "Presença local para negócios no Porto e em Gaia",
+        "desc": "Google Business, website e WhatsApp Business alinhados para os clientes da zona te encontrarem.",
+        "price": "desde 450 €",
+        "badge": "CRESCIMENTO",
+        "img": "/img/services/18_presenca_local_negocios.webp",
+        "list": [
+          "Perfil Google Business otimizado",
+          "Website profissional",
+          "WhatsApp Business configurado",
+          "Dados iguais em todo o lado"
+        ]
+      },
+      "automacoesneg": {
+        "title": "Automações para Negócios",
+        "alt": "Automações para negócios no Porto e em Gaia",
+        "desc": "Respostas automáticas no WhatsApp, lembretes de marcações e tarefas repetitivas tratadas sozinhas.",
+        "price": "desde 90 €",
+        "badge": "NOVO",
+        "img": "/img/services/19_automacoes_negocios.webp",
+        "list": [
+          "Respostas automáticas WhatsApp",
+          "Lembretes de marcações",
+          "Triagem de pedidos",
+          "Mensagens da API à parte"
+        ]
+      }
+    },
+    "en": {
+      "reparacao": {
+        "title": "Computer Repair",
+        "alt": "Computer repair in Porto — LTech Solutions",
+        "desc": "Accurate diagnostics and fast repair for laptops and desktops in Porto and Vila Nova de Gaia, with quality parts and home pickup.",
+        "price": "from €45",
+        "badge": "POPULAR",
+        "img": "/img/services/01_reparacion_mantenimiento.webp",
+        "list": [
+          "24h diagnostics",
+          "Screen, keyboard, battery replacement",
+          "Data recovery",
+          "90-day warranty"
+        ]
+      },
+      "formatacao": {
+        "title": "Formatting & Optimization",
+        "alt": "Formatting and optimization of computers in Porto",
+        "desc": "We make your PC feel brand new. Clean install, preventive maintenance, drivers and boot optimization in Porto and Gaia.",
+        "price": "from €35",
+        "badge": "FAST",
+        "img": "/img/services/02_formateo.webp",
+        "list": [
+          "Secure backup",
+          "Windows / macOS / Linux",
+          "Antivirus & drivers",
+          "3x faster PC"
+        ]
+      },
+      "limpeza": {
+        "title": "Internal Cleaning",
+        "alt": "Internal cleaning of a computer in Porto and Gaia",
+        "desc": "Overheating? Deep cleaning, premium thermal paste and thermal performance boost in Porto and Gaia.",
+        "price": "from €30",
+        "badge": "ESSENTIAL",
+        "img": "/img/services/03_limpieza.webp",
+        "list": [
+          "Full dust removal",
+          "Premium thermal paste",
+          "Noise reduction",
+          "Stress test"
+        ]
+      },
+      "redes": {
+        "title": "Networking & Wi-Fi",
+        "alt": "Mesh Wi-Fi installation in Vila Nova de Gaia",
+        "desc": "Home and business network setup in Porto and Vila Nova de Gaia. Strong Mesh Wi-Fi in every room.",
+        "price": "from €60",
+        "badge": "PRO",
+        "img": "/img/services/04_redes.webp",
+        "list": [
+          "Mesh Wi-Fi",
+          "Router configuration",
+          "Network security",
+          "NAS & printer support"
+        ]
+      },
+      "web": {
+        "title": "Websites & Stores",
+        "alt": "Website and online store creation in Porto",
+        "desc": "Website and online store creation in Porto: modern, fast websites that convert. Responsive design, SEO and payments.",
+        "price": "from €350",
+        "badge": "GROWTH",
+        "img": "/img/services/05_websites.webp",
+        "list": [
+          "UI/UX Design",
+          "WordPress / Next.js",
+          "SEO & Analytics",
+          "Monthly support"
+        ]
+      },
+      "automatizacao": {
+        "title": "Automations / n8n",
+        "alt": "n8n automations for businesses in Porto",
+        "desc": "We automate repetitive tasks for businesses in Porto and Gaia: WhatsApp, emails, sheets, CRMs with n8n, Make and scripts. Save hours every week.",
+        "price": "from €90",
+        "badge": "NEW",
+        "img": "/img/services/06_automatizaciones.webp",
+        "list": [
+          "WhatsApp + Google Sheets",
+          "n8n / Make bots",
+          "Automated reports",
+          "CRM & email marketing"
+        ]
+      },
+      "empresas": {
+        "title": "Business Support",
+        "alt": "IT support for businesses in Porto",
+        "desc": "Monthly IT support contract for businesses in Porto and Gaia. Preventive maintenance, helpdesk and full fleet management.",
+        "price": "from €120/mo",
+        "badge": "MOST POPULAR",
+        "img": "/img/services/07_empresas.webp",
+        "list": [
+          "Unlimited helpdesk",
+          "24/7 monitoring",
+          "Microsoft 365 management",
+          "Monthly reports"
+        ]
+      },
+      "ssdram": {
+        "title": "SSD & RAM Upgrade",
+        "alt": "SSD and RAM upgrade in Porto",
+        "desc": "Slow boot times? An SSD and more RAM give your PC a second life, with your data cloned over.",
+        "price": "from €40 + parts",
+        "badge": "POPULAR",
+        "img": "/img/services/08_ssd_ram.webp",
+        "list": [
+          "Current drive cloning",
+          "SSD and RAM installation",
+          "Boot and speed test",
+          "Data and programs kept"
+        ]
+      },
+      "virus": {
+        "title": "Virus & Malware Removal",
+        "alt": "Virus and malware removal in Porto",
+        "desc": "Pop-ups, slowness or strange behaviour? Full virus and malware removal with a security check.",
+        "price": "from €35",
+        "badge": "SECURITY",
+        "img": "/img/services/09_virus_malware.webp",
+        "list": [
+          "Full system scan",
+          "Virus and malware removal",
+          "Browser clean-up",
+          "Protection set up"
+        ]
+      },
+      "dados": {
+        "title": "Data Recovery",
+        "alt": "Data recovery in Porto",
+        "desc": "Deleted files or a drive that won't open? Basic data recovery with a clear diagnosis before we start.",
+        "price": "from €45",
+        "badge": "URGENT",
+        "img": "/img/services/10_recuperacao_dados.webp",
+        "list": [
+          "Drive diagnosis",
+          "Logical file recovery",
+          "Copy to drive or cloud",
+          "Physical damage: specialist lab"
+        ]
+      },
+      "migracao": {
+        "title": "New PC Migration",
+        "alt": "New PC migration in Porto",
+        "desc": "Bought a new computer? We move your files, email and programs from the old one, ready to use.",
+        "price": "from €40",
+        "badge": "PRACTICAL",
+        "img": "/img/services/11_migracao_pc.webp",
+        "list": [
+          "File transfer",
+          "Email and accounts set up",
+          "Essential programs installed",
+          "Old PC wiped safely"
+        ]
+      },
+      "emailnuvem": {
+        "title": "Email, Backup & Cloud",
+        "alt": "Email, backup and cloud setup in Porto",
+        "desc": "Professional email, automatic backups and cloud set up so you never lose anything.",
+        "price": "from €35",
+        "badge": "ESSENTIAL",
+        "img": "/img/services/12_email_backups_nuvem.webp",
+        "list": [
+          "Email on your domain",
+          "Automatic backups",
+          "Google Drive or OneDrive",
+          "Phone sync set up"
+        ]
+      },
+      "impressoras": {
+        "title": "Printers & Scanners",
+        "alt": "Printer and scanner setup in Porto",
+        "desc": "Printer won't print or join the Wi-Fi? Installation, setup and troubleshooting.",
+        "price": "from €30",
+        "badge": "FAST",
+        "img": "/img/services/13_impressoras_scanners.webp",
+        "list": [
+          "Installation and drivers",
+          "Wi-Fi or network connection",
+          "Scanner set up",
+          "Print test"
+        ]
+      },
+      "remoto": {
+        "title": "Remote Support",
+        "alt": "Remote IT support in Porto",
+        "desc": "Simple problem? We fix it remotely over a secure connection to your computer, no visit needed.",
+        "price": "from €25",
+        "badge": "FIRST HOUR",
+        "img": "/img/services/14_suporte_remoto.webp",
+        "list": [
+          "Secure guided connection",
+          "Remote diagnosis",
+          "Fixed on the spot",
+          "No travel needed"
+        ]
+      },
+      "cameras": {
+        "title": "Home Wi-Fi Cameras",
+        "alt": "Home Wi-Fi cameras in Porto",
+        "desc": "Watch your home from your phone: home Wi-Fi camera installation and app setup.",
+        "price": "from €150 + equipment",
+        "badge": "HOME",
+        "img": "/img/services/15_cameras_wifi_casa.webp",
+        "list": [
+          "Home Wi-Fi cameras",
+          "Phone app set up",
+          "Motion alerts",
+          "Local or cloud recording"
+        ]
+      },
+      "pos": {
+        "title": "POS System Setup",
+        "alt": "POS system setup in Porto",
+        "desc": "Your shop checkout set up: computer, receipt printer, network and basic training.",
+        "price": "from €120",
+        "badge": "BUSINESS",
+        "img": "/img/services/16_ponto_venda_pos.webp",
+        "list": [
+          "Checkout and peripherals set up",
+          "Receipt printer configured",
+          "Stable shop network",
+          "Basic training included"
+        ]
+      },
+      "workspace": {
+        "title": "Google Workspace / Microsoft 365",
+        "alt": "Google Workspace and Microsoft 365 in Porto",
+        "desc": "Professional email and team tools set up for your business, licences billed separately.",
+        "price": "from €49",
+        "badge": "BUSINESS",
+        "img": "/img/services/17_google_workspace_m365.webp",
+        "list": [
+          "Domain and email configured",
+          "Team accounts created",
+          "Shared Drive or OneDrive",
+          "Current email migrated"
+        ]
+      },
+      "presenca": {
+        "title": "Local Business Presence",
+        "alt": "Local business presence in Porto",
+        "desc": "Google Business, website and WhatsApp Business aligned so local customers find you.",
+        "price": "from €450",
+        "badge": "GROWTH",
+        "img": "/img/services/18_presenca_local_negocios.webp",
+        "list": [
+          "Optimised Google Business profile",
+          "Professional website",
+          "WhatsApp Business set up",
+          "Consistent details everywhere"
+        ]
+      },
+      "automacoesneg": {
+        "title": "Business Automations",
+        "alt": "Business automations in Porto",
+        "desc": "Automatic WhatsApp replies, appointment reminders and repetitive tasks handled on their own.",
+        "price": "from €90",
+        "badge": "NEW",
+        "img": "/img/services/19_automacoes_negocios.webp",
+        "list": [
+          "Automatic WhatsApp replies",
+          "Appointment reminders",
+          "Request triage",
+          "API messages billed separately"
+        ]
+      }
+    },
+    "es": {
+      "reparacao": {
+        "title": "Reparación de Ordenadores",
+        "alt": "Reparación de ordenadores en Oporto — LTech Solutions",
+        "desc": "Diagnóstico preciso y reparación rápida de portátiles y sobremesa en Oporto y Vila Nova de Gaia, con piezas de calidad y recogida a domicilio.",
+        "price": "desde 45 €",
+        "badge": "POPULAR",
+        "img": "/img/services/01_reparacion_mantenimiento.webp",
+        "list": [
+          "Diagnóstico en 24h",
+          "Cambio de pantalla, teclado, batería",
+          "Recuperación de datos",
+          "Garantía 90 días"
+        ]
+      },
+      "formatacao": {
+        "title": "Formateo y Optimización",
+        "alt": "Formateo y optimización de ordenadores en Oporto",
+        "desc": "Dejamos tu PC como nuevo. Instalación limpia y mantenimiento preventivo en Oporto y Gaia: drivers y optimización de arranque.",
+        "price": "desde 35 €",
+        "badge": "RÁPIDO",
+        "img": "/img/services/02_formateo.webp",
+        "list": [
+          "Copia de seguridad",
+          "Windows / macOS / Linux",
+          "Antivirus y drivers",
+          "PC 3x más rápido"
+        ]
+      },
+      "limpeza": {
+        "title": "Limpieza Interna",
+        "alt": "Limpieza interna de ordenador en Oporto y Gaia",
+        "desc": "¿Tu PC se sobrecalienta? Limpieza interna profunda en Oporto y Gaia, pasta térmica y mejora térmica.",
+        "price": "desde 30 €",
+        "badge": "ESENCIAL",
+        "img": "/img/services/03_limpieza.webp",
+        "list": [
+          "Limpieza total + aire",
+          "Pasta térmica premium",
+          "Reducción de ruido",
+          "Test de estrés"
+        ]
+      },
+      "redes": {
+        "title": "Redes y Wi-Fi",
+        "alt": "Instalación de Wi-Fi Mesh en Vila Nova de Gaia",
+        "desc": "Instalación y optimización de redes domésticas y empresariales en Oporto y Vila Nova de Gaia. Wi-Fi Mesh potente en todas partes.",
+        "price": "desde 60 €",
+        "badge": "PRO",
+        "img": "/img/services/04_redes.webp",
+        "list": [
+          "Mesh Wi-Fi",
+          "Configuración router",
+          "Seguridad de red",
+          "Soporte NAS e impresoras"
+        ]
+      },
+      "web": {
+        "title": "Webs y Tiendas Online",
+        "alt": "Creación de páginas web y tiendas online en Oporto",
+        "desc": "Creación de páginas web y tiendas online en Oporto: webs modernas, rápidas y que venden. Diseño responsivo, SEO y pagos integrados.",
+        "price": "desde 350 €",
+        "badge": "CRECIMIENTO",
+        "img": "/img/services/05_websites.webp",
+        "list": [
+          "Diseño UI/UX",
+          "WordPress / Next.js",
+          "SEO y Analytics",
+          "Soporte mensual"
+        ]
+      },
+      "automatizacao": {
+        "title": "Automatizaciones / n8n",
+        "alt": "Automatizaciones n8n para empresas en Oporto",
+        "desc": "Automatizamos tareas repetitivas para empresas en Oporto y Gaia: WhatsApp, emails, hojas de cálculo, CRMs con n8n, Make y scripts. Gana horas cada semana.",
+        "price": "desde 90 €",
+        "badge": "NUEVO",
+        "img": "/img/services/06_automatizaciones.webp",
+        "list": [
+          "WhatsApp + Google Sheets",
+          "Bots n8n / Make",
+          "Informes automáticos",
+          "CRM y email marketing"
+        ]
+      },
+      "empresas": {
+        "title": "Soporte para Empresas",
+        "alt": "Soporte informático para empresas en Oporto",
+        "desc": "Contrato mensual de soporte IT para empresas en Oporto y Gaia. Mantenimiento preventivo, helpdesk y gestión completa.",
+        "price": "desde 120 €/mes",
+        "badge": "MÁS POPULAR",
+        "img": "/img/services/07_empresas.webp",
+        "list": [
+          "Helpdesk ilimitado",
+          "Monitorización 24/7",
+          "Gestión Microsoft 365",
+          "Informes mensuales"
+        ]
+      },
+      "ssdram": {
+        "title": "Actualización SSD y RAM",
+        "alt": "Actualización SSD y RAM en Oporto",
+        "desc": "¿Tu PC tarda en arrancar? Un SSD y más RAM le dan una segunda vida, clonando tus datos.",
+        "price": "desde 40 € + piezas",
+        "badge": "POPULAR",
+        "img": "/img/services/08_ssd_ram.webp",
+        "list": [
+          "Clonado del disco actual",
+          "Instalación de SSD y RAM",
+          "Prueba de arranque y velocidad",
+          "Datos y programas conservados"
+        ]
+      },
+      "virus": {
+        "title": "Eliminación de Virus y Malware",
+        "alt": "Eliminación de virus y malware en Oporto",
+        "desc": "¿Ventanas emergentes, lentitud o comportamiento extraño? Eliminación completa de virus y malware y revisión de seguridad.",
+        "price": "desde 35 €",
+        "badge": "SEGURIDAD",
+        "img": "/img/services/09_virus_malware.webp",
+        "list": [
+          "Análisis completo del sistema",
+          "Eliminación de virus y malware",
+          "Revisión del navegador",
+          "Protección configurada"
+        ]
+      },
+      "dados": {
+        "title": "Recuperación de Datos",
+        "alt": "Recuperación de datos en Oporto",
+        "desc": "¿Archivos borrados o un disco que no abre? Recuperación básica de datos con diagnóstico claro antes de avanzar.",
+        "price": "desde 45 €",
+        "badge": "URGENTE",
+        "img": "/img/services/10_recuperacao_dados.webp",
+        "list": [
+          "Diagnóstico del disco",
+          "Recuperación lógica de archivos",
+          "Copia a disco o nube",
+          "Daño físico: laboratorio especializado"
+        ]
+      },
+      "migracao": {
+        "title": "Migración a PC Nuevo",
+        "alt": "Migración a PC nuevo en Oporto",
+        "desc": "¿Compraste un computador nuevo? Pasamos archivos, correo y programas del antiguo, listo para usar.",
+        "price": "desde 40 €",
+        "badge": "PRÁCTICO",
+        "img": "/img/services/11_migracao_pc.webp",
+        "list": [
+          "Transferencia de archivos",
+          "Correo y cuentas configurados",
+          "Programas esenciales instalados",
+          "PC antiguo limpio con seguridad"
+        ]
+      },
+      "emailnuvem": {
+        "title": "Correo, Copias y Nube",
+        "alt": "Correo, copias de seguridad y nube en Oporto",
+        "desc": "Correo profesional, copias de seguridad automáticas y nube configurada para no perder nada.",
+        "price": "desde 35 €",
+        "badge": "ESENCIAL",
+        "img": "/img/services/12_email_backups_nuvem.webp",
+        "list": [
+          "Correo con tu dominio",
+          "Copias automáticas",
+          "Google Drive o OneDrive",
+          "Sincronización en el celular"
+        ]
+      },
+      "impressoras": {
+        "title": "Impresoras y Escáneres",
+        "alt": "Instalación de impresoras y escáneres en Oporto",
+        "desc": "¿La impresora no imprime o no se conecta al Wi-Fi? Instalación, configuración y resolución de problemas.",
+        "price": "desde 30 €",
+        "badge": "RÁPIDO",
+        "img": "/img/services/13_impressoras_scanners.webp",
+        "list": [
+          "Instalación y drivers",
+          "Conexión Wi-Fi o red",
+          "Escáner configurado",
+          "Prueba de impresión"
+        ]
+      },
+      "remoto": {
+        "title": "Soporte Remoto",
+        "alt": "Soporte informático remoto en Oporto",
+        "desc": "¿Un problema simple? Lo resolvemos a distancia, sin desplazamiento, con conexión segura a tu computador.",
+        "price": "desde 25 €",
+        "badge": "1ª HORA",
+        "img": "/img/services/14_suporte_remoto.webp",
+        "list": [
+          "Conexión segura y guiada",
+          "Diagnóstico a distancia",
+          "Resolución al momento",
+          "Sin desplazamiento"
+        ]
+      },
+      "cameras": {
+        "title": "Cámaras Wi-Fi para Casa",
+        "alt": "Cámaras Wi-Fi para casa en Oporto",
+        "desc": "Ve tu casa desde el celular: instalación y configuración de cámaras Wi-Fi domésticas y de la app.",
+        "price": "desde 150 € + equipo",
+        "badge": "CASA",
+        "img": "/img/services/15_cameras_wifi_casa.webp",
+        "list": [
+          "Cámaras Wi-Fi domésticas",
+          "App en el celular configurada",
+          "Alertas de movimiento",
+          "Grabación local o nube"
+        ]
+      },
+      "pos": {
+        "title": "Punto de Venta / TPV",
+        "alt": "Punto de venta TPV en Oporto",
+        "desc": "Montaje de la caja de tu tienda: computador, impresora de tickets, red y formación básica.",
+        "price": "desde 120 €",
+        "badge": "NEGOCIOS",
+        "img": "/img/services/16_ponto_venda_pos.webp",
+        "list": [
+          "Caja y periféricos montados",
+          "Impresora de tickets configurada",
+          "Red de la tienda estable",
+          "Formación básica incluida"
+        ]
+      },
+      "workspace": {
+        "title": "Google Workspace / Microsoft 365",
+        "alt": "Google Workspace y Microsoft 365 en Oporto",
+        "desc": "Correo profesional y herramientas de equipo configuradas para tu empresa, licencias aparte.",
+        "price": "desde 49 €",
+        "badge": "EMPRESAS",
+        "img": "/img/services/17_google_workspace_m365.webp",
+        "list": [
+          "Dominio y correo configurados",
+          "Cuentas del equipo creadas",
+          "Drive o OneDrive compartido",
+          "Migración del correo actual"
+        ]
+      },
+      "presenca": {
+        "title": "Presencia Local para Negocios",
+        "alt": "Presencia local para negocios en Oporto",
+        "desc": "Google Business, web y WhatsApp Business alineados para que los clientes de la zona te encuentren.",
+        "price": "desde 450 €",
+        "badge": "CRECIMIENTO",
+        "img": "/img/services/18_presenca_local_negocios.webp",
+        "list": [
+          "Perfil Google Business optimizado",
+          "Web profesional",
+          "WhatsApp Business configurado",
+          "Datos iguales en todas partes"
+        ]
+      },
+      "automacoesneg": {
+        "title": "Automatizaciones para Negocios",
+        "alt": "Automatizaciones para negocios en Oporto",
+        "desc": "Respuestas automáticas en WhatsApp, recordatorios de citas y tareas repetitivas resueltas solas.",
+        "price": "desde 90 €",
+        "badge": "NUEVO",
+        "img": "/img/services/19_automacoes_negocios.webp",
+        "list": [
+          "Respuestas automáticas WhatsApp",
+          "Recordatorios de citas",
+          "Clasificación de pedidos",
+          "Mensajes de la API aparte"
+        ]
+      }
+    }
   },
-  "en": {
-   "reparacao": {
-    "title": "Computer Repair",
-    "alt": "Computer repair in Porto — LTech Solutions",
-    "desc": "Accurate diagnostics and fast repair for laptops and desktops in Porto and Vila Nova de Gaia, with quality parts and home pickup.",
-    "price": "from €45",
-    "badge": "POPULAR",
-    "img": "/img/services/01_reparacion_mantenimiento.webp",
-    "list": [
-     "24h diagnostics",
-     "Screen, keyboard, battery replacement",
-     "Data recovery",
-     "90-day warranty"
-    ]
-   },
-   "formatacao": {
-    "title": "Formatting & Optimization",
-    "alt": "Formatting and optimization of computers in Porto",
-    "desc": "We make your PC feel brand new. Clean install, preventive maintenance, drivers and boot optimization in Porto and Gaia.",
-    "price": "from €35",
-    "badge": "FAST",
-    "img": "/img/services/02_formateo.webp",
-    "list": [
-     "Secure backup",
-     "Windows / macOS / Linux",
-     "Antivirus & drivers",
-     "3x faster PC"
-    ]
-   },
-   "limpeza": {
-    "title": "Internal Cleaning",
-    "alt": "Internal cleaning of a computer in Porto and Gaia",
-    "desc": "Overheating? Deep cleaning, premium thermal paste and thermal performance boost in Porto and Gaia.",
-    "price": "from €30",
-    "badge": "ESSENTIAL",
-    "img": "/img/services/03_limpieza.webp",
-    "list": [
-     "Full dust removal",
-     "Premium thermal paste",
-     "Noise reduction",
-     "Stress test"
-    ]
-   },
-   "redes": {
-    "title": "Networking & Wi-Fi",
-    "alt": "Mesh Wi-Fi installation in Vila Nova de Gaia",
-    "desc": "Home and business network setup in Porto and Vila Nova de Gaia. Strong Mesh Wi-Fi in every room.",
-    "price": "from €60",
-    "badge": "PRO",
-    "img": "/img/services/04_redes.webp",
-    "list": [
-     "Mesh Wi-Fi",
-     "Router configuration",
-     "Network security",
-     "NAS & printer support"
-    ]
-   },
-   "web": {
-    "title": "Websites & Stores",
-    "alt": "Website and online store creation in Porto",
-    "desc": "Website and online store creation in Porto: modern, fast websites that convert. Responsive design, SEO and payments.",
-    "price": "from €350",
-    "badge": "GROWTH",
-    "img": "/img/services/05_websites.webp",
-    "list": [
-     "UI/UX Design",
-     "WordPress / Next.js",
-     "SEO & Analytics",
-     "Monthly support"
-    ]
-   },
-   "automatizacao": {
-    "title": "Automations / n8n",
-    "alt": "n8n automations for businesses in Porto",
-    "desc": "We automate repetitive tasks for businesses in Porto and Gaia: WhatsApp, emails, sheets, CRMs with n8n, Make and scripts. Save hours every week.",
-    "price": "from €90",
-    "badge": "NEW",
-    "img": "/img/services/06_automatizaciones.webp",
-    "list": [
-     "WhatsApp + Google Sheets",
-     "n8n / Make bots",
-     "Automated reports",
-     "CRM & email marketing"
-    ]
-   },
-   "empresas": {
-    "title": "Business Support",
-    "alt": "IT support for businesses in Porto",
-    "desc": "Monthly IT support contract for businesses in Porto and Gaia. Preventive maintenance, helpdesk and full fleet management.",
-    "price": "from €120/mo",
-    "badge": "MOST POPULAR",
-    "img": "/img/services/07_empresas.webp",
-    "list": [
-     "Unlimited helpdesk",
-     "24/7 monitoring",
-     "Microsoft 365 management",
-     "Monthly reports"
-    ]
-   },
-   "ssdram": {
-    "title": "SSD & RAM Upgrade",
-    "alt": "SSD and RAM upgrade in Porto",
-    "desc": "Slow boot times? An SSD and more RAM give your PC a second life, with your data cloned over.",
-    "price": "from €40 + parts",
-    "badge": "POPULAR",
-    "img": "/img/services/08_ssd_ram.webp",
-    "list": [
-     "Current drive cloning",
-     "SSD and RAM installation",
-     "Boot and speed test",
-     "Data and programs kept"
-    ]
-   },
-   "virus": {
-    "title": "Virus & Malware Removal",
-    "alt": "Virus and malware removal in Porto",
-    "desc": "Pop-ups, slowness or strange behaviour? Full virus and malware removal with a security check.",
-    "price": "from €35",
-    "badge": "SECURITY",
-    "img": "/img/services/09_virus_malware.webp",
-    "list": [
-     "Full system scan",
-     "Virus and malware removal",
-     "Browser clean-up",
-     "Protection set up"
-    ]
-   },
-   "dados": {
-    "title": "Data Recovery",
-    "alt": "Data recovery in Porto",
-    "desc": "Deleted files or a drive that won't open? Basic data recovery with a clear diagnosis before we start.",
-    "price": "from €45",
-    "badge": "URGENT",
-    "img": "/img/services/10_recuperacao_dados.webp",
-    "list": [
-     "Drive diagnosis",
-     "Logical file recovery",
-     "Copy to drive or cloud",
-     "Physical damage: specialist lab"
-    ]
-   },
-   "migracao": {
-    "title": "New PC Migration",
-    "alt": "New PC migration in Porto",
-    "desc": "Bought a new computer? We move your files, email and programs from the old one, ready to use.",
-    "price": "from €40",
-    "badge": "PRACTICAL",
-    "img": "/img/services/11_migracao_pc.webp",
-    "list": [
-     "File transfer",
-     "Email and accounts set up",
-     "Essential programs installed",
-     "Old PC wiped safely"
-    ]
-   },
-   "emailnuvem": {
-    "title": "Email, Backup & Cloud",
-    "alt": "Email, backup and cloud setup in Porto",
-    "desc": "Professional email, automatic backups and cloud set up so you never lose anything.",
-    "price": "from €35",
-    "badge": "ESSENTIAL",
-    "img": "/img/services/12_email_backups_nuvem.webp",
-    "list": [
-     "Email on your domain",
-     "Automatic backups",
-     "Google Drive or OneDrive",
-     "Phone sync set up"
-    ]
-   },
-   "impressoras": {
-    "title": "Printers & Scanners",
-    "alt": "Printer and scanner setup in Porto",
-    "desc": "Printer won't print or join the Wi-Fi? Installation, setup and troubleshooting.",
-    "price": "from €30",
-    "badge": "FAST",
-    "img": "/img/services/13_impressoras_scanners.webp",
-    "list": [
-     "Installation and drivers",
-     "Wi-Fi or network connection",
-     "Scanner set up",
-     "Print test"
-    ]
-   },
-   "remoto": {
-    "title": "Remote Support",
-    "alt": "Remote IT support in Porto",
-    "desc": "Simple problem? We fix it remotely over a secure connection to your computer, no visit needed.",
-    "price": "from €25",
-    "badge": "FIRST HOUR",
-    "img": "/img/services/14_suporte_remoto.webp",
-    "list": [
-     "Secure guided connection",
-     "Remote diagnosis",
-     "Fixed on the spot",
-     "No travel needed"
-    ]
-   },
-   "cameras": {
-    "title": "Home Wi-Fi Cameras",
-    "alt": "Home Wi-Fi cameras in Porto",
-    "desc": "Watch your home from your phone: home Wi-Fi camera installation and app setup.",
-    "price": "from €150 + equipment",
-    "badge": "HOME",
-    "img": "/img/services/15_cameras_wifi_casa.webp",
-    "list": [
-     "Home Wi-Fi cameras",
-     "Phone app set up",
-     "Motion alerts",
-     "Local or cloud recording"
-    ]
-   },
-   "pos": {
-    "title": "POS System Setup",
-    "alt": "POS system setup in Porto",
-    "desc": "Your shop checkout set up: computer, receipt printer, network and basic training.",
-    "price": "from €120",
-    "badge": "BUSINESS",
-    "img": "/img/services/16_ponto_venda_pos.webp",
-    "list": [
-     "Checkout and peripherals set up",
-     "Receipt printer configured",
-     "Stable shop network",
-     "Basic training included"
-    ]
-   },
-   "workspace": {
-    "title": "Google Workspace / Microsoft 365",
-    "alt": "Google Workspace and Microsoft 365 in Porto",
-    "desc": "Professional email and team tools set up for your business, licences billed separately.",
-    "price": "from €49",
-    "badge": "BUSINESS",
-    "img": "/img/services/17_google_workspace_m365.webp",
-    "list": [
-     "Domain and email configured",
-     "Team accounts created",
-     "Shared Drive or OneDrive",
-     "Current email migrated"
-    ]
-   },
-   "presenca": {
-    "title": "Local Business Presence",
-    "alt": "Local business presence in Porto",
-    "desc": "Google Business, website and WhatsApp Business aligned so local customers find you.",
-    "price": "from €450",
-    "badge": "GROWTH",
-    "img": "/img/services/18_presenca_local_negocios.webp",
-    "list": [
-     "Optimised Google Business profile",
-     "Professional website",
-     "WhatsApp Business set up",
-     "Consistent details everywhere"
-    ]
-   },
-   "automacoesneg": {
-    "title": "Business Automations",
-    "alt": "Business automations in Porto",
-    "desc": "Automatic WhatsApp replies, appointment reminders and repetitive tasks handled on their own.",
-    "price": "from €90",
-    "badge": "NEW",
-    "img": "/img/services/19_automacoes_negocios.webp",
-    "list": [
-     "Automatic WhatsApp replies",
-     "Appointment reminders",
-     "Request triage",
-     "API messages billed separately"
-    ]
-   }
+  "ui": {
+    "pt": {
+      "nav": {
+        "servicos": "SERVIÇOS",
+        "precos": "PREÇOS",
+        "faq": "FAQ",
+        "cobertura": "COBERTURA",
+        "recursos": "RECURSOS",
+        "contacto": "CONTACTO",
+        "cta": "Falar Agora"
+      },
+      "recursos": {
+        "badge": "CENTRO DE RECURSOS • DOWNLOADS",
+        "title": "Recursos & Ferramentas",
+        "sub": "Manuais técnicos, utilitários práticos e guias preparados pela nossa equipa para ajudar utilizadores e profissionais a diagnosticar e manter os seus computadores.",
+        "featuredBadge": "LIVRO OFICIAL • AUTORIA PRÓPRIA",
+        "freePill": "100% GRATUITO",
+        "featuredTitle": "Manual Completo: Reparación y Mantenimiento de PCs",
+        "author": "Por Luis Vásquez • Fundador da LTech Solutions",
+        "specs": "37 Páginas • PDF Completo • 10.1 MB • Edição do Professor v2.0",
+        "desc": "Manual educativo completo e prático com metodologia passo a passo para diagnóstico de avarias, montagem e substituição de hardware, manutenção preventiva, refrigeração, otimização de discos e sistemas, e procedimentos de bancada profissional.",
+        "points": [
+          "Diagnóstico metódico de falhas de arranque, ecrã azul e hardware",
+          "Manutenção preventiva completa e aplicação correta de massa térmica",
+          "Otimização avançada de Windows, gestão de discos SSD e segurança",
+          "Casos práticos reais de bancada explicados passo a passo"
+        ],
+        "btnDownload": "Descarregar Manual (PDF 10 MB)",
+        "btnPreview": "Visualizar Online",
+        "upcomingTitle": "Mais Ferramentas em Breve",
+        "upcomingSub": "Estamos a preparar novos utilitários e checklists gratuitos para a comunidade.",
+        "items": [
+          {
+            "tag": "DIAGNÓSTICO",
+            "title": "Checklist de Saúde do PC",
+            "desc": "Folha de verificação rápida em 15 pontos para testar temperaturas, discos (SMART) e desempenho antes de formatar.",
+            "status": "Em Breve"
+          },
+          {
+            "tag": "OTIMIZAÇÃO",
+            "title": "Scripts de Limpeza Segura",
+            "desc": "Coleção de scripts PowerShell seguros e transparentes para eliminar temporais e acelerar o arranque do sistema.",
+            "status": "Em Breve"
+          },
+          {
+            "tag": "SEGURANÇA",
+            "title": "Guia de Backups & Proteção",
+            "desc": "Manual essencial para proteção de dados familiares e empresariais contra ransomware com estratégia 3-2-1.",
+            "status": "Em Breve"
+          }
+        ]
+      },
+      "hero": {
+        "badge": "LTech Solutions • Porto e Grande Porto",
+        "title1": "Reparação de Computadores,",
+        "title2": "Redes Wi-Fi e Websites no Porto",
+        "subtitle": "Reparação e manutenção de computadores no Porto e em Vila Nova de Gaia, redes Wi-Fi Mesh, criação de websites e automações n8n. Tecnologia em boas mãos: serviço rápido, honesto e profissional para particulares e empresas.",
+        "cta1": "Pedir Orçamento",
+        "cta2": "Ver Serviços",
+        "pill1": "Diagnóstico Honesto",
+        "pill2": "Resposta 2h",
+        "atendimento": "Atendimento em Porto, Matosinhos, Maia, Vila Nova de Gaia e online para todo o país. Levantamento e entrega disponível. 9h-19h"
+      },
+      "servicesTitle": "O que fazemos no Porto e em Gaia",
+      "servicesSub": "Reparação, manutenção e criação de websites no Porto e em Vila Nova de Gaia. Escolhe um serviço e vê detalhes, preço e o que inclui. Resposta rápida, sem surpresas.",
+      "selectLabel": "Escolher serviço",
+      "pricingTitle": "Preços transparentes",
+      "pricingSub": "Sem letras pequenas. Orçamento fechado antes de começar.",
+      "faqTitle": "Perguntas frequentes",
+      "coberturaTitle": "Cobertura",
+      "coberturaDesc": "Reparação de computadores ao domicílio no Porto e em Vila Nova de Gaia. Baseados no Porto, cobrimos 15 km ao redor: Porto, Matosinhos, Maia, Gondomar e Gaia. Para o resto do país: suporte remoto e automações online.",
+      "coberturaActive": "Cobertura ativa",
+      "coberturaRadius": "Raio 15km",
+      "contactoTitle": "Vamos resolver",
+      "form": {
+        "nome": "Nome",
+        "nomePh": "O teu nome",
+        "telefone": "Telefone",
+        "telefonePh": "+351 936 177 018",
+        "email": "Email",
+        "emailPh": "contacto@exemplo.com",
+        "tipo": "Tipo de serviço",
+        "outro": "Outro",
+        "msg": "Mensagem",
+        "msgPh": "Descreve o problema ou o que precisas...",
+        "btn": "Enviar Pedido",
+        "label": "Formulário de contacto - resposta em até 2h úteis",
+        "consent": "Ao enviar, aceitas contacto por WhatsApp/Email para orçamento.",
+        "success": "✅ Mensagem enviada! Respondemos em até 2h.",
+        "error": "❌ Erro ao enviar. Tenta WhatsApp +351 936 177 018",
+        "formspree_note": "Formulário seguro via Formspree • Resposta para contacto@ltech-solutions.pt",
+        "recaptcha_note": "Este site é protegido por reCAPTCHA e aplicam-se a"
+      },
+      "cookie": {
+        "text": "Só armazenamento essencial; mapa externo apenas com consentimento. Sem análise nem publicidade.",
+        "bannerPrefix": "Só usamos armazenamento essencial. Consulte a ",
+        "bannerLink": "Política de Cookies",
+        "bannerSuffix": ".",
+        "accept": "Aceitar",
+        "reject": "Rejeitar",
+        "policy": "Política",
+        "ck_title": "Política de Cookies - LTech Solutions",
+        "ck_close": "Fechar",
+        "ck_acceptAll": "Aceitar Tudo"
+      }
+    },
+    "en": {
+      "nav": {
+        "servicos": "SERVICES",
+        "precos": "PRICING",
+        "faq": "FAQ",
+        "cobertura": "COVERAGE",
+        "recursos": "RESOURCES",
+        "contacto": "CONTACT",
+        "cta": "Talk Now"
+      },
+      "recursos": {
+        "badge": "RESOURCE CENTER • DOWNLOADS",
+        "title": "Resources & Tools",
+        "sub": "Technical manuals, practical utilities, and guides crafted by our team to help users and professionals diagnose and maintain their computers.",
+        "featuredBadge": "OFFICIAL BOOK • ORIGINAL AUTHORSHIP",
+        "freePill": "100% FREE",
+        "featuredTitle": "Complete Handbook: PC Repair & Maintenance",
+        "author": "By Luis Vásquez • Founder of LTech Solutions",
+        "specs": "37 Pages • Complete PDF • 10.1 MB • Teacher Edition v2.0",
+        "desc": "Comprehensive and practical educational manual featuring a step-by-step methodology for hardware failure diagnosis, component assembly, preventive maintenance, thermal cooling, disk & system optimization, and professional workbench workflows.",
+        "points": [
+          "Methodical troubleshooting for boot failures, blue screens, and hardware issues",
+          "Complete preventive maintenance and proper thermal paste application",
+          "Advanced Windows optimization, SSD management, and system security",
+          "Real-world workbench diagnostic case studies explained step by step"
+        ],
+        "btnDownload": "Download Manual (PDF 10 MB)",
+        "btnPreview": "Read Online",
+        "upcomingTitle": "More Tools Coming Soon",
+        "upcomingSub": "We are actively preparing new free utilities and checklists for the community.",
+        "items": [
+          {
+            "tag": "DIAGNOSTICS",
+            "title": "PC Health Checklist",
+            "desc": "Quick 15-point inspection sheet to check temperatures, drive health (SMART), and performance before formatting.",
+            "status": "Coming Soon"
+          },
+          {
+            "tag": "OPTIMIZATION",
+            "title": "Safe Cleanup Scripts",
+            "desc": "Collection of transparent and secure PowerShell scripts to purge temporary caches and speed up boot times.",
+            "status": "Coming Soon"
+          },
+          {
+            "tag": "SECURITY",
+            "title": "Backup & Protection Guide",
+            "desc": "Essential manual for safeguarding personal and business data against ransomware using the 3-2-1 strategy.",
+            "status": "Coming Soon"
+          }
+        ]
+      },
+      "hero": {
+        "badge": "LTech Solutions • Porto & Greater Porto",
+        "title1": "Computer Repair,",
+        "title2": "Wi-Fi & Websites in Porto",
+        "subtitle": "Computer repair and maintenance in Porto and Vila Nova de Gaia, Mesh Wi-Fi, website creation and n8n automations. Technology in good hands: fast, honest and professional for home and business.",
+        "cta1": "Get Quote",
+        "cta2": "See Services",
+        "pill1": "Honest Diagnosis",
+        "pill2": "2h Response",
+        "atendimento": "On-site in Porto, Matosinhos, Maia, Vila Nova de Gaia and remote nationwide. Pickup & delivery. 9am-7pm"
+      },
+      "servicesTitle": "What we do in Porto & Gaia",
+      "servicesSub": "Computer repair, maintenance and website creation in Porto and Vila Nova de Gaia. Pick a service to see details, price and inclusions. Fast response, no surprises.",
+      "selectLabel": "Choose service",
+      "pricingTitle": "Transparent pricing",
+      "pricingSub": "No small print. Fixed quote before we start.",
+      "faqTitle": "FAQ",
+      "coberturaTitle": "Coverage",
+      "coberturaDesc": "Computer repair at home in Porto and Vila Nova de Gaia. Based in Porto, we cover 15 km around: Porto, Matosinhos, Maia, Gondomar and Gaia. Remote support and automations available nationwide.",
+      "coberturaActive": "Active coverage",
+      "coberturaRadius": "Radius 15km",
+      "contactoTitle": "Let's fix it",
+      "form": {
+        "nome": "Name",
+        "nomePh": "Your name",
+        "telefone": "Phone",
+        "telefonePh": "+351 936 177 018",
+        "email": "Email",
+        "emailPh": "contact@example.com",
+        "tipo": "Service type",
+        "outro": "Other",
+        "msg": "Message",
+        "msgPh": "Describe the issue or what you need...",
+        "btn": "Send Request",
+        "label": "Contact form - reply within 2h business hours",
+        "consent": "By sending, you agree to be contacted via WhatsApp/Email for a quote.",
+        "success": "✅ Message sent! We'll reply within 2h.",
+        "error": "❌ Failed to send. Try WhatsApp +351 936 177 018",
+        "formspree_note": "Secure form via Formspree • Reply to contacto@ltech-solutions.pt",
+        "recaptcha_note": "This site is protected by reCAPTCHA and the Google"
+      },
+      "cookie": {
+        "text": "Essential storage only; external map only with consent. No analytics or advertising.",
+        "bannerPrefix": "We only use essential storage. See our ",
+        "bannerLink": "Cookie Policy",
+        "bannerSuffix": ".",
+        "accept": "Accept",
+        "reject": "Reject",
+        "policy": "Policy",
+        "ck_title": "Cookie Policy - LTech Solutions",
+        "ck_close": "Close",
+        "ck_acceptAll": "Accept All"
+      }
+    },
+    "es": {
+      "nav": {
+        "servicos": "SERVICIOS",
+        "precos": "PRECIOS",
+        "faq": "FAQ",
+        "cobertura": "COBERTURA",
+        "recursos": "RECURSOS",
+        "contacto": "CONTACTO",
+        "cta": "Hablar Ahora"
+      },
+      "recursos": {
+        "badge": "CENTRO DE RECURSOS • DESCARGAS",
+        "title": "Recursos y Herramientas",
+        "sub": "Manuales técnicos, utilidades prácticas y guías preparadas por nuestro equipo para ayudar a usuarios y profesionales a diagnosticar y mantener sus ordenadores.",
+        "featuredBadge": "LIBRO OFICIAL • AUTORÍA PROPIA",
+        "freePill": "100% GRATIS",
+        "featuredTitle": "Manual Completo: Reparación y Mantenimiento de PCs",
+        "author": "Por Luis Vásquez • Fundador de LTech Solutions",
+        "specs": "37 Páginas • PDF Completo • 10.1 MB • Edición del Profesor v2.0",
+        "desc": "Manual educativo completo y práctico con metodología paso a paso para diagnóstico de averías, montaje y sustitución de hardware, mantenimiento preventivo, refrigeración, optimización de discos y sistemas, y procedimientos de taller profesional.",
+        "points": [
+          "Diagnóstico metódico de fallos de arranque, pantallas azules y hardware",
+          "Mantenimiento preventivo completo y correcta aplicación de pasta térmica",
+          "Optimización avanzada de Windows, gestión de discos SSD y seguridad",
+          "Casos prácticos reales de taller explicados paso a paso"
+        ],
+        "btnDownload": "Descargar Manual (PDF 10 MB)",
+        "btnPreview": "Ver Online",
+        "upcomingTitle": "Más Herramientas Próximamente",
+        "upcomingSub": "Estamos preparando nuevas utilidades y checklists gratuitos para la comunidad.",
+        "items": [
+          {
+            "tag": "DIAGNÓSTICO",
+            "title": "Checklist de Salud del PC",
+            "desc": "Hoja de verificación rápida de 15 puntos para comprobar temperaturas, discos (SMART) y rendimiento antes de formatear.",
+            "status": "Próximamente"
+          },
+          {
+            "tag": "OPTIMIZACIÓN",
+            "title": "Scripts de Limpieza Segura",
+            "desc": "Colección de scripts PowerShell seguros y transparentes para limpiar temporales y acelerar el arranque del sistema.",
+            "status": "Próximamente"
+          },
+          {
+            "tag": "SEGURIDAD",
+            "title": "Guía de Copias de Seguridad & Protección",
+            "desc": "Manual esencial para protección de datos personales y empresariales contra ransomware con estrategia 3-2-1.",
+            "status": "Próximamente"
+          }
+        ]
+      },
+      "hero": {
+        "badge": "OPORTO • VILA NOVA DE GAIA • A DOMICILIO",
+        "title1": "Reparación de Ordenadores,",
+        "title2": "Redes Wi-Fi y Webs en Oporto",
+        "subtitle": "Reparación y mantenimiento de ordenadores en Oporto y Vila Nova de Gaia, Wi-Fi Mesh, creación de páginas web y automatizaciones n8n. Tecnología en buenas manos: servicio rápido, honesto y profesional para particulares y empresas.",
+        "cta1": "Pedir Presupuesto",
+        "cta2": "Ver Servicios",
+        "pill1": "Diagnóstico Honesto",
+        "pill2": "Respuesta 2h",
+        "atendimento": "Atención en Oporto, Vila Nova de Gaia, Matosinhos, Maia y remoto en todo el país. Recogida y entrega. 9h-19h"
+      },
+      "servicesTitle": "Qué hacemos en Oporto y Gaia",
+      "servicesSub": "Reparación, mantenimiento y creación de páginas web en Oporto y Vila Nova de Gaia. Elige un servicio y ve detalles, precio y qué incluye. Respuesta rápida, sin sorpresas.",
+      "selectLabel": "Elegir servicio",
+      "pricingTitle": "Precios transparentes",
+      "pricingSub": "Sin letra pequeña. Presupuesto cerrado antes de empezar.",
+      "faqTitle": "Preguntas frecuentes",
+      "coberturaTitle": "Cobertura",
+      "coberturaDesc": "Reparación de ordenadores a domicilio en Oporto y Vila Nova de Gaia. Con base en Oporto, cubrimos 15 km alrededor: Oporto, Matosinhos, Maia, Gondomar y Gaia. Soporte remoto y automatizaciones en todo el país.",
+      "coberturaActive": "Cobertura activa",
+      "coberturaRadius": "Radio 15km",
+      "contactoTitle": "Vamos a resolverlo",
+      "form": {
+        "nome": "Nombre",
+        "nomePh": "Tu nombre",
+        "telefone": "Teléfono",
+        "telefonePh": "+351 936 177 018",
+        "email": "Email",
+        "emailPh": "contacto@ejemplo.com",
+        "tipo": "Tipo de servicio",
+        "outro": "Otro",
+        "msg": "Mensaje",
+        "msgPh": "Describe el problema o lo que necesitas...",
+        "btn": "Enviar Solicitud",
+        "label": "Formulario de contacto - respuesta en 2h laborables",
+        "consent": "Al enviar, aceptas contacto por WhatsApp/Email para presupuesto.",
+        "success": "✅ ¡Mensaje enviado! Respondemos en 2h.",
+        "error": "❌ Error al enviar. Prueba WhatsApp +351 936 177 018",
+        "formspree_note": "Formulario seguro vía Formspree • Respuesta a contacto@ltech-solutions.pt",
+        "recaptcha_note": "Este sitio está protegido por reCAPTCHA y se aplican la"
+      },
+      "cookie": {
+        "text": "Solo almacenamiento esencial; mapa externo solo con consentimiento. Sin análisis ni publicidad.",
+        "bannerPrefix": "Solo usamos almacenamiento esencial. Consulta la ",
+        "bannerLink": "Política de Cookies",
+        "bannerSuffix": ".",
+        "accept": "Aceptar",
+        "reject": "Rechazar",
+        "policy": "Política",
+        "ck_title": "Política de Cookies - LTech Solutions",
+        "ck_close": "Cerrar",
+        "ck_acceptAll": "Aceptar Todo"
+      }
+    }
   },
-  "es": {
-   "reparacao": {
-    "title": "Reparación de Ordenadores",
-    "alt": "Reparación de ordenadores en Oporto — LTech Solutions",
-    "desc": "Diagnóstico preciso y reparación rápida de portátiles y sobremesa en Oporto y Vila Nova de Gaia, con piezas de calidad y recogida a domicilio.",
-    "price": "desde 45 €",
-    "badge": "POPULAR",
-    "img": "/img/services/01_reparacion_mantenimiento.webp",
-    "list": [
-     "Diagnóstico en 24h",
-     "Cambio de pantalla, teclado, batería",
-     "Recuperación de datos",
-     "Garantía 90 días"
+  "meta": {
+    "pt": {
+      "title": "Reparação de Computadores Porto e Gaia | LTech Solutions",
+      "desc": "LTech Solutions - Luis Vásquez. Reparação e manutenção de computadores e criação de websites no Porto e em Vila Nova de Gaia. Wi-Fi Mesh, formatação e limpeza. Diagnóstico honesto, resposta em 2h. +351 936 177 018"
+    },
+    "en": {
+      "title": "Computer Repair Porto & Gaia | LTech Solutions",
+      "desc": "LTech Solutions - Luis Vásquez. Computer repair and maintenance, Mesh Wi-Fi and website creation in Porto and Vila Nova de Gaia. Honest diagnosis, 2h response. +351 936 177 018"
+    },
+    "es": {
+      "title": "Reparación de Ordenadores Oporto y Gaia | LTech Solutions",
+      "desc": "LTech Solutions - Luis Vásquez. Reparación y mantenimiento de ordenadores y creación de páginas web en Oporto y Vila Nova de Gaia. Wi-Fi Mesh, formateo y limpieza. Diagnóstico honesto, respuesta en 2h. +351 936 177 018"
+    }
+  },
+  "cookiePolicy": {
+    "pt": [
+      {
+        "h": "Resumo",
+        "p": "Não usamos cookies de análise nem de publicidade. Armazenamento essencial: ltech-cookie-consent (escolha de cookies, 6 meses) e ltech-lang (idioma escolhido). O mapa OpenStreetMap só carrega com consentimento. Política completa em /politica-cookies/."
+      }
+    ],
+    "en": [
+      {
+        "h": "Summary",
+        "p": "We use no analytics or advertising cookies. Essential storage: ltech-cookie-consent (cookie choice, 6 months) and ltech-lang (chosen language). The OpenStreetMap map only loads with consent. Full policy at /en/cookie-policy/."
+      }
+    ],
+    "es": [
+      {
+        "h": "Resumen",
+        "p": "No usamos cookies de análisis ni de publicidad. Almacenamiento esencial: ltech-cookie-consent (elección de cookies, 6 meses) y ltech-lang (idioma elegido). El mapa OpenStreetMap solo carga con consentimiento. Política completa en /es/politica-cookies/."
+      }
     ]
-   },
-   "formatacao": {
-    "title": "Formateo y Optimización",
-    "alt": "Formateo y optimización de ordenadores en Oporto",
-    "desc": "Dejamos tu PC como nuevo. Instalación limpia y mantenimiento preventivo en Oporto y Gaia: drivers y optimización de arranque.",
-    "price": "desde 35 €",
-    "badge": "RÁPIDO",
-    "img": "/img/services/02_formateo.webp",
-    "list": [
-     "Copia de seguridad",
-     "Windows / macOS / Linux",
-     "Antivirus y drivers",
-     "PC 3x más rápido"
+  },
+  "faq": {
+    "pt": [
+      {
+        "q": "Quanto tempo demora uma reparação?",
+        "a": "A maioria das reparações é feita em 24-48h. Casos com peças por encomenda: 3-5 dias úteis."
+      },
+      {
+        "q": "Fazem reparação de computadores em Vila Nova de Gaia?",
+        "a": "Sim. Fazemos reparação e manutenção de computadores ao domicílio em Vila Nova de Gaia e no Porto, com levantamento e entrega. A maioria das reparações é feita em 24-48h."
+      },
+      {
+        "q": "Fazem levantamento ao domicílio?",
+        "a": "Sim, em Porto e arredores até 15km. Agendamento no mesmo dia quando possível."
+      },
+      {
+        "q": "O diagnóstico tem custo?",
+        "a": "O diagnóstico é gratuito se avançares com a reparação. Caso contrário, 15€ que abatem no futuro serviço."
+      },
+      {
+        "q": "Trabalham com empresas?",
+        "a": "Sim, temos contratos mensais com helpdesk, monitorização e gestão Microsoft 365."
+      },
+      {
+        "q": "As automações com n8n funcionam com WhatsApp?",
+        "a": "Sim. Integramos WhatsApp, Gmail, Sheets, CRMs e muito mais. Criamos fluxos que poupam horas."
+      },
+      {
+        "q": "Dão garantia?",
+        "a": "Sim, 90 dias em mão-de-obra e garantia do fabricante nas peças."
+      }
+    ],
+    "en": [
+      {
+        "q": "How long does a repair take?",
+        "a": "Most repairs in 24-48h. Parts on order: 3-5 business days."
+      },
+      {
+        "q": "Do you repair computers in Vila Nova de Gaia?",
+        "a": "Yes. We repair and maintain computers at home in Vila Nova de Gaia and Porto, with pickup and delivery. Most repairs take 24-48h."
+      },
+      {
+        "q": "Do you pickup at home?",
+        "a": "Yes, in Porto and within 15km. Same-day scheduling when possible."
+      },
+      {
+        "q": "Is diagnosis free?",
+        "a": "Free if you proceed with repair. Otherwise 15€ credited to future service."
+      },
+      {
+        "q": "Do you work with companies?",
+        "a": "Yes, monthly contracts with helpdesk, monitoring and M365 management."
+      },
+      {
+        "q": "Do n8n automations work with WhatsApp?",
+        "a": "Yes. We integrate WhatsApp, Gmail, Sheets, CRMs and more."
+      },
+      {
+        "q": "Do you offer warranty?",
+        "a": "Yes, 90 days labor and manufacturer warranty on parts."
+      }
+    ],
+    "es": [
+      {
+        "q": "¿Cuánto tarda una reparación?",
+        "a": "La mayoría en 24-48h. Piezas por encargo: 3-5 días laborables."
+      },
+      {
+        "q": "¿Reparan ordenadores en Vila Nova de Gaia?",
+        "a": "Sí. Reparamos y mantenemos ordenadores a domicilio en Vila Nova de Gaia y Oporto, con recogida y entrega. La mayoría de las reparaciones tardan 24-48h."
+      },
+      {
+        "q": "¿Recogéis a domicilio?",
+        "a": "Sí, en Oporto y hasta 15km. Cita el mismo día si es posible."
+      },
+      {
+        "q": "¿El diagnóstico tiene coste?",
+        "a": "Gratis si avanzas con la reparación. Si no, 15€ descontables en futuro servicio."
+      },
+      {
+        "q": "¿Trabajáis con empresas?",
+        "a": "Sí, contratos mensuales con helpdesk, monitorización y gestión M365."
+      },
+      {
+        "q": "¿Las automatizaciones con n8n funcionan con WhatsApp?",
+        "a": "Sí. Integramos WhatsApp, Gmail, Sheets, CRMs y más."
+      },
+      {
+        "q": "¿Dáis garantía?",
+        "a": "Sí, 90 días mano de obra y garantía fabricante en piezas."
+      }
     ]
-   },
-   "limpeza": {
-    "title": "Limpieza Interna",
-    "alt": "Limpieza interna de ordenador en Oporto y Gaia",
-    "desc": "¿Tu PC se sobrecalienta? Limpieza interna profunda en Oporto y Gaia, pasta térmica y mejora térmica.",
-    "price": "desde 30 €",
-    "badge": "ESENCIAL",
-    "img": "/img/services/03_limpieza.webp",
-    "list": [
-     "Limpieza total + aire",
-     "Pasta térmica premium",
-     "Reducción de ruido",
-     "Test de estrés"
+  },
+  "plans": {
+    "pt": [
+      {
+        "name": "Essencial",
+        "price": "35€",
+        "features": [
+          "Formatação / Limpeza",
+          "Otimização e antivirus",
+          "Entrega 24h",
+          "Suporte 7 dias"
+        ],
+        "cta": "Escolher"
+      },
+      {
+        "name": "Pro",
+        "price": "90€",
+        "badge": "MAIS POPULAR",
+        "features": [
+          "Reparação + peças",
+          "Redes / Wi-Fi",
+          "Automação n8n inicial",
+          "Suporte 30 dias"
+        ],
+        "cta": "Escolher Pro"
+      },
+      {
+        "name": "Empresa",
+        "price": "120€/mês",
+        "features": [
+          "Helpdesk ilimitado",
+          "Monitorização",
+          "Gestão M365",
+          "Relatórios mensais"
+        ],
+        "cta": "Falar com equipa"
+      }
+    ],
+    "en": [
+      {
+        "name": "Essential",
+        "price": "35€",
+        "features": [
+          "Format / Cleaning",
+          "Optimization & AV",
+          "24h delivery",
+          "7-day support"
+        ],
+        "cta": "Choose"
+      },
+      {
+        "name": "Pro",
+        "price": "90€",
+        "badge": "MOST POPULAR",
+        "features": [
+          "Repair + parts",
+          "Networking / Wi-Fi",
+          "Starter n8n automation",
+          "30-day support"
+        ],
+        "cta": "Choose Pro"
+      },
+      {
+        "name": "Business",
+        "price": "120€/mo",
+        "features": [
+          "Unlimited helpdesk",
+          "Monitoring",
+          "M365 management",
+          "Monthly reports"
+        ],
+        "cta": "Talk to team"
+      }
+    ],
+    "es": [
+      {
+        "name": "Esencial",
+        "price": "35€",
+        "features": [
+          "Formateo / Limpieza",
+          "Optimización y antivirus",
+          "Entrega 24h",
+          "Soporte 7 días"
+        ],
+        "cta": "Elegir"
+      },
+      {
+        "name": "Pro",
+        "price": "90€",
+        "badge": "MÁS POPULAR",
+        "features": [
+          "Reparación + piezas",
+          "Redes / Wi-Fi",
+          "Automatización n8n inicial",
+          "Soporte 30 días"
+        ],
+        "cta": "Elegir Pro"
+      },
+      {
+        "name": "Empresa",
+        "price": "120€/mes",
+        "features": [
+          "Helpdesk ilimitado",
+          "Monitorización",
+          "Gestión M365",
+          "Informes mensuales"
+        ],
+        "cta": "Hablar con equipo"
+      }
     ]
-   },
-   "redes": {
-    "title": "Redes y Wi-Fi",
-    "alt": "Instalación de Wi-Fi Mesh en Vila Nova de Gaia",
-    "desc": "Instalación y optimización de redes domésticas y empresariales en Oporto y Vila Nova de Gaia. Wi-Fi Mesh potente en todas partes.",
-    "price": "desde 60 €",
-    "badge": "PRO",
-    "img": "/img/services/04_redes.webp",
-    "list": [
-     "Mesh Wi-Fi",
-     "Configuración router",
-     "Seguridad de red",
-     "Soporte NAS e impresoras"
-    ]
-   },
-   "web": {
-    "title": "Webs y Tiendas Online",
-    "alt": "Creación de páginas web y tiendas online en Oporto",
-    "desc": "Creación de páginas web y tiendas online en Oporto: webs modernas, rápidas y que venden. Diseño responsivo, SEO y pagos integrados.",
-    "price": "desde 350 €",
-    "badge": "CRECIMIENTO",
-    "img": "/img/services/05_websites.webp",
-    "list": [
-     "Diseño UI/UX",
-     "WordPress / Next.js",
-     "SEO y Analytics",
-     "Soporte mensual"
-    ]
-   },
-   "automatizacao": {
-    "title": "Automatizaciones / n8n",
-    "alt": "Automatizaciones n8n para empresas en Oporto",
-    "desc": "Automatizamos tareas repetitivas para empresas en Oporto y Gaia: WhatsApp, emails, hojas de cálculo, CRMs con n8n, Make y scripts. Gana horas cada semana.",
-    "price": "desde 90 €",
-    "badge": "NUEVO",
-    "img": "/img/services/06_automatizaciones.webp",
-    "list": [
-     "WhatsApp + Google Sheets",
-     "Bots n8n / Make",
-     "Informes automáticos",
-     "CRM y email marketing"
-    ]
-   },
-   "empresas": {
-    "title": "Soporte para Empresas",
-    "alt": "Soporte informático para empresas en Oporto",
-    "desc": "Contrato mensual de soporte IT para empresas en Oporto y Gaia. Mantenimiento preventivo, helpdesk y gestión completa.",
-    "price": "desde 120 €/mes",
-    "badge": "MÁS POPULAR",
-    "img": "/img/services/07_empresas.webp",
-    "list": [
-     "Helpdesk ilimitado",
-     "Monitorización 24/7",
-     "Gestión Microsoft 365",
-     "Informes mensuales"
-    ]
-   },
-   "ssdram": {
-    "title": "Actualización SSD y RAM",
-    "alt": "Actualización SSD y RAM en Oporto",
-    "desc": "¿Tu PC tarda en arrancar? Un SSD y más RAM le dan una segunda vida, clonando tus datos.",
-    "price": "desde 40 € + piezas",
-    "badge": "POPULAR",
-    "img": "/img/services/08_ssd_ram.webp",
-    "list": [
-     "Clonado del disco actual",
-     "Instalación de SSD y RAM",
-     "Prueba de arranque y velocidad",
-     "Datos y programas conservados"
-    ]
-   },
-   "virus": {
-    "title": "Eliminación de Virus y Malware",
-    "alt": "Eliminación de virus y malware en Oporto",
-    "desc": "¿Ventanas emergentes, lentitud o comportamiento extraño? Eliminación completa de virus y malware y revisión de seguridad.",
-    "price": "desde 35 €",
-    "badge": "SEGURIDAD",
-    "img": "/img/services/09_virus_malware.webp",
-    "list": [
-     "Análisis completo del sistema",
-     "Eliminación de virus y malware",
-     "Revisión del navegador",
-     "Protección configurada"
-    ]
-   },
-   "dados": {
-    "title": "Recuperación de Datos",
-    "alt": "Recuperación de datos en Oporto",
-    "desc": "¿Archivos borrados o un disco que no abre? Recuperación básica de datos con diagnóstico claro antes de avanzar.",
-    "price": "desde 45 €",
-    "badge": "URGENTE",
-    "img": "/img/services/10_recuperacao_dados.webp",
-    "list": [
-     "Diagnóstico del disco",
-     "Recuperación lógica de archivos",
-     "Copia a disco o nube",
-     "Daño físico: laboratorio especializado"
-    ]
-   },
-   "migracao": {
-    "title": "Migración a PC Nuevo",
-    "alt": "Migración a PC nuevo en Oporto",
-    "desc": "¿Compraste un computador nuevo? Pasamos archivos, correo y programas del antiguo, listo para usar.",
-    "price": "desde 40 €",
-    "badge": "PRÁCTICO",
-    "img": "/img/services/11_migracao_pc.webp",
-    "list": [
-     "Transferencia de archivos",
-     "Correo y cuentas configurados",
-     "Programas esenciales instalados",
-     "PC antiguo limpio con seguridad"
-    ]
-   },
-   "emailnuvem": {
-    "title": "Correo, Copias y Nube",
-    "alt": "Correo, copias de seguridad y nube en Oporto",
-    "desc": "Correo profesional, copias de seguridad automáticas y nube configurada para no perder nada.",
-    "price": "desde 35 €",
-    "badge": "ESENCIAL",
-    "img": "/img/services/12_email_backups_nuvem.webp",
-    "list": [
-     "Correo con tu dominio",
-     "Copias automáticas",
-     "Google Drive o OneDrive",
-     "Sincronización en el celular"
-    ]
-   },
-   "impressoras": {
-    "title": "Impresoras y Escáneres",
-    "alt": "Instalación de impresoras y escáneres en Oporto",
-    "desc": "¿La impresora no imprime o no se conecta al Wi-Fi? Instalación, configuración y resolución de problemas.",
-    "price": "desde 30 €",
-    "badge": "RÁPIDO",
-    "img": "/img/services/13_impressoras_scanners.webp",
-    "list": [
-     "Instalación y drivers",
-     "Conexión Wi-Fi o red",
-     "Escáner configurado",
-     "Prueba de impresión"
-    ]
-   },
-   "remoto": {
-    "title": "Soporte Remoto",
-    "alt": "Soporte informático remoto en Oporto",
-    "desc": "¿Un problema simple? Lo resolvemos a distancia, sin desplazamiento, con conexión segura a tu computador.",
-    "price": "desde 25 €",
-    "badge": "1ª HORA",
-    "img": "/img/services/14_suporte_remoto.webp",
-    "list": [
-     "Conexión segura y guiada",
-     "Diagnóstico a distancia",
-     "Resolución al momento",
-     "Sin desplazamiento"
-    ]
-   },
-   "cameras": {
-    "title": "Cámaras Wi-Fi para Casa",
-    "alt": "Cámaras Wi-Fi para casa en Oporto",
-    "desc": "Ve tu casa desde el celular: instalación y configuración de cámaras Wi-Fi domésticas y de la app.",
-    "price": "desde 150 € + equipo",
-    "badge": "CASA",
-    "img": "/img/services/15_cameras_wifi_casa.webp",
-    "list": [
-     "Cámaras Wi-Fi domésticas",
-     "App en el celular configurada",
-     "Alertas de movimiento",
-     "Grabación local o nube"
-    ]
-   },
-   "pos": {
-    "title": "Punto de Venta / TPV",
-    "alt": "Punto de venta TPV en Oporto",
-    "desc": "Montaje de la caja de tu tienda: computador, impresora de tickets, red y formación básica.",
-    "price": "desde 120 €",
-    "badge": "NEGOCIOS",
-    "img": "/img/services/16_ponto_venda_pos.webp",
-    "list": [
-     "Caja y periféricos montados",
-     "Impresora de tickets configurada",
-     "Red de la tienda estable",
-     "Formación básica incluida"
-    ]
-   },
-   "workspace": {
-    "title": "Google Workspace / Microsoft 365",
-    "alt": "Google Workspace y Microsoft 365 en Oporto",
-    "desc": "Correo profesional y herramientas de equipo configuradas para tu empresa, licencias aparte.",
-    "price": "desde 49 €",
-    "badge": "EMPRESAS",
-    "img": "/img/services/17_google_workspace_m365.webp",
-    "list": [
-     "Dominio y correo configurados",
-     "Cuentas del equipo creadas",
-     "Drive o OneDrive compartido",
-     "Migración del correo actual"
-    ]
-   },
-   "presenca": {
-    "title": "Presencia Local para Negocios",
-    "alt": "Presencia local para negocios en Oporto",
-    "desc": "Google Business, web y WhatsApp Business alineados para que los clientes de la zona te encuentren.",
-    "price": "desde 450 €",
-    "badge": "CRECIMIENTO",
-    "img": "/img/services/18_presenca_local_negocios.webp",
-    "list": [
-     "Perfil Google Business optimizado",
-     "Web profesional",
-     "WhatsApp Business configurado",
-     "Datos iguales en todas partes"
-    ]
-   },
-   "automacoesneg": {
-    "title": "Automatizaciones para Negocios",
-    "alt": "Automatizaciones para negocios en Oporto",
-    "desc": "Respuestas automáticas en WhatsApp, recordatorios de citas y tareas repetitivas resueltas solas.",
-    "price": "desde 90 €",
-    "badge": "NUEVO",
-    "img": "/img/services/19_automacoes_negocios.webp",
-    "list": [
-     "Respuestas automáticas WhatsApp",
-     "Recordatorios de citas",
-     "Clasificación de pedidos",
-     "Mensajes de la API aparte"
-    ]
-   }
   }
- },
- "ui": {
-  "pt": {
-   "nav": {
-    "servicos": "SERVIÇOS",
-    "precos": "PREÇOS",
-    "faq": "FAQ",
-    "cobertura": "COBERTURA",
-    "recursos": "RECURSOS",
-    "contacto": "CONTACTO",
-    "cta": "Falar Agora"
-   },
-   "recursos": {
-    "badge": "CENTRO DE RECURSOS • DOWNLOADS",
-    "title": "Recursos & Ferramentas",
-    "sub": "Manuais técnicos, utilitários práticos e guias preparados pela nossa equipa para ajudar utilizadores e profissionais a diagnosticar e manter os seus computadores.",
-    "featuredBadge": "LIVRO OFICIAL • AUTORIA PRÓPRIA",
-    "freePill": "100% GRATUITO",
-    "featuredTitle": "Manual Completo: Reparación y Mantenimiento de PCs",
-    "author": "Por Luis Vásquez • Fundador da LTech Solutions",
-    "specs": "37 Páginas • PDF Completo • 10.1 MB • Edição do Professor v2.0",
-    "desc": "Manual educativo completo e prático com metodologia passo a passo para diagnóstico de avarias, montagem e substituição de hardware, manutenção preventiva, refrigeração, otimização de discos e sistemas, e procedimentos de bancada profissional.",
-    "points": [
-     "Diagnóstico metódico de falhas de arranque, ecrã azul e hardware",
-     "Manutenção preventiva completa e aplicação correta de massa térmica",
-     "Otimização avançada de Windows, gestão de discos SSD e segurança",
-     "Casos práticos reais de bancada explicados passo a passo"
-    ],
-    "btnDownload": "Descarregar Manual (PDF 10 MB)",
-    "btnPreview": "Visualizar Online",
-    "upcomingTitle": "Mais Ferramentas em Breve",
-    "upcomingSub": "Estamos a preparar novos utilitários e checklists gratuitos para a comunidade.",
-    "items": [
-     {
-      "tag": "DIAGNÓSTICO",
-      "title": "Checklist de Saúde do PC",
-      "desc": "Folha de verificação rápida em 15 pontos para testar temperaturas, discos (SMART) e desempenho antes de formatar.",
-      "status": "Em Breve"
-     },
-     {
-      "tag": "OTIMIZAÇÃO",
-      "title": "Scripts de Limpeza Segura",
-      "desc": "Coleção de scripts PowerShell seguros e transparentes para eliminar temporais e acelerar o arranque do sistema.",
-      "status": "Em Breve"
-     },
-     {
-      "tag": "SEGURANÇA",
-      "title": "Guia de Backups & Proteção",
-      "desc": "Manual essencial para proteção de dados familiares e empresariais contra ransomware com estratégia 3-2-1.",
-      "status": "Em Breve"
-     }
-    ]
-   },
-   "hero": {
-    "badge": "LTech Solutions • Porto e Grande Porto",
-    "title1": "Reparação de Computadores,",
-    "title2": "Redes Wi-Fi e Websites no Porto",
-    "subtitle": "Reparação e manutenção de computadores no Porto e em Vila Nova de Gaia, redes Wi-Fi Mesh, criação de websites e automações n8n. Tecnologia em boas mãos: serviço rápido, honesto e profissional para particulares e empresas.",
-    "cta1": "Pedir Orçamento",
-    "cta2": "Ver Serviços",
-    "pill1": "Diagnóstico Honesto",
-    "pill2": "Resposta 2h",
-    "atendimento": "Atendimento em Porto, Matosinhos, Maia, Vila Nova de Gaia e online para todo o país. Levantamento e entrega disponível. 9h-19h"
-   },
-   "servicesTitle": "O que fazemos no Porto e em Gaia",
-   "servicesSub": "Reparação, manutenção e criação de websites no Porto e em Vila Nova de Gaia. Escolhe um serviço e vê detalhes, preço e o que inclui. Resposta rápida, sem surpresas.",
-   "selectLabel": "Escolher serviço",
-   "pricingTitle": "Preços transparentes",
-   "pricingSub": "Sem letras pequenas. Orçamento fechado antes de começar.",
-   "faqTitle": "Perguntas frequentes",
-   "coberturaTitle": "Cobertura",
-   "coberturaDesc": "Reparação de computadores ao domicílio no Porto e em Vila Nova de Gaia. Baseados no Porto, cobrimos 15 km ao redor: Porto, Matosinhos, Maia, Gondomar e Gaia. Para o resto do país: suporte remoto e automações online.",
-   "coberturaActive": "Cobertura ativa",
-   "coberturaRadius": "Raio 15km",
-   "contactoTitle": "Vamos resolver",
-   "form": {
-    "nome": "Nome",
-    "nomePh": "O teu nome",
-    "telefone": "Telefone",
-    "telefonePh": "+351 936 177 018",
-    "email": "Email",
-    "emailPh": "contacto@exemplo.com",
-    "tipo": "Tipo de serviço",
-    "outro": "Outro",
-    "msg": "Mensagem",
-    "msgPh": "Descreve o problema ou o que precisas...",
-    "btn": "Enviar Pedido",
-    "label": "Formulário de contacto - resposta em até 2h úteis",
-    "consent": "Ao enviar, aceitas contacto por WhatsApp/Email para orçamento.",
-    "success": "✅ Mensagem enviada! Respondemos em até 2h.",
-    "error": "❌ Erro ao enviar. Tenta WhatsApp +351 936 177 018",
-    "formspree_note": "Formulário seguro via Formspree • Resposta para contacto@ltech-solutions.pt",
-    "recaptcha_note": "Este site é protegido por reCAPTCHA e aplicam-se a"
-   },
-   "cookie": {
-    "text": "Usamos cookies para melhorar a experiência. Ao continuar, aceitas a nossa política de cookies.",
-    "bannerPrefix": "Usamos cookies para melhorar a sua experiência. Ao continuar, aceita a nossa ",
-    "bannerLink": "Política de Cookies",
-    "bannerSuffix": ".",
-    "accept": "Aceitar",
-    "reject": "Rejeitar",
-    "policy": "Política",
-    "ck_title": "Política de Cookies - LTech Solutions",
-    "ck_close": "Fechar",
-    "ck_acceptAll": "Aceitar Tudo"
-   }
-  },
-  "en": {
-   "nav": {
-    "servicos": "SERVICES",
-    "precos": "PRICING",
-    "faq": "FAQ",
-    "cobertura": "COVERAGE",
-    "recursos": "RESOURCES",
-    "contacto": "CONTACT",
-    "cta": "Talk Now"
-   },
-   "recursos": {
-    "badge": "RESOURCE CENTER • DOWNLOADS",
-    "title": "Resources & Tools",
-    "sub": "Technical manuals, practical utilities, and guides crafted by our team to help users and professionals diagnose and maintain their computers.",
-    "featuredBadge": "OFFICIAL BOOK • ORIGINAL AUTHORSHIP",
-    "freePill": "100% FREE",
-    "featuredTitle": "Complete Handbook: PC Repair & Maintenance",
-    "author": "By Luis Vásquez • Founder of LTech Solutions",
-    "specs": "37 Pages • Complete PDF • 10.1 MB • Teacher Edition v2.0",
-    "desc": "Comprehensive and practical educational manual featuring a step-by-step methodology for hardware failure diagnosis, component assembly, preventive maintenance, thermal cooling, disk & system optimization, and professional workbench workflows.",
-    "points": [
-     "Methodical troubleshooting for boot failures, blue screens, and hardware issues",
-     "Complete preventive maintenance and proper thermal paste application",
-     "Advanced Windows optimization, SSD management, and system security",
-     "Real-world workbench diagnostic case studies explained step by step"
-    ],
-    "btnDownload": "Download Manual (PDF 10 MB)",
-    "btnPreview": "Read Online",
-    "upcomingTitle": "More Tools Coming Soon",
-    "upcomingSub": "We are actively preparing new free utilities and checklists for the community.",
-    "items": [
-     {
-      "tag": "DIAGNOSTICS",
-      "title": "PC Health Checklist",
-      "desc": "Quick 15-point inspection sheet to check temperatures, drive health (SMART), and performance before formatting.",
-      "status": "Coming Soon"
-     },
-     {
-      "tag": "OPTIMIZATION",
-      "title": "Safe Cleanup Scripts",
-      "desc": "Collection of transparent and secure PowerShell scripts to purge temporary caches and speed up boot times.",
-      "status": "Coming Soon"
-     },
-     {
-      "tag": "SECURITY",
-      "title": "Backup & Protection Guide",
-      "desc": "Essential manual for safeguarding personal and business data against ransomware using the 3-2-1 strategy.",
-      "status": "Coming Soon"
-     }
-    ]
-   },
-   "hero": {
-    "badge": "LTech Solutions • Porto & Greater Porto",
-    "title1": "Computer Repair,",
-    "title2": "Wi-Fi & Websites in Porto",
-    "subtitle": "Computer repair and maintenance in Porto and Vila Nova de Gaia, Mesh Wi-Fi, website creation and n8n automations. Technology in good hands: fast, honest and professional for home and business.",
-    "cta1": "Get Quote",
-    "cta2": "See Services",
-    "pill1": "Honest Diagnosis",
-    "pill2": "2h Response",
-    "atendimento": "On-site in Porto, Matosinhos, Maia, Vila Nova de Gaia and remote nationwide. Pickup & delivery. 9am-7pm"
-   },
-   "servicesTitle": "What we do in Porto & Gaia",
-   "servicesSub": "Computer repair, maintenance and website creation in Porto and Vila Nova de Gaia. Pick a service to see details, price and inclusions. Fast response, no surprises.",
-   "selectLabel": "Choose service",
-   "pricingTitle": "Transparent pricing",
-   "pricingSub": "No small print. Fixed quote before we start.",
-   "faqTitle": "FAQ",
-   "coberturaTitle": "Coverage",
-   "coberturaDesc": "Computer repair at home in Porto and Vila Nova de Gaia. Based in Porto, we cover 15 km around: Porto, Matosinhos, Maia, Gondomar and Gaia. Remote support and automations available nationwide.",
-   "coberturaActive": "Active coverage",
-   "coberturaRadius": "Radius 15km",
-   "contactoTitle": "Let's fix it",
-   "form": {
-    "nome": "Name",
-    "nomePh": "Your name",
-    "telefone": "Phone",
-    "telefonePh": "+351 936 177 018",
-    "email": "Email",
-    "emailPh": "contact@example.com",
-    "tipo": "Service type",
-    "outro": "Other",
-    "msg": "Message",
-    "msgPh": "Describe the issue or what you need...",
-    "btn": "Send Request",
-    "label": "Contact form - reply within 2h business hours",
-    "consent": "By sending, you agree to be contacted via WhatsApp/Email for a quote.",
-    "success": "✅ Message sent! We'll reply within 2h.",
-    "error": "❌ Failed to send. Try WhatsApp +351 936 177 018",
-    "formspree_note": "Secure form via Formspree • Reply to contacto@ltech-solutions.pt",
-    "recaptcha_note": "This site is protected by reCAPTCHA and the Google"
-   },
-   "cookie": {
-    "text": "We use cookies to improve your experience. By continuing, you accept our cookie policy.",
-    "bannerPrefix": "We use cookies to improve your experience. By continuing, you accept our ",
-    "bannerLink": "Cookie Policy",
-    "bannerSuffix": ".",
-    "accept": "Accept",
-    "reject": "Reject",
-    "policy": "Policy",
-    "ck_title": "Cookie Policy - LTech Solutions",
-    "ck_close": "Close",
-    "ck_acceptAll": "Accept All"
-   }
-  },
-  "es": {
-   "nav": {
-    "servicos": "SERVICIOS",
-    "precos": "PRECIOS",
-    "faq": "FAQ",
-    "cobertura": "COBERTURA",
-    "recursos": "RECURSOS",
-    "contacto": "CONTACTO",
-    "cta": "Hablar Ahora"
-   },
-   "recursos": {
-    "badge": "CENTRO DE RECURSOS • DESCARGAS",
-    "title": "Recursos y Herramientas",
-    "sub": "Manuales técnicos, utilidades prácticas y guías preparadas por nuestro equipo para ayudar a usuarios y profesionales a diagnosticar y mantener sus ordenadores.",
-    "featuredBadge": "LIBRO OFICIAL • AUTORÍA PROPIA",
-    "freePill": "100% GRATIS",
-    "featuredTitle": "Manual Completo: Reparación y Mantenimiento de PCs",
-    "author": "Por Luis Vásquez • Fundador de LTech Solutions",
-    "specs": "37 Páginas • PDF Completo • 10.1 MB • Edición del Profesor v2.0",
-    "desc": "Manual educativo completo y práctico con metodología paso a paso para diagnóstico de averías, montaje y sustitución de hardware, mantenimiento preventivo, refrigeración, optimización de discos y sistemas, y procedimientos de taller profesional.",
-    "points": [
-     "Diagnóstico metódico de fallos de arranque, pantallas azules y hardware",
-     "Mantenimiento preventivo completo y correcta aplicación de pasta térmica",
-     "Optimización avanzada de Windows, gestión de discos SSD y seguridad",
-     "Casos prácticos reales de taller explicados paso a paso"
-    ],
-    "btnDownload": "Descargar Manual (PDF 10 MB)",
-    "btnPreview": "Ver Online",
-    "upcomingTitle": "Más Herramientas Próximamente",
-    "upcomingSub": "Estamos preparando nuevas utilidades y checklists gratuitos para la comunidad.",
-    "items": [
-     {
-      "tag": "DIAGNÓSTICO",
-      "title": "Checklist de Salud del PC",
-      "desc": "Hoja de verificación rápida de 15 puntos para comprobar temperaturas, discos (SMART) y rendimiento antes de formatear.",
-      "status": "Próximamente"
-     },
-     {
-      "tag": "OPTIMIZACIÓN",
-      "title": "Scripts de Limpieza Segura",
-      "desc": "Colección de scripts PowerShell seguros y transparentes para limpiar temporales y acelerar el arranque del sistema.",
-      "status": "Próximamente"
-     },
-     {
-      "tag": "SEGURIDAD",
-      "title": "Guía de Copias de Seguridad & Protección",
-      "desc": "Manual esencial para protección de datos personales y empresariales contra ransomware con estrategia 3-2-1.",
-      "status": "Próximamente"
-     }
-    ]
-   },
-   "hero": {
-    "badge": "OPORTO • VILA NOVA DE GAIA • A DOMICILIO",
-    "title1": "Reparación de Ordenadores,",
-    "title2": "Redes Wi-Fi y Webs en Oporto",
-    "subtitle": "Reparación y mantenimiento de ordenadores en Oporto y Vila Nova de Gaia, Wi-Fi Mesh, creación de páginas web y automatizaciones n8n. Tecnología en buenas manos: servicio rápido, honesto y profesional para particulares y empresas.",
-    "cta1": "Pedir Presupuesto",
-    "cta2": "Ver Servicios",
-    "pill1": "Diagnóstico Honesto",
-    "pill2": "Respuesta 2h",
-    "atendimento": "Atención en Oporto, Vila Nova de Gaia, Matosinhos, Maia y remoto en todo el país. Recogida y entrega. 9h-19h"
-   },
-   "servicesTitle": "Qué hacemos en Oporto y Gaia",
-   "servicesSub": "Reparación, mantenimiento y creación de páginas web en Oporto y Vila Nova de Gaia. Elige un servicio y ve detalles, precio y qué incluye. Respuesta rápida, sin sorpresas.",
-   "selectLabel": "Elegir servicio",
-   "pricingTitle": "Precios transparentes",
-   "pricingSub": "Sin letra pequeña. Presupuesto cerrado antes de empezar.",
-   "faqTitle": "Preguntas frecuentes",
-   "coberturaTitle": "Cobertura",
-   "coberturaDesc": "Reparación de ordenadores a domicilio en Oporto y Vila Nova de Gaia. Con base en Oporto, cubrimos 15 km alrededor: Oporto, Matosinhos, Maia, Gondomar y Gaia. Soporte remoto y automatizaciones en todo el país.",
-   "coberturaActive": "Cobertura activa",
-   "coberturaRadius": "Radio 15km",
-   "contactoTitle": "Vamos a resolverlo",
-   "form": {
-    "nome": "Nombre",
-    "nomePh": "Tu nombre",
-    "telefone": "Teléfono",
-    "telefonePh": "+351 936 177 018",
-    "email": "Email",
-    "emailPh": "contacto@ejemplo.com",
-    "tipo": "Tipo de servicio",
-    "outro": "Otro",
-    "msg": "Mensaje",
-    "msgPh": "Describe el problema o lo que necesitas...",
-    "btn": "Enviar Solicitud",
-    "label": "Formulario de contacto - respuesta en 2h laborables",
-    "consent": "Al enviar, aceptas contacto por WhatsApp/Email para presupuesto.",
-    "success": "✅ ¡Mensaje enviado! Respondemos en 2h.",
-    "error": "❌ Error al enviar. Prueba WhatsApp +351 936 177 018",
-    "formspree_note": "Formulario seguro vía Formspree • Respuesta a contacto@ltech-solutions.pt",
-    "recaptcha_note": "Este sitio está protegido por reCAPTCHA y se aplican la"
-   },
-   "cookie": {
-    "text": "Usamos cookies para mejorar la experiencia. Al continuar, aceptas nuestra política de cookies.",
-    "bannerPrefix": "Usamos cookies para mejorar tu experiencia. Al continuar, acepta nuestra ",
-    "bannerLink": "Política de Cookies",
-    "bannerSuffix": ".",
-    "accept": "Aceptar",
-    "reject": "Rechazar",
-    "policy": "Política",
-    "ck_title": "Política de Cookies - LTech Solutions",
-    "ck_close": "Cerrar",
-    "ck_acceptAll": "Aceptar Todo"
-   }
-  }
- },
- "meta": {
-  "pt": {
-   "title": "Reparação de Computadores Porto e Gaia | LTech Solutions",
-   "desc": "LTech Solutions - Luis Vásquez. Reparação e manutenção de computadores e criação de websites no Porto e em Vila Nova de Gaia. Wi-Fi Mesh, formatação e limpeza. Diagnóstico honesto, resposta em 2h. +351 936 177 018"
-  },
-  "en": {
-   "title": "Computer Repair Porto & Gaia | LTech Solutions",
-   "desc": "LTech Solutions - Luis Vásquez. Computer repair and maintenance, Mesh Wi-Fi and website creation in Porto and Vila Nova de Gaia. Honest diagnosis, 2h response. +351 936 177 018"
-  },
-  "es": {
-   "title": "Reparación de Ordenadores Oporto y Gaia | LTech Solutions",
-   "desc": "LTech Solutions - Luis Vásquez. Reparación y mantenimiento de ordenadores y creación de páginas web en Oporto y Vila Nova de Gaia. Wi-Fi Mesh, formateo y limpieza. Diagnóstico honesto, respuesta en 2h. +351 936 177 018"
-  }
- },
- "cookiePolicy": {
-  "pt": [
-   {
-    "h": "O que são cookies?",
-    "p": "Cookies são pequenos ficheiros guardados no seu navegador para garantir funcionamento básico, lembrar preferências e melhorar a experiência. Utilizamos apenas o essencial para o site funcionar e, se consentir, para análise."
-   },
-   {
-    "h": "Cookies necessários",
-    "p": "Essenciais para navegação, segurança e escolha de idioma. Guardamos ltech-lang e ltech_cookies. Estes não podem ser desativados pois o site não funcionaria corretamente."
-   },
-   {
-    "h": "Cookies de análise",
-    "p": "Opcional. Se aceitar, podemos usar métricas anónimas para entender quais serviços são mais procurados. Nunca vendemos dados."
-   },
-   {
-    "h": "Cookies de mapa (Leaflet)",
-    "p": "O mapa de cobertura (Leaflet) carrega tiles de Carto/OSM. Ao visualizar o mapa podem ser definidos cookies técnicos de terceiros para entrega de tiles."
-   },
-   {
-    "h": "Os seus direitos",
-    "p": "Pode aceitar, rejeitar ou limpar cookies a qualquer momento no banner ou nas definições do navegador."
-   },
-   {
-    "h": "Contacto",
-    "p": "Dúvidas sobre cookies ou privacidade? LTech Solutions - Luis Vásquez. Email: contacto@ltech-solutions.pt | Tel: +351 936 177 018 | Porto, Portugal."
-   }
-  ],
-  "en": [
-   {
-    "h": "What are cookies?",
-    "p": "Cookies are small files stored in your browser to ensure basic functionality and improve experience."
-   },
-   {
-    "h": "Necessary cookies",
-    "p": "Essential for navigation, security and language choice. We store ltech-lang and ltech_cookies."
-   },
-   {
-    "h": "Analytics cookies",
-    "p": "Optional anonymous metrics to improve the site. We never sell data."
-   },
-   {
-    "h": "Map cookies (Leaflet)",
-    "p": "The coverage map loads tiles from Carto/OSM. Technical cookies may be set for tile delivery."
-   },
-   {
-    "h": "Your rights",
-    "p": "You can accept, reject or clear cookies at any time via banner or browser settings."
-   },
-   {
-    "h": "Contact",
-    "p": "Questions about cookies or privacy? LTech Solutions - Luis Vásquez. Email: contacto@ltech-solutions.pt | Tel: +351 936 177 018 | Porto, Portugal."
-   }
-  ],
-  "es": [
-   {
-    "h": "¿Qué son las cookies?",
-    "p": "Las cookies son pequeños archivos guardados en tu navegador para garantizar funcionamiento básico y mejorar la experiencia."
-   },
-   {
-    "h": "Cookies necesarias",
-    "p": "Esenciales para navegación, seguridad y elección de idioma. Guardamos ltech-lang y ltech_cookies."
-   },
-   {
-    "h": "Cookies de análisis",
-    "p": "Opcional. Si aceptas, usamos métricas anónimas para mejorar la web. Nunca vendemos datos."
-   },
-   {
-    "h": "Cookies de mapa (Leaflet)",
-    "p": "El mapa de cobertura carga tiles de Carto/OSM. Pueden establecerse cookies técnicas de terceros."
-   },
-   {
-    "h": "Tus derechos",
-    "p": "Puedes aceptar, rechazar o borrar cookies en cualquier momento desde el banner o ajustes del navegador."
-   },
-   {
-    "h": "Contacto",
-    "p": "¿Dudas sobre cookies o privacidad? LTech Solutions - Luis Vásquez. Email: contacto@ltech-solutions.pt | Tel: +351 936 177 018 | Oporto, Portugal."
-   }
-  ]
- },
- "faq": {
-  "pt": [
-   {
-    "q": "Quanto tempo demora uma reparação?",
-    "a": "A maioria das reparações é feita em 24-48h. Casos com peças por encomenda: 3-5 dias úteis."
-   },
-   {
-    "q": "Fazem reparação de computadores em Vila Nova de Gaia?",
-    "a": "Sim. Fazemos reparação e manutenção de computadores ao domicílio em Vila Nova de Gaia e no Porto, com levantamento e entrega. A maioria das reparações é feita em 24-48h."
-   },
-   {
-    "q": "Fazem levantamento ao domicílio?",
-    "a": "Sim, em Porto e arredores até 15km. Agendamento no mesmo dia quando possível."
-   },
-   {
-    "q": "O diagnóstico tem custo?",
-    "a": "O diagnóstico é gratuito se avançares com a reparação. Caso contrário, 15€ que abatem no futuro serviço."
-   },
-   {
-    "q": "Trabalham com empresas?",
-    "a": "Sim, temos contratos mensais com helpdesk, monitorização e gestão Microsoft 365."
-   },
-   {
-    "q": "As automações com n8n funcionam com WhatsApp?",
-    "a": "Sim. Integramos WhatsApp, Gmail, Sheets, CRMs e muito mais. Criamos fluxos que poupam horas."
-   },
-   {
-    "q": "Dão garantia?",
-    "a": "Sim, 90 dias em mão-de-obra e garantia do fabricante nas peças."
-   }
-  ],
-  "en": [
-   {
-    "q": "How long does a repair take?",
-    "a": "Most repairs in 24-48h. Parts on order: 3-5 business days."
-   },
-   {
-    "q": "Do you repair computers in Vila Nova de Gaia?",
-    "a": "Yes. We repair and maintain computers at home in Vila Nova de Gaia and Porto, with pickup and delivery. Most repairs take 24-48h."
-   },
-   {
-    "q": "Do you pickup at home?",
-    "a": "Yes, in Porto and within 15km. Same-day scheduling when possible."
-   },
-   {
-    "q": "Is diagnosis free?",
-    "a": "Free if you proceed with repair. Otherwise 15€ credited to future service."
-   },
-   {
-    "q": "Do you work with companies?",
-    "a": "Yes, monthly contracts with helpdesk, monitoring and M365 management."
-   },
-   {
-    "q": "Do n8n automations work with WhatsApp?",
-    "a": "Yes. We integrate WhatsApp, Gmail, Sheets, CRMs and more."
-   },
-   {
-    "q": "Do you offer warranty?",
-    "a": "Yes, 90 days labor and manufacturer warranty on parts."
-   }
-  ],
-  "es": [
-   {
-    "q": "¿Cuánto tarda una reparación?",
-    "a": "La mayoría en 24-48h. Piezas por encargo: 3-5 días laborables."
-   },
-   {
-    "q": "¿Reparan ordenadores en Vila Nova de Gaia?",
-    "a": "Sí. Reparamos y mantenemos ordenadores a domicilio en Vila Nova de Gaia y Oporto, con recogida y entrega. La mayoría de las reparaciones tardan 24-48h."
-   },
-   {
-    "q": "¿Recogéis a domicilio?",
-    "a": "Sí, en Oporto y hasta 15km. Cita el mismo día si es posible."
-   },
-   {
-    "q": "¿El diagnóstico tiene coste?",
-    "a": "Gratis si avanzas con la reparación. Si no, 15€ descontables en futuro servicio."
-   },
-   {
-    "q": "¿Trabajáis con empresas?",
-    "a": "Sí, contratos mensuales con helpdesk, monitorización y gestión M365."
-   },
-   {
-    "q": "¿Las automatizaciones con n8n funcionan con WhatsApp?",
-    "a": "Sí. Integramos WhatsApp, Gmail, Sheets, CRMs y más."
-   },
-   {
-    "q": "¿Dáis garantía?",
-    "a": "Sí, 90 días mano de obra y garantía fabricante en piezas."
-   }
-  ]
- },
- "plans": {
-  "pt": [
-   {
-    "name": "Essencial",
-    "price": "35€",
-    "features": [
-     "Formatação / Limpeza",
-     "Otimização e antivirus",
-     "Entrega 24h",
-     "Suporte 7 dias"
-    ],
-    "cta": "Escolher"
-   },
-   {
-    "name": "Pro",
-    "price": "90€",
-    "badge": "MAIS POPULAR",
-    "features": [
-     "Reparação + peças",
-     "Redes / Wi-Fi",
-     "Automação n8n inicial",
-     "Suporte 30 dias"
-    ],
-    "cta": "Escolher Pro"
-   },
-   {
-    "name": "Empresa",
-    "price": "120€/mês",
-    "features": [
-     "Helpdesk ilimitado",
-     "Monitorização",
-     "Gestão M365",
-     "Relatórios mensais"
-    ],
-    "cta": "Falar com equipa"
-   }
-  ],
-  "en": [
-   {
-    "name": "Essential",
-    "price": "35€",
-    "features": [
-     "Format / Cleaning",
-     "Optimization & AV",
-     "24h delivery",
-     "7-day support"
-    ],
-    "cta": "Choose"
-   },
-   {
-    "name": "Pro",
-    "price": "90€",
-    "badge": "MOST POPULAR",
-    "features": [
-     "Repair + parts",
-     "Networking / Wi-Fi",
-     "Starter n8n automation",
-     "30-day support"
-    ],
-    "cta": "Choose Pro"
-   },
-   {
-    "name": "Business",
-    "price": "120€/mo",
-    "features": [
-     "Unlimited helpdesk",
-     "Monitoring",
-     "M365 management",
-     "Monthly reports"
-    ],
-    "cta": "Talk to team"
-   }
-  ],
-  "es": [
-   {
-    "name": "Esencial",
-    "price": "35€",
-    "features": [
-     "Formateo / Limpieza",
-     "Optimización y antivirus",
-     "Entrega 24h",
-     "Soporte 7 días"
-    ],
-    "cta": "Elegir"
-   },
-   {
-    "name": "Pro",
-    "price": "90€",
-    "badge": "MÁS POPULAR",
-    "features": [
-     "Reparación + piezas",
-     "Redes / Wi-Fi",
-     "Automatización n8n inicial",
-     "Soporte 30 días"
-    ],
-    "cta": "Elegir Pro"
-   },
-   {
-    "name": "Empresa",
-    "price": "120€/mes",
-    "features": [
-     "Helpdesk ilimitado",
-     "Monitorización",
-     "Gestión M365",
-     "Informes mensuales"
-    ],
-    "cta": "Hablar con equipo"
-   }
-  ]
- }
 }
