@@ -12,7 +12,7 @@
           "Diagnóstico em 24h",
           "Troca de ecrã, teclado, bateria",
           "Recuperação de dados",
-          "Garantia 90 dias"
+          "Garantia 30 dias"
         ]
       },
       "formatacao": {
@@ -46,7 +46,7 @@
       "redes": {
         "title": "Redes e Wi-Fi",
         "alt": "Instalação de Wi-Fi Mesh em Vila Nova de Gaia",
-        "desc": "Instalação e otimização de redes domésticas e empresariais no Porto e em Vila Nova de Gaia. Wi-Fi Mesh forte em toda a casa ou escritório.",
+        "desc": "Instalação e otimização de redes domésticas e empresariais no Porto e em Vila Nova de Gaia. Wi-Fi Mesh forte em toda a casa ou escritório. Instalação e configuração desde 60 €; equipamento à parte.",
         "price": "desde 60 €",
         "badge": "PRO",
         "img": "/img/services/04_redes.webp",
@@ -74,8 +74,8 @@
       "automatizacao": {
         "title": "Automatizações / n8n",
         "alt": "Automações n8n para empresas no Porto",
-        "desc": "Automatizamos tarefas repetitivas para empresas no Porto e em Gaia: WhatsApp, emails, planilhas, CRMs com n8n, Make e scripts. Ganha horas por semana.",
-        "price": "desde 90 €",
+        "desc": "Automatizamos tarefas repetitivas para empresas no Porto e em Gaia: WhatsApp, emails, planilhas, CRMs com n8n, Make e scripts. Ganha horas por semana. Custos externos (API WhatsApp, servidor, APIs de IA) sempre à parte, por conta do cliente.",
+        "price": "desde 190 €",
         "badge": "NOVO",
         "img": "/img/services/06_automatizaciones.webp",
         "list": [
@@ -256,8 +256,8 @@
       "automacoesneg": {
         "title": "Automações para Negócios",
         "alt": "Automações para negócios no Porto e em Gaia",
-        "desc": "Respostas automáticas no WhatsApp, lembretes de marcações e tarefas repetitivas tratadas sozinhas.",
-        "price": "desde 90 €",
+        "desc": "Respostas automáticas no WhatsApp, lembretes de marcações e tarefas repetitivas tratadas sozinhas. Custos externos (API WhatsApp, servidor, APIs de IA) sempre à parte, por conta do cliente.",
+        "price": "desde 190 €",
         "badge": "NOVO",
         "img": "/img/services/19_automacoes_negocios.webp",
         "list": [
@@ -280,7 +280,7 @@
           "24h diagnostics",
           "Screen, keyboard, battery replacement",
           "Data recovery",
-          "90-day warranty"
+          "30-day warranty"
         ]
       },
       "formatacao": {
@@ -314,7 +314,7 @@
       "redes": {
         "title": "Networking & Wi-Fi",
         "alt": "Mesh Wi-Fi installation in Vila Nova de Gaia",
-        "desc": "Home and business network setup in Porto and Vila Nova de Gaia. Strong Mesh Wi-Fi in every room.",
+        "desc": "Home and business network setup in Porto and Vila Nova de Gaia. Strong Mesh Wi-Fi in every room. Installation and setup from €60; equipment separate.",
         "price": "from €60",
         "badge": "PRO",
         "img": "/img/services/04_redes.webp",
@@ -342,8 +342,8 @@
       "automatizacao": {
         "title": "Automations / n8n",
         "alt": "n8n automations for businesses in Porto",
-        "desc": "We automate repetitive tasks for businesses in Porto and Gaia: WhatsApp, emails, sheets, CRMs with n8n, Make and scripts. Save hours every week.",
-        "price": "from €90",
+        "desc": "We automate repetitive tasks for businesses in Porto and Gaia: WhatsApp, emails, sheets, CRMs with n8n, Make and scripts. Save hours every week. External costs (WhatsApp API, server, AI APIs) always separate, paid by the client.",
+        "price": "from €190",
         "badge": "NEW",
         "img": "/img/services/06_automatizaciones.webp",
         "list": [
@@ -524,8 +524,8 @@
       "automacoesneg": {
         "title": "Business Automations",
         "alt": "Business automations in Porto",
-        "desc": "Automatic WhatsApp replies, appointment reminders and repetitive tasks handled on their own.",
-        "price": "from €90",
+        "desc": "Automatic WhatsApp replies, appointment reminders and repetitive tasks handled on their own. External costs (WhatsApp API, server, AI APIs) always separate, paid by the client.",
+        "price": "from €190",
         "badge": "NEW",
         "img": "/img/services/19_automacoes_negocios.webp",
         "list": [
@@ -548,7 +548,7 @@
           "Diagnóstico en 24h",
           "Cambio de pantalla, teclado, batería",
           "Recuperación de datos",
-          "Garantía 90 días"
+          "Garantía 30 días"
         ]
       },
       "formatacao": {
@@ -582,7 +582,7 @@
       "redes": {
         "title": "Redes y Wi-Fi",
         "alt": "Instalación de Wi-Fi Mesh en Vila Nova de Gaia",
-        "desc": "Instalación y optimización de redes domésticas y empresariales en Oporto y Vila Nova de Gaia. Wi-Fi Mesh potente en todas partes.",
+        "desc": "Instalación y optimización de redes domésticas y empresariales en Oporto y Vila Nova de Gaia. Wi-Fi Mesh potente en todas partes. Instalación y configuración desde 60 €; equipo aparte.",
         "price": "desde 60 €",
         "badge": "PRO",
         "img": "/img/services/04_redes.webp",
@@ -610,8 +610,8 @@
       "automatizacao": {
         "title": "Automatizaciones / n8n",
         "alt": "Automatizaciones n8n para empresas en Oporto",
-        "desc": "Automatizamos tareas repetitivas para empresas en Oporto y Gaia: WhatsApp, emails, hojas de cálculo, CRMs con n8n, Make y scripts. Gana horas cada semana.",
-        "price": "desde 90 €",
+        "desc": "Automatizamos tareas repetitivas para empresas en Oporto y Gaia: WhatsApp, emails, hojas de cálculo, CRMs con n8n, Make y scripts. Gana horas cada semana. Costes externos (API de WhatsApp, servidor, APIs de IA) siempre aparte, a cargo del cliente.",
+        "price": "desde 190 €",
         "badge": "NUEVO",
         "img": "/img/services/06_automatizaciones.webp",
         "list": [
@@ -792,8 +792,8 @@
       "automacoesneg": {
         "title": "Automatizaciones para Negocios",
         "alt": "Automatizaciones para negocios en Oporto",
-        "desc": "Respuestas automáticas en WhatsApp, recordatorios de citas y tareas repetitivas resueltas solas.",
-        "price": "desde 90 €",
+        "desc": "Respuestas automáticas en WhatsApp, recordatorios de citas y tareas repetitivas resueltas solas. Costes externos (API de WhatsApp, servidor, APIs de IA) siempre aparte, a cargo del cliente.",
+        "price": "desde 190 €",
         "badge": "NUEVO",
         "img": "/img/services/19_automacoes_negocios.webp",
         "list": [
@@ -1160,11 +1160,11 @@
     "pt": [
       {
         "q": "Quanto tempo demora uma reparação?",
-        "a": "A maioria das reparações é feita em 24-48h. Casos com peças por encomenda: 3-5 dias úteis."
+        "a": "Fazemos reparações em tempo recorde. Casos com peças por encomenda: 3-5 dias úteis."
       },
       {
         "q": "Fazem reparação de computadores em Vila Nova de Gaia?",
-        "a": "Sim. Fazemos reparação e manutenção de computadores ao domicílio em Vila Nova de Gaia e no Porto, com levantamento e entrega. A maioria das reparações é feita em 24-48h."
+        "a": "Sim. Fazemos reparação e manutenção de computadores ao domicílio em Vila Nova de Gaia e no Porto, com levantamento e entrega. Fazemos reparações em tempo recorde."
       },
       {
         "q": "Fazem levantamento ao domicílio?",
@@ -1184,17 +1184,17 @@
       },
       {
         "q": "Dão garantia?",
-        "a": "Sim, 90 dias em mão-de-obra e garantia do fabricante nas peças."
+        "a": "Sim, 30 dias em mão-de-obra e garantia do fabricante nas peças."
       }
     ],
     "en": [
       {
         "q": "How long does a repair take?",
-        "a": "Most repairs in 24-48h. Parts on order: 3-5 business days."
+        "a": "We do record-time repairs. Parts on order: 3-5 business days."
       },
       {
         "q": "Do you repair computers in Vila Nova de Gaia?",
-        "a": "Yes. We repair and maintain computers at home in Vila Nova de Gaia and Porto, with pickup and delivery. Most repairs take 24-48h."
+        "a": "Yes. We repair and maintain computers at home in Vila Nova de Gaia and Porto, with pickup and delivery. We do record-time repairs."
       },
       {
         "q": "Do you pickup at home?",
@@ -1214,17 +1214,17 @@
       },
       {
         "q": "Do you offer warranty?",
-        "a": "Yes, 90 days labor and manufacturer warranty on parts."
+        "a": "Yes, 30 days labor and manufacturer warranty on parts."
       }
     ],
     "es": [
       {
         "q": "¿Cuánto tarda una reparación?",
-        "a": "La mayoría en 24-48h. Piezas por encargo: 3-5 días laborables."
+        "a": "Hacemos reparaciones en tiempo récord. Piezas por encargo: 3-5 días laborables."
       },
       {
         "q": "¿Reparan ordenadores en Vila Nova de Gaia?",
-        "a": "Sí. Reparamos y mantenemos ordenadores a domicilio en Vila Nova de Gaia y Oporto, con recogida y entrega. La mayoría de las reparaciones tardan 24-48h."
+        "a": "Sí. Reparamos y mantenemos ordenadores a domicilio en Vila Nova de Gaia y Oporto, con recogida y entrega. Hacemos reparaciones en tiempo récord."
       },
       {
         "q": "¿Recogéis a domicilio?",
@@ -1244,7 +1244,7 @@
       },
       {
         "q": "¿Dáis garantía?",
-        "a": "Sí, 90 días mano de obra y garantía fabricante en piezas."
+        "a": "Sí, 30 días mano de obra y garantía fabricante en piezas."
       }
     ]
   },
