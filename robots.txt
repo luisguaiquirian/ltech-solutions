@@ -4,4 +4,4 @@ Disallow: /cdn-cgi/
 Disallow: /*?*fbclid=*
 Disallow: /*?*gclid=*
 
-Sitemap: https://ltech-solutions.pt/sitemap.xml
+Sitemap: https://www.ltech-solutions.pt/sitemap.xml

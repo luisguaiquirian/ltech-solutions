@@ -25,6 +25,10 @@ function FacebookIcon({ size = 18, color = 'currentColor', style }) {
   return (<svg width={size} height={size} viewBox="0 0 24 24" fill={color} style={style} aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" /></svg>)
 }
 
+function TikTokIcon({ size = 18, color = 'currentColor', style }) {
+  return (<svg width={size} height={size} viewBox="0 0 24 24" fill={color} style={style} aria-hidden="true" focusable="false"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" /></svg>)
+}
+
 const LANGS = ['pt', 'en', 'es']
 const SERVICE_KEYS = [
   'reparacao', 'formatacao', 'limpeza', 'redes', 'web', 'automatizacao', 'empresas',
@@ -407,6 +411,7 @@ export default function App() {
               <div className="flex gap-3 pt-2">
                 <a href="https://www.instagram.com/ltech.solutions.pt" target="_blank" rel="noreferrer" aria-label="Instagram" className="flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-bold text-white transition hover:border-brandlight"><InstagramIcon size={18} />Instagram</a>
                 <a href="https://www.facebook.com/profile.php?id=61592726469149" target="_blank" rel="noreferrer" aria-label="Facebook" className="flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-bold text-white transition hover:border-brandlight"><FacebookIcon size={18} />Facebook</a>
+                <a href="https://www.tiktok.com/@ltech.solutions" target="_blank" rel="noreferrer" aria-label="TikTok" className="flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-bold text-white transition hover:border-brandlight"><TikTokIcon size={18} />TikTok</a>
               </div>
             </div>
           </div>
@@ -448,7 +453,7 @@ export default function App() {
             </button>
             {formState === 'success' && <p className="mt-4 text-sm font-semibold text-[#25D366]">{t.form.success}</p>}
             {formState === 'error' && <p className="mt-4 text-sm font-semibold text-red-400">{t.form.error}</p>}
-            <p className="mt-4 text-xs text-gray-500">{t.form.consent}</p>
+            <p className="mt-4 text-xs text-gray-500">{t.form.consent} <a href={lang === 'en' ? '/en/privacy-policy/' : lang === 'es' ? '/es/politica-privacidad/' : '/politica-privacidade/'} className="underline">{lang === 'en' ? 'Privacy policy' : lang === 'es' ? 'Política de privacidad' : 'Política de privacidade'}</a></p>
             <p className="mt-1 text-xs text-gray-500">{t.form.formspree_note}</p>
             <p className="mt-1 text-xs text-gray-500">
               {t.form.recaptcha_note}{' '}
@@ -465,10 +470,11 @@ export default function App() {
           <div className="lg:col-span-2">
             <img src="/img/logo_horizontal_con_slogan.webp" alt="LTech Solutions" className="h-12 w-auto" />
             <p className="mt-4 font-tech text-sm tracking-widest text-brandlight">TECNOLOGIA EM BOAS MÃOS</p>
-            <p className="mt-3 text-sm text-gray-400">LTECH SOLUTIONS - NIF 324102569 - Luis Vásquez</p>
+            <p className="mt-3 text-sm text-gray-400">LTECH SOLUTIONS - NIF 324102569 - Luis Ramón Guaiquirian Vasquez</p>
             <div className="mt-5 flex gap-3">
               <a href="https://www.instagram.com/ltech.solutions.pt" target="_blank" rel="noreferrer" aria-label="Instagram" className="flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-bold text-white transition hover:border-brandlight"><InstagramIcon size={18} />Instagram</a>
               <a href="https://www.facebook.com/profile.php?id=61592726469149" target="_blank" rel="noreferrer" aria-label="Facebook" className="flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-bold text-white transition hover:border-brandlight"><FacebookIcon size={18} />Facebook</a>
+                <a href="https://www.tiktok.com/@ltech.solutions" target="_blank" rel="noreferrer" aria-label="TikTok" className="flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-bold text-white transition hover:border-brandlight"><TikTokIcon size={18} />TikTok</a>
             </div>
           </div>
           <nav className="lg:col-span-2">
@@ -505,6 +511,8 @@ export default function App() {
         </div>
         <div className="border-t border-white/10 py-4 text-center text-xs text-gray-400">
           <a href={lang === 'en' ? '/en/cookie-policy/' : lang === 'es' ? '/es/politica-cookies/' : '/politica-cookies/'} className="underline hover:text-brandlight">{t.cookie.bannerLink}</a>
+          {' · '}
+          <a href={lang === 'en' ? '/en/privacy-policy/' : lang === 'es' ? '/es/politica-privacidad/' : '/politica-privacidade/'} className="underline hover:text-brandlight">{lang === 'en' ? 'Privacy policy' : lang === 'es' ? 'Política de privacidad' : 'Política de privacidade'}</a>
           {' · '}
           <button type="button" data-cookie-settings className="underline hover:text-brandlight">{lang === 'en' ? 'Cookie settings' : lang === 'es' ? 'Configuración de cookies' : 'Definições de cookies'}</button>
         </div>
