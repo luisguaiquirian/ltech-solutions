@@ -7,7 +7,7 @@
         "desc": "Diagnóstico rigoroso e reparação rápida de portáteis e desktops no Porto e em Vila Nova de Gaia. Substituímos componentes com peças de qualidade, com levantamento ao domicílio.",
         "price": "desde 45 €",
         "badge": "POPULAR",
-        "img": "/img/services/01_reparacion_mantenimiento.webp",
+        "img": "/img/services/luis-01_reparacion_mantenimiento.webp",
         "list": [
           "Diagnóstico em 24h",
           "Troca de ecrã, teclado, bateria",
@@ -21,7 +21,7 @@
         "desc": "Deixamos o teu PC como novo. Formatação limpa e manutenção preventiva no Porto e em Gaia: instalação de sistema, drivers e otimização de arranque.",
         "price": "desde 35 €",
         "badge": "RÁPIDO",
-        "img": "/img/services/02_formateo.webp",
+        "img": "/img/services/luis-02_formateo.webp",
         "list": [
           "Backup seguro",
           "Windows / macOS / Linux",
@@ -35,7 +35,7 @@
         "desc": "O teu PC está a sobreaquecer? Limpeza interna profunda no Porto e em Gaia, troca de massa térmica e melhoria de performance térmica.",
         "price": "desde 30 €",
         "badge": "ESSENCIAL",
-        "img": "/img/services/03_limpieza.webp",
+        "img": "/img/services/luis-03_limpieza.webp",
         "list": [
           "Limpeza total + ar comprimido",
           "Massa térmica premium",
@@ -49,7 +49,7 @@
         "desc": "Instalação e otimização de redes domésticas e empresariais no Porto e em Vila Nova de Gaia. Wi-Fi Mesh forte em toda a casa ou escritório. Instalação e configuração desde 60 €; equipamento à parte.",
         "price": "desde 60 €",
         "badge": "PRO",
-        "img": "/img/services/04_redes.webp",
+        "img": "/img/services/luis-04_redes.webp",
         "list": [
           "Mesh Wi-Fi",
           "Configuração router",
@@ -63,7 +63,7 @@
         "desc": "Criação de websites e lojas online no Porto: sites modernos, rápidos e que vendem. Design responsivo, SEO e integração com pagamentos.",
         "price": "desde 350 €",
         "badge": "CRESCIMENTO",
-        "img": "/img/services/05_websites.webp",
+        "img": "/img/services/luis-05_websites.webp",
         "list": [
           "Design UI/UX",
           "WordPress / Next.js",
@@ -77,7 +77,7 @@
         "desc": "Automatizamos tarefas repetitivas para empresas no Porto e em Gaia: WhatsApp, emails, planilhas, CRMs com n8n, Make e scripts. Ganha horas por semana. Custos externos (API WhatsApp, servidor, APIs de IA) sempre à parte, por conta do cliente.",
         "price": "desde 190 €",
         "badge": "NOVO",
-        "img": "/img/services/06_automatizaciones.webp",
+        "img": "/img/services/luis-06_automatizaciones.webp",
         "list": [
           "WhatsApp + Google Sheets",
           "Bots n8n / Make",
@@ -91,7 +91,7 @@
         "desc": "Contrato mensal de suporte IT para empresas no Porto e em Gaia. Manutenção preventiva, helpdesk e gestão completa do teu parque informático.",
         "price": "desde 120 €/mês",
         "badge": "MAIS POPULAR",
-        "img": "/img/services/07_empresas.webp",
+        "img": "/img/services/luis-07_empresas.webp",
         "list": [
           "Helpdesk ilimitado",
           "Monitorização 24/7",
@@ -105,7 +105,7 @@
         "desc": "O teu PC está lento a arrancar? SSD e mais RAM dão-lhe uma segunda vida, com clonagem dos teus dados.",
         "price": "desde 40 € + peças",
         "badge": "POPULAR",
-        "img": "/img/services/08_ssd_ram.webp",
+        "img": "/img/services/luis-08_ssd_ram.webp",
         "list": [
           "Clonagem do disco atual",
           "Instalação SSD e RAM",
@@ -119,7 +119,7 @@
         "desc": "Pop-ups, lentidão ou comportamento estranho? Remoção completa de vírus e malware e revisão de segurança.",
         "price": "desde 35 €",
         "badge": "SEGURANÇA",
-        "img": "/img/services/09_virus_malware.webp",
+        "img": "/img/services/luis-09_virus_malware.webp",
         "list": [
           "Análise completa do sistema",
           "Remoção de vírus e malware",
@@ -133,7 +133,7 @@
         "desc": "Ficheiros apagados ou disco que não abre? Recuperação básica de dados com diagnóstico claro antes de avançar.",
         "price": "desde 45 €",
         "badge": "URGENTE",
-        "img": "/img/services/10_recuperacao_dados.webp",
+        "img": "/img/services/luis-10_recuperacao_dados.webp",
         "list": [
           "Diagnóstico do disco",
           "Recuperação lógica de ficheiros",
@@ -147,7 +147,7 @@
         "desc": "Compraste um computador novo? Passamos ficheiros, email e programas do antigo, pronto a usar.",
         "price": "desde 40 €",
         "badge": "PRÁTICO",
-        "img": "/img/services/11_migracao_pc.webp",
+        "img": "/img/services/luis-11_migracao_pc.webp",
         "list": [
           "Transferência de ficheiros",
           "Email e contas configurados",
@@ -161,7 +161,7 @@
         "desc": "Email profissional, cópias de segurança automáticas e nuvem configurada para não perderes nada.",
         "price": "desde 35 €",
         "badge": "ESSENCIAL",
-        "img": "/img/services/12_email_backups_nuvem.webp",
+        "img": "/img/services/luis-12_email_backups_nuvem.webp",
         "list": [
           "Email com o teu domínio",
           "Backups automáticos",
@@ -175,7 +175,7 @@
         "desc": "Impressora que não imprime ou não liga ao Wi-Fi? Instalação, configuração e resolução de problemas.",
         "price": "desde 30 €",
         "badge": "RÁPIDO",
-        "img": "/img/services/13_impressoras_scanners.webp",
+        "img": "/img/services/luis-13_impressoras_scanners.webp",
         "list": [
           "Instalação e drivers",
           "Ligação Wi-Fi ou rede",
@@ -189,7 +189,7 @@
         "desc": "Problema simples? Resolvemos à distância, sem deslocação, com ligação segura ao teu computador.",
         "price": "desde 25 €",
         "badge": "1ª HORA",
-        "img": "/img/services/14_suporte_remoto.webp",
+        "img": "/img/services/luis-14_suporte_remoto.webp",
         "list": [
           "Ligação segura e guiada",
           "Diagnóstico à distância",
@@ -203,7 +203,7 @@
         "desc": "Vê a tua casa no telemóvel: instalação e configuração de câmaras Wi-Fi domésticas e da app.",
         "price": "desde 150 € + equipamento",
         "badge": "CASA",
-        "img": "/img/services/15_cameras_wifi_casa.webp",
+        "img": "/img/services/luis-15_cameras_wifi_casa.webp",
         "list": [
           "Câmaras Wi-Fi domésticas",
           "App no telemóvel configurada",
@@ -217,7 +217,7 @@
         "desc": "Montagem da caixa da tua loja: computador, impressora de talões, rede e formação básica.",
         "price": "desde 120 €",
         "badge": "NEGÓCIOS",
-        "img": "/img/services/16_ponto_venda_pos.webp",
+        "img": "/img/services/luis-16_ponto_venda_pos.webp",
         "list": [
           "Caixa e periféricos montados",
           "Impressora de talões configurada",
@@ -231,7 +231,7 @@
         "desc": "Email profissional e ferramentas de equipa configuradas para a tua empresa, licenças à parte.",
         "price": "desde 49 €",
         "badge": "EMPRESAS",
-        "img": "/img/services/17_google_workspace_m365.webp",
+        "img": "/img/services/luis-17_google_workspace_m365.webp",
         "list": [
           "Domínio e email configurados",
           "Contas da equipa criadas",
@@ -245,7 +245,7 @@
         "desc": "Google Business, website e WhatsApp Business alinhados para os clientes da zona te encontrarem.",
         "price": "desde 450 €",
         "badge": "CRESCIMENTO",
-        "img": "/img/services/18_presenca_local_negocios.webp",
+        "img": "/img/services/luis-18_presenca_local_negocios.webp",
         "list": [
           "Perfil Google Business otimizado",
           "Website profissional",
@@ -259,7 +259,7 @@
         "desc": "Respostas automáticas no WhatsApp, lembretes de marcações e tarefas repetitivas tratadas sozinhas. Custos externos (API WhatsApp, servidor, APIs de IA) sempre à parte, por conta do cliente.",
         "price": "desde 190 €",
         "badge": "NOVO",
-        "img": "/img/services/19_automacoes_negocios.webp",
+        "img": "/img/services/luis-19_automacoes_negocios.webp",
         "list": [
           "Respostas automáticas WhatsApp",
           "Lembretes de marcações",
@@ -275,7 +275,7 @@
         "desc": "Accurate diagnostics and fast repair for laptops and desktops in Porto and Vila Nova de Gaia, with quality parts and home pickup.",
         "price": "from €45",
         "badge": "POPULAR",
-        "img": "/img/services/01_reparacion_mantenimiento.webp",
+        "img": "/img/services/luis-01_reparacion_mantenimiento.webp",
         "list": [
           "24h diagnostics",
           "Screen, keyboard, battery replacement",
@@ -289,7 +289,7 @@
         "desc": "We make your PC feel brand new. Clean install, preventive maintenance, drivers and boot optimization in Porto and Gaia.",
         "price": "from €35",
         "badge": "FAST",
-        "img": "/img/services/02_formateo.webp",
+        "img": "/img/services/luis-02_formateo.webp",
         "list": [
           "Secure backup",
           "Windows / macOS / Linux",
@@ -303,7 +303,7 @@
         "desc": "Overheating? Deep cleaning, premium thermal paste and thermal performance boost in Porto and Gaia.",
         "price": "from €30",
         "badge": "ESSENTIAL",
-        "img": "/img/services/03_limpieza.webp",
+        "img": "/img/services/luis-03_limpieza.webp",
         "list": [
           "Full dust removal",
           "Premium thermal paste",
@@ -317,7 +317,7 @@
         "desc": "Home and business network setup in Porto and Vila Nova de Gaia. Strong Mesh Wi-Fi in every room. Installation and setup from €60; equipment separate.",
         "price": "from €60",
         "badge": "PRO",
-        "img": "/img/services/04_redes.webp",
+        "img": "/img/services/luis-04_redes.webp",
         "list": [
           "Mesh Wi-Fi",
           "Router configuration",
@@ -331,7 +331,7 @@
         "desc": "Website and online store creation in Porto: modern, fast websites that convert. Responsive design, SEO and payments.",
         "price": "from €350",
         "badge": "GROWTH",
-        "img": "/img/services/05_websites.webp",
+        "img": "/img/services/luis-05_websites.webp",
         "list": [
           "UI/UX Design",
           "WordPress / Next.js",
@@ -345,7 +345,7 @@
         "desc": "We automate repetitive tasks for businesses in Porto and Gaia: WhatsApp, emails, sheets, CRMs with n8n, Make and scripts. Save hours every week. External costs (WhatsApp API, server, AI APIs) always separate, paid by the client.",
         "price": "from €190",
         "badge": "NEW",
-        "img": "/img/services/06_automatizaciones.webp",
+        "img": "/img/services/luis-06_automatizaciones.webp",
         "list": [
           "WhatsApp + Google Sheets",
           "n8n / Make bots",
@@ -359,7 +359,7 @@
         "desc": "Monthly IT support contract for businesses in Porto and Gaia. Preventive maintenance, helpdesk and full fleet management.",
         "price": "from €120/mo",
         "badge": "MOST POPULAR",
-        "img": "/img/services/07_empresas.webp",
+        "img": "/img/services/luis-07_empresas.webp",
         "list": [
           "Unlimited helpdesk",
           "24/7 monitoring",
@@ -373,7 +373,7 @@
         "desc": "Slow boot times? An SSD and more RAM give your PC a second life, with your data cloned over.",
         "price": "from €40 + parts",
         "badge": "POPULAR",
-        "img": "/img/services/08_ssd_ram.webp",
+        "img": "/img/services/luis-08_ssd_ram.webp",
         "list": [
           "Current drive cloning",
           "SSD and RAM installation",
@@ -387,7 +387,7 @@
         "desc": "Pop-ups, slowness or strange behaviour? Full virus and malware removal with a security check.",
         "price": "from €35",
         "badge": "SECURITY",
-        "img": "/img/services/09_virus_malware.webp",
+        "img": "/img/services/luis-09_virus_malware.webp",
         "list": [
           "Full system scan",
           "Virus and malware removal",
@@ -401,7 +401,7 @@
         "desc": "Deleted files or a drive that won't open? Basic data recovery with a clear diagnosis before we start.",
         "price": "from €45",
         "badge": "URGENT",
-        "img": "/img/services/10_recuperacao_dados.webp",
+        "img": "/img/services/luis-10_recuperacao_dados.webp",
         "list": [
           "Drive diagnosis",
           "Logical file recovery",
@@ -415,7 +415,7 @@
         "desc": "Bought a new computer? We move your files, email and programs from the old one, ready to use.",
         "price": "from €40",
         "badge": "PRACTICAL",
-        "img": "/img/services/11_migracao_pc.webp",
+        "img": "/img/services/luis-11_migracao_pc.webp",
         "list": [
           "File transfer",
           "Email and accounts set up",
@@ -429,7 +429,7 @@
         "desc": "Professional email, automatic backups and cloud set up so you never lose anything.",
         "price": "from €35",
         "badge": "ESSENTIAL",
-        "img": "/img/services/12_email_backups_nuvem.webp",
+        "img": "/img/services/luis-12_email_backups_nuvem.webp",
         "list": [
           "Email on your domain",
           "Automatic backups",
@@ -443,7 +443,7 @@
         "desc": "Printer won't print or join the Wi-Fi? Installation, setup and troubleshooting.",
         "price": "from €30",
         "badge": "FAST",
-        "img": "/img/services/13_impressoras_scanners.webp",
+        "img": "/img/services/luis-13_impressoras_scanners.webp",
         "list": [
           "Installation and drivers",
           "Wi-Fi or network connection",
@@ -457,7 +457,7 @@
         "desc": "Simple problem? We fix it remotely over a secure connection to your computer, no visit needed.",
         "price": "from €25",
         "badge": "FIRST HOUR",
-        "img": "/img/services/14_suporte_remoto.webp",
+        "img": "/img/services/luis-14_suporte_remoto.webp",
         "list": [
           "Secure guided connection",
           "Remote diagnosis",
@@ -471,7 +471,7 @@
         "desc": "Watch your home from your phone: home Wi-Fi camera installation and app setup.",
         "price": "from €150 + equipment",
         "badge": "HOME",
-        "img": "/img/services/15_cameras_wifi_casa.webp",
+        "img": "/img/services/luis-15_cameras_wifi_casa.webp",
         "list": [
           "Home Wi-Fi cameras",
           "Phone app set up",
@@ -485,7 +485,7 @@
         "desc": "Your shop checkout set up: computer, receipt printer, network and basic training.",
         "price": "from €120",
         "badge": "BUSINESS",
-        "img": "/img/services/16_ponto_venda_pos.webp",
+        "img": "/img/services/luis-16_ponto_venda_pos.webp",
         "list": [
           "Checkout and peripherals set up",
           "Receipt printer configured",
@@ -499,7 +499,7 @@
         "desc": "Professional email and team tools set up for your business, licences billed separately.",
         "price": "from €49",
         "badge": "BUSINESS",
-        "img": "/img/services/17_google_workspace_m365.webp",
+        "img": "/img/services/luis-17_google_workspace_m365.webp",
         "list": [
           "Domain and email configured",
           "Team accounts created",
@@ -513,7 +513,7 @@
         "desc": "Google Business, website and WhatsApp Business aligned so local customers find you.",
         "price": "from €450",
         "badge": "GROWTH",
-        "img": "/img/services/18_presenca_local_negocios.webp",
+        "img": "/img/services/luis-18_presenca_local_negocios.webp",
         "list": [
           "Optimised Google Business profile",
           "Professional website",
@@ -527,7 +527,7 @@
         "desc": "Automatic WhatsApp replies, appointment reminders and repetitive tasks handled on their own. External costs (WhatsApp API, server, AI APIs) always separate, paid by the client.",
         "price": "from €190",
         "badge": "NEW",
-        "img": "/img/services/19_automacoes_negocios.webp",
+        "img": "/img/services/luis-19_automacoes_negocios.webp",
         "list": [
           "Automatic WhatsApp replies",
           "Appointment reminders",
@@ -543,7 +543,7 @@
         "desc": "Diagnóstico preciso y reparación rápida de portátiles y sobremesa en Oporto y Vila Nova de Gaia, con piezas de calidad y recogida a domicilio.",
         "price": "desde 45 €",
         "badge": "POPULAR",
-        "img": "/img/services/01_reparacion_mantenimiento.webp",
+        "img": "/img/services/luis-01_reparacion_mantenimiento.webp",
         "list": [
           "Diagnóstico en 24h",
           "Cambio de pantalla, teclado, batería",
@@ -557,7 +557,7 @@
         "desc": "Dejamos tu PC como nuevo. Instalación limpia y mantenimiento preventivo en Oporto y Gaia: drivers y optimización de arranque.",
         "price": "desde 35 €",
         "badge": "RÁPIDO",
-        "img": "/img/services/02_formateo.webp",
+        "img": "/img/services/luis-02_formateo.webp",
         "list": [
           "Copia de seguridad",
           "Windows / macOS / Linux",
@@ -571,7 +571,7 @@
         "desc": "¿Tu PC se sobrecalienta? Limpieza interna profunda en Oporto y Gaia, pasta térmica y mejora térmica.",
         "price": "desde 30 €",
         "badge": "ESENCIAL",
-        "img": "/img/services/03_limpieza.webp",
+        "img": "/img/services/luis-03_limpieza.webp",
         "list": [
           "Limpieza total + aire",
           "Pasta térmica premium",
@@ -585,7 +585,7 @@
         "desc": "Instalación y optimización de redes domésticas y empresariales en Oporto y Vila Nova de Gaia. Wi-Fi Mesh potente en todas partes. Instalación y configuración desde 60 €; equipo aparte.",
         "price": "desde 60 €",
         "badge": "PRO",
-        "img": "/img/services/04_redes.webp",
+        "img": "/img/services/luis-04_redes.webp",
         "list": [
           "Mesh Wi-Fi",
           "Configuración router",
@@ -599,7 +599,7 @@
         "desc": "Creación de páginas web y tiendas online en Oporto: webs modernas, rápidas y que venden. Diseño responsivo, SEO y pagos integrados.",
         "price": "desde 350 €",
         "badge": "CRECIMIENTO",
-        "img": "/img/services/05_websites.webp",
+        "img": "/img/services/luis-05_websites.webp",
         "list": [
           "Diseño UI/UX",
           "WordPress / Next.js",
@@ -613,7 +613,7 @@
         "desc": "Automatizamos tareas repetitivas para empresas en Oporto y Gaia: WhatsApp, emails, hojas de cálculo, CRMs con n8n, Make y scripts. Gana horas cada semana. Costes externos (API de WhatsApp, servidor, APIs de IA) siempre aparte, a cargo del cliente.",
         "price": "desde 190 €",
         "badge": "NUEVO",
-        "img": "/img/services/06_automatizaciones.webp",
+        "img": "/img/services/luis-06_automatizaciones.webp",
         "list": [
           "WhatsApp + Google Sheets",
           "Bots n8n / Make",
@@ -627,7 +627,7 @@
         "desc": "Contrato mensual de soporte IT para empresas en Oporto y Gaia. Mantenimiento preventivo, helpdesk y gestión completa.",
         "price": "desde 120 €/mes",
         "badge": "MÁS POPULAR",
-        "img": "/img/services/07_empresas.webp",
+        "img": "/img/services/luis-07_empresas.webp",
         "list": [
           "Helpdesk ilimitado",
           "Monitorización 24/7",
@@ -641,7 +641,7 @@
         "desc": "¿Tu PC tarda en arrancar? Un SSD y más RAM le dan una segunda vida, clonando tus datos.",
         "price": "desde 40 € + piezas",
         "badge": "POPULAR",
-        "img": "/img/services/08_ssd_ram.webp",
+        "img": "/img/services/luis-08_ssd_ram.webp",
         "list": [
           "Clonado del disco actual",
           "Instalación de SSD y RAM",
@@ -655,7 +655,7 @@
         "desc": "¿Ventanas emergentes, lentitud o comportamiento extraño? Eliminación completa de virus y malware y revisión de seguridad.",
         "price": "desde 35 €",
         "badge": "SEGURIDAD",
-        "img": "/img/services/09_virus_malware.webp",
+        "img": "/img/services/luis-09_virus_malware.webp",
         "list": [
           "Análisis completo del sistema",
           "Eliminación de virus y malware",
@@ -669,7 +669,7 @@
         "desc": "¿Archivos borrados o un disco que no abre? Recuperación básica de datos con diagnóstico claro antes de avanzar.",
         "price": "desde 45 €",
         "badge": "URGENTE",
-        "img": "/img/services/10_recuperacao_dados.webp",
+        "img": "/img/services/luis-10_recuperacao_dados.webp",
         "list": [
           "Diagnóstico del disco",
           "Recuperación lógica de archivos",
@@ -683,7 +683,7 @@
         "desc": "¿Compraste un computador nuevo? Pasamos archivos, correo y programas del antiguo, listo para usar.",
         "price": "desde 40 €",
         "badge": "PRÁCTICO",
-        "img": "/img/services/11_migracao_pc.webp",
+        "img": "/img/services/luis-11_migracao_pc.webp",
         "list": [
           "Transferencia de archivos",
           "Correo y cuentas configurados",
@@ -697,7 +697,7 @@
         "desc": "Correo profesional, copias de seguridad automáticas y nube configurada para no perder nada.",
         "price": "desde 35 €",
         "badge": "ESENCIAL",
-        "img": "/img/services/12_email_backups_nuvem.webp",
+        "img": "/img/services/luis-12_email_backups_nuvem.webp",
         "list": [
           "Correo con tu dominio",
           "Copias automáticas",
@@ -711,7 +711,7 @@
         "desc": "¿La impresora no imprime o no se conecta al Wi-Fi? Instalación, configuración y resolución de problemas.",
         "price": "desde 30 €",
         "badge": "RÁPIDO",
-        "img": "/img/services/13_impressoras_scanners.webp",
+        "img": "/img/services/luis-13_impressoras_scanners.webp",
         "list": [
           "Instalación y drivers",
           "Conexión Wi-Fi o red",
@@ -725,7 +725,7 @@
         "desc": "¿Un problema simple? Lo resolvemos a distancia, sin desplazamiento, con conexión segura a tu computador.",
         "price": "desde 25 €",
         "badge": "1ª HORA",
-        "img": "/img/services/14_suporte_remoto.webp",
+        "img": "/img/services/luis-14_suporte_remoto.webp",
         "list": [
           "Conexión segura y guiada",
           "Diagnóstico a distancia",
@@ -739,7 +739,7 @@
         "desc": "Ve tu casa desde el celular: instalación y configuración de cámaras Wi-Fi domésticas y de la app.",
         "price": "desde 150 € + equipo",
         "badge": "CASA",
-        "img": "/img/services/15_cameras_wifi_casa.webp",
+        "img": "/img/services/luis-15_cameras_wifi_casa.webp",
         "list": [
           "Cámaras Wi-Fi domésticas",
           "App en el celular configurada",
@@ -753,7 +753,7 @@
         "desc": "Montaje de la caja de tu tienda: computador, impresora de tickets, red y formación básica.",
         "price": "desde 120 €",
         "badge": "NEGOCIOS",
-        "img": "/img/services/16_ponto_venda_pos.webp",
+        "img": "/img/services/luis-16_ponto_venda_pos.webp",
         "list": [
           "Caja y periféricos montados",
           "Impresora de tickets configurada",
@@ -767,7 +767,7 @@
         "desc": "Correo profesional y herramientas de equipo configuradas para tu empresa, licencias aparte.",
         "price": "desde 49 €",
         "badge": "EMPRESAS",
-        "img": "/img/services/17_google_workspace_m365.webp",
+        "img": "/img/services/luis-17_google_workspace_m365.webp",
         "list": [
           "Dominio y correo configurados",
           "Cuentas del equipo creadas",
@@ -781,7 +781,7 @@
         "desc": "Google Business, web y WhatsApp Business alineados para que los clientes de la zona te encuentren.",
         "price": "desde 450 €",
         "badge": "CRECIMIENTO",
-        "img": "/img/services/18_presenca_local_negocios.webp",
+        "img": "/img/services/luis-18_presenca_local_negocios.webp",
         "list": [
           "Perfil Google Business optimizado",
           "Web profesional",
@@ -795,7 +795,7 @@
         "desc": "Respuestas automáticas en WhatsApp, recordatorios de citas y tareas repetitivas resueltas solas. Costes externos (API de WhatsApp, servidor, APIs de IA) siempre aparte, a cargo del cliente.",
         "price": "desde 190 €",
         "badge": "NUEVO",
-        "img": "/img/services/19_automacoes_negocios.webp",
+        "img": "/img/services/luis-19_automacoes_negocios.webp",
         "list": [
           "Respuestas automáticas WhatsApp",
           "Recordatorios de citas",
