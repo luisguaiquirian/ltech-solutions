@@ -25,3 +25,24 @@ body {
 img {
   max-width: 100%;
 }
+
+/* Navidad 2026 (se retira solo el 15 ene 2027 desde App.jsx) */
+.ltech-nieve {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  pointer-events: none;
+}
+.ltech-gorro {
+  position: absolute;
+  top: -14px;
+  left: -6px;
+  width: 38px;
+  height: auto;
+  transform: rotate(-14deg);
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,0.45));
+}
+@media (prefers-reduced-motion: reduce) {
+  .ltech-nieve { display: none; }
+}

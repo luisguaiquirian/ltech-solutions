@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import content from './data/content.json'
 import {
   SERVICE_LINKS,
@@ -29,6 +29,68 @@ function TikTokIcon({ size = 18, color = 'currentColor', style }) {
   return (<svg width={size} height={size} viewBox="0 0 24 24" fill={color} style={style} aria-hidden="true" focusable="false"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" /></svg>)
 }
 
+
+// Navidad 2026: nieve + gorro en el logo hasta el 15 ene 2027 (luego vuelve la web original sola)
+const NAVIDAD_HASTA = Date.UTC(2027, 0, 15, 0, 0, 0) // 15 ene 2027 00:00 Lisboa (invierno = UTC)
+const esNavidad = () => Date.now() < NAVIDAD_HASTA
+const NIEVE_LABEL = {
+  pt: { on: 'Desativar neve', off: 'Ativar neve' },
+  en: { on: 'Turn off snow', off: 'Turn on snow' },
+  es: { on: 'Desactivar nieve', off: 'Activar nieve' },
+}
+function GorroNavidad() {
+  return (
+    <svg className="ltech-gorro" viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+      <path d="M10 38 C14 18 28 6 44 4 C52 3 58 8 57 14 C56 20 50 22 46 20 C40 17 34 22 32 30 L30 38 Z" fill="#d92323" />
+      <rect x="6" y="36" width="34" height="9" rx="4.5" fill="#ffffff" />
+      <circle cx="57" cy="15" r="7" fill="#ffffff" />
+    </svg>
+  )
+}
+function NieveCanvas({ activa }) {
+  const ref = useRef(null)
+  useEffect(() => {
+    if (!activa) return undefined
+    const canvas = ref.current
+    if (!canvas) return undefined
+    const ctx = canvas.getContext('2d')
+    let raf = 0
+    let copos = []
+    const resize = () => {
+      canvas.width = window.innerWidth
+      canvas.height = window.innerHeight
+      const n = Math.min(140, Math.floor(window.innerWidth / 10))
+      copos = Array.from({ length: n }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: 1 + Math.random() * 2.4,
+        v: 0.4 + Math.random() * 1.1,
+        d: Math.random() * Math.PI * 2,
+      }))
+    }
+    const tick = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height)
+      ctx.fillStyle = 'rgba(255,255,255,0.85)'
+      for (const c of copos) {
+        c.y += c.v
+        c.d += 0.01
+        c.x += Math.sin(c.d) * 0.6
+        if (c.y > canvas.height + 4) { c.y = -4; c.x = Math.random() * canvas.width }
+        ctx.beginPath()
+        ctx.arc(c.x, c.y, c.r, 0, Math.PI * 2)
+        ctx.fill()
+      }
+      raf = requestAnimationFrame(tick)
+    }
+    resize()
+    tick()
+    window.addEventListener('resize', resize)
+    return () => { cancelAnimationFrame(raf); window.removeEventListener('resize', resize) }
+  }, [activa])
+  if (!activa) return null
+  return <canvas ref={ref} className="ltech-nieve" aria-hidden="true" />
+}
+
 const LANGS = ['pt', 'en', 'es']
 const SERVICE_KEYS = [
   'reparacao', 'formatacao', 'limpeza', 'redes', 'web', 'automatizacao', 'empresas',
@@ -52,6 +114,21 @@ export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [faqOpen, setFaqOpen] = useState(0)
   const [formState, setFormState] = useState('idle')
+  const [nieve, setNieve] = useState(() => {
+    if (!esNavidad()) return false
+    try {
+      const saved = localStorage.getItem('ltech-nieve')
+      if (saved === 'off') return false
+      if (saved === 'on') return true
+    } catch (e) { /* sin storage */ }
+    return !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  })
+  const toggleNieve = () => {
+    setNieve((v) => {
+      try { localStorage.setItem('ltech-nieve', v ? 'off' : 'on') } catch (e) { /* noop */ }
+      return !v
+    })
+  }
 
   const t = content.ui[lang]
   const x = EXTRA[lang]
@@ -151,8 +228,9 @@ export default function App() {
       {/* Header */}
       <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/90 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
-          <a href="#top" className="flex items-center gap-3">
+          <a href="#top" className="relative flex items-center gap-3">
             <img src="/img/logo_horizontal.webp" alt="LTech Solutions" className="h-9 w-auto" />
+            {esNavidad() && <GorroNavidad />}
           </a>
           <nav className="hidden items-center gap-5 lg:flex">
             {navItems.map((item) => (
@@ -162,6 +240,18 @@ export default function App() {
             ))}
           </nav>
           <div className="flex items-center gap-3">
+            {esNavidad() && (
+              <button
+                type="button"
+                onClick={toggleNieve}
+                aria-pressed={nieve}
+                aria-label={nieve ? NIEVE_LABEL[lang].on : NIEVE_LABEL[lang].off}
+                title={nieve ? NIEVE_LABEL[lang].on : NIEVE_LABEL[lang].off}
+                className={`inline-flex items-center justify-center rounded-full border px-2.5 py-1.5 text-xs font-bold transition ${nieve ? 'border-white/40 bg-white/15 text-white' : 'border-white/15 text-gray-400 hover:text-white'}`}
+              >
+                <span aria-hidden="true">❄</span>
+              </button>
+            )}
             <div className="flex overflow-hidden rounded-full border border-white/15 text-xs font-bold">
               {LANGS.map((l) => (
                 <button
@@ -189,6 +279,8 @@ export default function App() {
           </nav>
         )}
       </header>
+
+      {esNavidad() && <NieveCanvas activa={nieve} />}
 
       {/* Hero */}
       <section id="top" className="relative flex items-center overflow-hidden pt-16">
